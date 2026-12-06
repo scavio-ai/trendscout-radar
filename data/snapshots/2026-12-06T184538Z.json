@@ -1,0 +1,899 @@
+{
+ "taken_at": "2026-12-06T18:45:38+00:00",
+ "credits_used": 0,
+ "credits_remaining": null,
+ "errors": {
+  "news_keyword:AI agents": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=AI+agents+when%3A2d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "news_keyword:Skincare": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=Skincare+when%3A2d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "news_keyword:Creatine": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=Creatine+when%3A2d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ },
+ "skipped": {},
+ "items": [
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "rank": 1,
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "metrics": {
+    "points": 486.0,
+    "comments": 149.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50784883"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "rank": 2,
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "metrics": {
+    "points": 169.0,
+    "comments": 23.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785014"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "How fast can *you* break an elliptic curve?",
+   "rank": 3,
+   "url": "https://ecdlp.live/",
+   "metrics": {
+    "points": 54.0,
+    "comments": 9.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785772"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "I Randomly Started Caring About Coconut Water",
+   "rank": 4,
+   "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+   "metrics": {
+    "points": 55.0,
+    "comments": 24.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50716851"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "rank": 5,
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "metrics": {
+    "points": 109.0,
+    "comments": 54.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50784058"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "rank": 6,
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "metrics": {
+    "points": 370.0,
+    "comments": 173.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50783703"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+   "rank": 7,
+   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+   "metrics": {
+    "points": 29.0,
+    "comments": 17.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785178"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "rank": 8,
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "metrics": {
+    "points": 24.0,
+    "comments": 5.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785466"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "How Hot Are Mitochondria?",
+   "rank": 9,
+   "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+   "metrics": {
+    "points": 216.0,
+    "comments": 73.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50716565"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+   "rank": 10,
+   "url": "https://cactuscompute.com/blog/mirage",
+   "metrics": {
+    "points": 20.0,
+    "comments": 5.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785139"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "rank": 11,
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "metrics": {
+    "points": 356.0,
+    "comments": 110.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50781297"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Making It Easier to Build and Ship Games on Xbox",
+   "rank": 12,
+   "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+   "metrics": {
+    "points": 76.0,
+    "comments": 32.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50737051"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+   "rank": 13,
+   "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+   "metrics": {
+    "points": 394.0,
+    "comments": 64.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50722008"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "rank": 14,
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "metrics": {
+    "points": 216.0,
+    "comments": 107.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50784182"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "rank": 15,
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "metrics": {
+    "points": 369.0,
+    "comments": 117.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50780836"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Local models are good enough now",
+   "rank": 16,
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "metrics": {
+    "points": 377.0,
+    "comments": 312.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50783316"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+   "rank": 17,
+   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "metrics": {
+    "points": 52.0,
+    "comments": 18.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785118"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Minisign 2 Is Here",
+   "rank": 18,
+   "url": "https://00f.net/2026/12/04/minisign2/",
+   "metrics": {
+    "points": 173.0,
+    "comments": 20.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50781605"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "rank": 19,
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "metrics": {
+    "points": 293.0,
+    "comments": 107.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50780204"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "rank": 20,
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "metrics": {
+    "points": 248.0,
+    "comments": 122.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50781892"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "US home prices: record highs in dollars, but not after inflation",
+   "rank": 21,
+   "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+   "metrics": {
+    "points": 6.0,
+    "comments": 2.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50785433"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+   "rank": 22,
+   "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+   "metrics": {
+    "points": 123.0,
+    "comments": 18.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50728683"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "An Antikythera Field Trip",
+   "rank": 23,
+   "url": "https://analogue.press/p/an-antikythera-field-trip",
+   "metrics": {
+    "points": 49.0,
+    "comments": 9.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50783448"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "QSL? (Do You Confirm Receipt of My Transmission?) (2022)",
+   "rank": 24,
+   "url": "https://standardsmanual.com/products/qsl",
+   "metrics": {
+    "points": 3.0,
+    "comments": 0.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50750309"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "The bitter lesson for agent memory",
+   "rank": 25,
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "metrics": {
+    "points": 485.0,
+    "comments": 148.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50779419"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Killed Any Mutants Lately?",
+   "rank": 26,
+   "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+   "metrics": {
+    "points": 18.0,
+    "comments": 10.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50736888"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+   "rank": 27,
+   "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+   "metrics": {
+    "points": 21.0,
+    "comments": 6.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50778191"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "rank": 28,
+   "url": "https://www.openbridge.no",
+   "metrics": {
+    "points": 451.0,
+    "comments": 101.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50778049"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "The need for at least a third mobile OS option",
+   "rank": 29,
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "metrics": {
+    "points": 405.0,
+    "comments": 345.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50776982"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "drake london",
+   "rank": 1,
+   "url": "https://trends.google.com/trends/explore?q=drake+london",
+   "metrics": {
+    "searches": 10000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:30:00-08:00",
+   "extra": {
+    "headline": "Fantasy football last-minute pickups: Lemon, Perine among top candidates"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "jameis winston",
+   "rank": 2,
+   "url": "https://trends.google.com/trends/explore?q=jameis+winston",
+   "metrics": {
+    "searches": 1000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:30:00-08:00",
+   "extra": {
+    "headline": "Saturday open game thread: How to watch, stream, odds, and rankings for Week 13"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "pinstripe bowl",
+   "rank": 3,
+   "url": "https://trends.google.com/trends/explore?q=pinstripe+bowl",
+   "metrics": {
+    "searches": 500.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:30:00-08:00",
+   "extra": {
+    "headline": "Virginia Tech Bowl Projections: Multiple Outlets Point Hokies to Military Bowl After Championship Weekend"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "ryan reynolds",
+   "rank": 4,
+   "url": "https://trends.google.com/trends/explore?q=ryan+reynolds",
+   "metrics": {
+    "searches": 500.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:30:00-08:00",
+   "extra": {
+    "headline": "Ryan Reynolds’ New Disney+ Series Officially Confirms 2026 Release With First Look"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "gator bowl",
+   "rank": 5,
+   "url": "https://trends.google.com/trends/explore?q=gator+bowl",
+   "metrics": {
+    "searches": 200.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:30:00-08:00",
+   "extra": {
+    "headline": "Louisville Selected to Play in TaxSlayer Gator Bowl in Jacksonville"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "penei sewell",
+   "rank": 6,
+   "url": "https://trends.google.com/trends/explore?q=penei+sewell",
+   "metrics": {
+    "searches": 5000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:20:00-08:00",
+   "extra": {
+    "headline": "Penei Sewell injury update as Lions LT carted off field"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "shedeur sanders",
+   "rank": 7,
+   "url": "https://trends.google.com/trends/explore?q=shedeur+sanders",
+   "metrics": {
+    "searches": 5000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:20:00-08:00",
+   "extra": {
+    "headline": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "jameson williams",
+   "rank": 8,
+   "url": "https://trends.google.com/trends/explore?q=jameson+williams",
+   "metrics": {
+    "searches": 5000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:20:00-08:00",
+   "extra": {
+    "headline": "Jameson Williams injury update as Lions WR exits early vs Falcons"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "kc concepcion",
+   "rank": 9,
+   "url": "https://trends.google.com/trends/explore?q=kc+concepcion",
+   "metrics": {
+    "searches": 2000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:20:00-08:00",
+   "extra": {
+    "headline": "Browns injury update: Is KC Concepcion playing in Week 13?"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "jj mccarthy",
+   "rank": 10,
+   "url": "https://trends.google.com/trends/explore?q=jj+mccarthy",
+   "metrics": {
+    "searches": 2000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-06T10:20:00-08:00",
+   "extra": {
+    "headline": "New York Giants mailbag: Xavier Gipson, J.J. McCarthy, Malik Nabers, more"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+   "rank": 1,
+   "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+   "metrics": {
+    "points": 26.0,
+    "comments": 8.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-11-30T16:07:12Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50701614"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Port your codebase to Rust with AI coding agents",
+   "rank": 2,
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "metrics": {
+    "points": 13.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-04T22:30:07Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50767806"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+   "rank": 3,
+   "url": "https://arxiv.org/abs/2612.02638",
+   "metrics": {
+    "points": 13.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-05T17:34:14Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50775764"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+   "rank": 4,
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
+   "metrics": {
+    "points": 11.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-01T15:55:17Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50716524"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+   "rank": 5,
+   "url": "https://github.com/summationai/sandprobe",
+   "metrics": {
+    "points": 10.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-01T18:43:04Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50719147"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+   "rank": 6,
+   "url": "https://uikits.tech",
+   "metrics": {
+    "points": 9.0,
+    "comments": 3.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-05T05:39:49Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50770664"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+   "rank": 7,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+   "metrics": {
+    "points": 7.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-04T18:04:14Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50764484"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
+   "rank": 8,
+   "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+   "metrics": {
+    "points": 7.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-02T13:49:26Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50728995"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+   "rank": 9,
+   "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+   "metrics": {
+    "points": 6.0,
+    "comments": 4.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-04T21:03:40Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50766825"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Can AI agents secretly play chess?",
+   "rank": 10,
+   "url": "https://infotheorylab.github.io/Covert_Chess/",
+   "metrics": {
+    "points": 6.0,
+    "comments": 3.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-04T19:47:14Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50765872"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Inside Google's Plan to Turn Search into a Personal AI Agent",
+   "rank": 11,
+   "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+   "metrics": {
+    "points": 6.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-11-30T15:51:34Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50701422"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
+   "rank": 12,
+   "url": "https://github.com/JustVugg/bunshin",
+   "metrics": {
+    "points": 6.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-11-30T11:52:48Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50698716"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Agents Enable Mass Profiling",
+   "rank": 13,
+   "url": "https://arxiv.org/abs/2612.02638",
+   "metrics": {
+    "points": 5.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-03T22:29:50Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50753414"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+   "rank": 14,
+   "url": "https://www.padar.ai/",
+   "metrics": {
+    "points": 6.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-04T11:16:33Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50759296"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "rank": 1,
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "metrics": {
+    "points": 255.0,
+    "comments": 160.0
+   },
+   "keyword": "Skincare",
+   "published_at": "2026-12-05T01:56:13Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50769342"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Creating Logic Using Waves: Photonic Gates [video]",
+   "rank": 1,
+   "url": "https://www.youtube.com/watch?v=ln0zZcQXv38",
+   "metrics": {
+    "points": 56.0,
+    "comments": 2.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-11-30T15:40:08Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50701229"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Anthropic banned me for creating my inference engine for Qwen 4",
+   "rank": 2,
+   "url": "https://github.com/sfumato-ai/seppia",
+   "metrics": {
+    "points": 10.0,
+    "comments": 4.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-04T14:32:56Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50761324"
+   }
+  }
+ ]
+}

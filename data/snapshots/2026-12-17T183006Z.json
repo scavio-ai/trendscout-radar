@@ -1,0 +1,4299 @@
+{
+ "taken_at": "2026-12-17T18:30:06+00:00",
+ "credits_used": 0,
+ "credits_remaining": null,
+ "errors": {},
+ "skipped": {},
+ "items": [
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Bill C-22's passage is a generational mistake",
+   "rank": 1,
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "metrics": {
+    "points": 779.0,
+    "comments": 186.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936183"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "rank": 2,
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "metrics": {
+    "points": 497.0,
+    "comments": 260.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936753"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "rank": 3,
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "metrics": {
+    "points": 176.0,
+    "comments": 83.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938539"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mistral 5 Flash and Nano",
+   "rank": 4,
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "metrics": {
+    "points": 279.0,
+    "comments": 87.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50937919"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Claude Conjectures",
+   "rank": 5,
+   "url": "https://www.anthropic.com/conjectures",
+   "metrics": {
+    "points": 143.0,
+    "comments": 54.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938868"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "1Password incident fake interview to production in 21 minutes",
+   "rank": 6,
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "metrics": {
+    "points": 67.0,
+    "comments": 35.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50939388"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Mistral 5 Flash",
+   "rank": 7,
+   "url": "https://docs.mistral.ai/models/mistral-5-flash",
+   "metrics": {
+    "points": 49.0,
+    "comments": 4.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50939643"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+   "rank": 8,
+   "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+   "metrics": {
+    "points": 209.0,
+    "comments": 91.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50937717"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "rank": 9,
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "metrics": {
+    "points": 2363.0,
+    "comments": 957.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50927980"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "rank": 10,
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "metrics": {
+    "points": 412.0,
+    "comments": 152.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936177"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "1Password Autofill Leaked Name, Email and Card Digits",
+   "rank": 11,
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "metrics": {
+    "points": 30.0,
+    "comments": 12.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50939439"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "rank": 12,
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "metrics": {
+    "points": 164.0,
+    "comments": 61.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936130"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "WebKit Features for Safari 27.3",
+   "rank": 13,
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+   "metrics": {
+    "points": 51.0,
+    "comments": 25.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938459"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Go 1.28 Release Candidate is released",
+   "rank": 14,
+   "url": "https://go.dev/doc/go1.28",
+   "metrics": {
+    "points": 37.0,
+    "comments": 22.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938897"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "USB Lidar",
+   "rank": 15,
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "metrics": {
+    "points": 98.0,
+    "comments": 23.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50937027"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "rank": 16,
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "metrics": {
+    "points": 26.0,
+    "comments": 1.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938821"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "The end of Anna's Archive",
+   "rank": 17,
+   "url": "https://annas-archive.gl/",
+   "metrics": {
+    "points": 3780.0,
+    "comments": 1010.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50924202"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Evolving a Coding Font for Astigmatism",
+   "rank": 18,
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "metrics": {
+    "points": 82.0,
+    "comments": 31.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50926093"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Bumbition – An alternative route to success in life",
+   "rank": 19,
+   "url": "https://www.noahpinion.blog/p/bumbition",
+   "metrics": {
+    "points": 11.0,
+    "comments": 1.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50932152"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "A newly discovered material superconducts at a record-breaking 0°C",
+   "rank": 20,
+   "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+   "metrics": {
+    "points": 12.0,
+    "comments": 5.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50939470"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "rank": 21,
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "metrics": {
+    "points": 570.0,
+    "comments": 282.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50933107"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Own Your Phone",
+   "rank": 22,
+   "url": "https://www.ownyourphone.org/",
+   "metrics": {
+    "points": 1641.0,
+    "comments": 464.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50925154"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "rank": 23,
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "metrics": {
+    "points": 164.0,
+    "comments": 18.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936494"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Windscribe Is Leaving Canada",
+   "rank": 24,
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "metrics": {
+    "points": 796.0,
+    "comments": 166.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50926931"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "2027 is prime year",
+   "rank": 25,
+   "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+   "metrics": {
+    "points": 291.0,
+    "comments": 80.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50877720"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "US population sees sharp decline in growth as more leave country than enter",
+   "rank": 26,
+   "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+   "metrics": {
+    "points": 100.0,
+    "comments": 66.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938286"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "rank": 27,
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "metrics": {
+    "points": 601.0,
+    "comments": 249.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50928210"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "Is it time to build a new Vulkan runtime?",
+   "rank": 28,
+   "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+   "metrics": {
+    "points": 10.0,
+    "comments": 0.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50938087"
+   }
+  },
+  {
+   "source": "hackernews",
+   "platform": "hackernews",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "rank": 29,
+   "url": "https://news.ycombinator.com/item?id=50936068",
+   "metrics": {
+    "points": 99.0,
+    "comments": 29.0
+   },
+   "keyword": null,
+   "published_at": null,
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936068"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "savannah chrisley comments chase baby",
+   "rank": 1,
+   "url": "https://trends.google.com/trends/explore?q=savannah+chrisley+comments+chase+baby",
+   "metrics": {
+    "searches": 1000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T10:10:00-08:00",
+   "extra": {
+    "headline": "Savannah Chrisley addresses parents' silence following brother's baby news"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "west indies vs pakistan",
+   "rank": 2,
+   "url": "https://trends.google.com/trends/explore?q=west+indies+vs+pakistan",
+   "metrics": {
+    "searches": 200.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T10:00:00-08:00",
+   "extra": {
+    "headline": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "new braunfels high school",
+   "rank": 3,
+   "url": "https://trends.google.com/trends/explore?q=new+braunfels+high+school",
+   "metrics": {
+    "searches": 500.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:40:00-08:00",
+   "extra": {
+    "headline": "New Braunfels High School placed on ‘hold’ protocol over reported threat, district says"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "wsl",
+   "rank": 4,
+   "url": "https://trends.google.com/trends/explore?q=wsl",
+   "metrics": {
+    "searches": 500.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:30:00-08:00",
+   "extra": {
+    "headline": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "connected vehicle security act 2026",
+   "rank": 5,
+   "url": "https://trends.google.com/trends/explore?q=connected+vehicle+security+act+2026",
+   "metrics": {
+    "searches": 1000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:00:00-08:00",
+   "extra": {
+    "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "buffalo bills dell pettus signing",
+   "rank": 6,
+   "url": "https://trends.google.com/trends/explore?q=buffalo+bills+dell+pettus+signing",
+   "metrics": {
+    "searches": 500.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:00:00-08:00",
+   "extra": {
+    "headline": "Bills add notable special teamer to practice squad before Bears game"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "bears playoff tickets",
+   "rank": 7,
+   "url": "https://trends.google.com/trends/explore?q=bears+playoff+tickets",
+   "metrics": {
+    "searches": 200.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:00:00-08:00",
+   "extra": {
+    "headline": "Chicago Bears announce ticketing information for potential home playoff games"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "camila morrone",
+   "rank": 8,
+   "url": "https://trends.google.com/trends/explore?q=camila+morrone",
+   "metrics": {
+    "searches": 200.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:00:00-08:00",
+   "extra": {
+    "headline": "Austin Butler’s Oiled-Up Abs & Ripped Torso Are on Full Display on ‘Miami Vice ’85’ Set (New Photos)"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "senator cramer",
+   "rank": 9,
+   "url": "https://trends.google.com/trends/explore?q=senator+cramer",
+   "metrics": {
+    "searches": 200.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T09:00:00-08:00",
+   "extra": {
+    "headline": "Licensable picture: Israeli right wing supporters protest against new PM Eisenkot's government, in Jerusalem"
+   }
+  },
+  {
+   "source": "google_trends_rss",
+   "platform": "google",
+   "title": "south park",
+   "rank": 10,
+   "url": "https://trends.google.com/trends/explore?q=south+park",
+   "metrics": {
+    "searches": 2000.0
+   },
+   "keyword": null,
+   "published_at": "2026-12-17T08:50:00-08:00",
+   "extra": {
+    "headline": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "rank": 1,
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "metrics": {
+    "points": 705.0,
+    "comments": 269.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-12T21:18:38Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50869724"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "rank": 2,
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "metrics": {
+    "points": 132.0,
+    "comments": 64.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-15T01:24:02Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50899739"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "rank": 3,
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "metrics": {
+    "points": 108.0,
+    "comments": 76.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-13T18:47:49Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50879674"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Evaluating AI agents on open-ended computer architecture design",
+   "rank": 4,
+   "url": "https://arxiv.org/abs/2612.21142",
+   "metrics": {
+    "points": 25.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T20:19:19Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50925475"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+   "rank": 5,
+   "url": "https://cribbinsb.github.io/nanocodec/",
+   "metrics": {
+    "points": 22.0,
+    "comments": 3.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-12T16:36:49Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50866957"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+   "rank": 6,
+   "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+   "metrics": {
+    "points": 12.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-12T01:27:55Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50861626"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+   "rank": 7,
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+   "metrics": {
+    "points": 11.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-13T07:24:56Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50873599"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+   "rank": 8,
+   "url": "https://www.mjanssen.nl/devbeacon/",
+   "metrics": {
+    "points": 10.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-14T15:15:28Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50891117"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "The Superpowers plugin is probably making your AI coding agent worse",
+   "rank": 9,
+   "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+   "metrics": {
+    "points": 9.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-13T00:33:44Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50871497"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Pentest Agents Are Now Running Supply Chain Attacks",
+   "rank": 10,
+   "url": "https://safedep.io/blog/artex-in-the-wild",
+   "metrics": {
+    "points": 9.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T11:50:20Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50934393"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
+   "rank": 11,
+   "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+   "metrics": {
+    "points": 8.0,
+    "comments": 13.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-11T00:55:09Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50847102"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+   "rank": 12,
+   "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+   "metrics": {
+    "points": 7.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-13T03:32:38Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50872590"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
+   "rank": 13,
+   "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+   "metrics": {
+    "points": 6.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-14T20:13:20Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50896342"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "rank": 14,
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "metrics": {
+    "points": 6.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-15T03:30:32Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50900592"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+   "rank": 15,
+   "url": "https://github.com/openspans/openspans",
+   "metrics": {
+    "points": 5.0,
+    "comments": 2.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:33:08Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936318"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "AI Agents Enable Mass Profiling",
+   "rank": 16,
+   "url": "https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling",
+   "metrics": {
+    "points": 5.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-15T17:16:42Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50907637"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
+   "rank": 17,
+   "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+   "metrics": {
+    "points": 5.0,
+    "comments": 1.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-14T08:33:21Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50887130"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "The Superpowers plugin is probably making your AI coding agent worse",
+   "rank": 18,
+   "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+   "metrics": {
+    "points": 5.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T04:54:24Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50915073"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+   "rank": 19,
+   "url": "https://github.com/pandra-io/pandra/",
+   "metrics": {
+    "points": 5.0,
+    "comments": 0.0
+   },
+   "keyword": "AI agents",
+   "published_at": "2026-12-11T15:52:00Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50854743"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "rank": 1,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3amxTSTVOV3pKM2I0a1pwMFhVSmgyZjNFOTA2dmh2aFNZaXlLTHM3NnU2VXlQVTA4czFqMVp5em1IQ0VRdHo0TS1OYkRMNmE2cDVBZVFJQ3NTM3pjVTBiRUJJVkp2alV4VW1Ec0xlaHZUQTdmOXhzbWt0S2pDUdIBgwFBVV95cUxPOXlCU0NlR0dtei1UQ2R4cUxpcF9qUS1hb2FUTDlhN005THZKdnJzaDNuMndzTXktRWxaN2tVckRQTWQ4LUJLdFNUQ1NreFpKSlo2MU15cmdxSWhyU1VGRngtcnY4dDFYcEpTS0tHcE1lY3VsR19UR011QWVRYXVOSWo5NA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:30:01+00:00",
+   "extra": {
+    "publisher": "CNBC"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "rank": 2,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWxxd2RvLVZINjZsZ1MwUjZyeldyVzVOa25Fem1LUGxIVlpuOUF4ZzhsSlktWWtGZHpMaXhZTHRfdXVra0NGZ25SYllSUF91RVUxREN5cUJzNjY5UE12S3RSYnRURVI0ZERFSWR0WTEwSmRaUG1LdU1GQl9STWJockNBZUVmeUN4Z3FJSGFtOF9HZVphaUNkMFdZRjNGVnhqMEJjUkJUTDQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:54:00+00:00",
+   "extra": {
+    "publisher": "The Guardian"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic's AI agents make tens of thousands of possible biology breakthroughs",
+   "rank": 3,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemdRaGplTUFPU1B5eFktY3hDSUdZNmlFbmE0SmhtdmFWbGstMFBlV0k4MVFhSzlnM1lTencxX2psM2trM1ZiRUZ0TWFRSXl3UFBETmU3c3BzRzlfd0tLSGd1VXp5eTlqYThIT0xaSmQ4cGl4YmtmWmh1LWxJbmdSbXNkZkYyblFBZnhnb2dQUm1yZkhGeDRNeURhdDFwXzVfLUtxVkpybDYwZy1sNEE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": {
+    "publisher": "Fortune"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Encouraging Autonomy In AI Agents",
+   "rank": 4,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LV3dwNUU4cnd3b1ZSbEYyeHdsdUNXWFc5Y2laU25LT0lqNk91YlYwWDBfX1dyTWVqWFd6b2RtOU1Dbm1tUDNFRGlVTnJGT0NIcl8zY1NQbVJ3Tm1Ba3FqNzJLbWpiVGdkMVk2NGRaajc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:15:22+00:00",
+   "extra": {
+    "publisher": "Communications of the ACM -"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+   "rank": 5,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": {
+    "publisher": "SiliconANGLE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Microsoft says AI speaks in a secret 'neuralese' language",
+   "rank": 6,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDVYNXJVZ3VYWXJEU2JITksyazlsYkwwa2ZEbnVacXcxTmlrSG9STzdGOXlGbnN2d3N4aHBaeWNmM1VGNXFCWVlzd0x6UHNyWl9TZTRBTy1aaDAzUWR5ZG9pR1pES2NMOUdCTlhabS1oTnEyaTU0VWlhU0JjVnkzeEZLTQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:13:24+00:00",
+   "extra": {
+    "publisher": "Mashable"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Eli Lilly to build drug discovery AI agents with Edison Scientific",
+   "rank": 7,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0YTZaRnpEeVlXYzhMcHRCQ05od0U4cTVNVmg0UGJUZzF2Uk9temtXMUhYaFJyS1JlSXRrREg1N0p2M1JEb1YwUXVRbTdQVGwtcTBn?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:27:07+00:00",
+   "extra": {
+    "publisher": "FirstWord Pharma"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "rank": 8,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGJEeWNnRHMwT3V6eWI1ZFh4NXBZNVNHbURtbUF6ZlgycU5KMjUxbVFQYWROSXBNR0JnSTdoenlmRHh4dWUxMi1sV2lBcU9GTldiQjNGNlN6ZThXbGh0a0s5Z0N2QUY1V01MSnliY0JNbzRWbGs5SXNMSzFrSVpTaVBGME1CYXVaX2UyNldGMU5WMjZrc0VUM2JFSFJjdkFP?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:41:20+00:00",
+   "extra": {
+    "publisher": "The Decoder"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Can AI trust humans? How we treat it may matter for our safety",
+   "rank": 9,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlX25Ccmp0WWFEbFpVNzJrLXp0TFhoNlVSdExaM0pmZVpXMDNCTTNoTlA3N3NkUWhKUlo3dzhNYkNTOXdzckJFdmV1WnB5SnBRR2FZSDM0aVNTS0JSZDQ1elYzUGlLamE5?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:00:10+00:00",
+   "extra": {
+    "publisher": "Tech Xplore"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Accenture’s 22 AI Agents Show Where Managed Services Is Headed",
+   "rank": 10,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbk1YU1lhaFRiaDVMaDE4WkV0WUNSQ1QzTjZqaVdxYU5iR2xHZ1B1THNrWFR1eHdtMTkwQWdINzdMTmduUnRTUTllckRXOEl1Z1QwMzdXVGJnZlIzUVUtQ1ZRdmRUX3dXUWxEMDJjWThUd1lSNVVycDdScjlkaDNZRVBtVDNXcERMRUVhRzVFZjcyZHZ6bFhYYnpnaw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:59:00+00:00",
+   "extra": {
+    "publisher": "CRN"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "rank": 11,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzZ2WHdmamc2bEtHLS1zTWRBY2xmMVcwSjhtOWZPbjVkVXh5WmphMEFmQVVUYXA1VEswaVk2bS0tdFQxSGZMSHg2UmpwRHpNTzZTZWNpZElUNUxBTFE0LVdqNWxBSmp0LTh1a05NczV3SXh2a2JabWVabUdrRnZpNWJpNHA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:49:00+00:00",
+   "extra": {
+    "publisher": "The Hacker News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "From Licenses to Consumption: Budgeting for AI Agents",
+   "rank": 12,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnZJN0xLVmt1T01hRlV0VGtNYnJGdVZ2TzdRaGxrSU4wM2NoQUpvR3BPRVppQTJrUWJkWHR4N2V5UkZqSWxjVFUta1UxXzhHbk1jNDhPMDktbG5xRHhHamRMWWZ4Q0x4cXBtN3NlaGlsM3lDUVNXZ0NTbnFKcVVXQzNjXzRCd2JqZFpKdWk0S1pHcTg?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T10:27:28+00:00",
+   "extra": {
+    "publisher": "Bain & Company"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+   "rank": 13,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNk51WHZ2LVlwWHV1N2NSMmRuaGM3Umdfc0xFTlM0cXNpZC00Rlo2V3BRcGlxMXJYdWIxcE50LW93YTl1Ull6RUxIRWVuQWhySkdkUU9iak83RGF3VTdXRU1aSS1wUGppblNyb080bzRsWEJ3d2R5c0lPMXE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T20:45:00+00:00",
+   "extra": {
+    "publisher": "WIRED"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "When AI agents do the shopping, who owns the customer relationship?",
+   "rank": 14,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DSXNkamhmNFVTWGpES2lWM2FLSGlIb2tVS1piLWltd0x4YVpHbFdaZkFseWRXMUhvRWV2b3Nvam5YaEJybUFOTGcwQ3lKNHdESHRJbTNOclJwX2xTUnFLYWVOV0VJLVNZZXlYckIyb2U4cEE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T09:55:00+00:00",
+   "extra": {
+    "publisher": "Ad Age"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "What you type can leak when AI agents train on your device",
+   "rank": 15,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZU9CbXVGOXFQSzY5eFJNdDRwQTB2SHlUdTg4elN5ZGtwRnhEWDZ2Tl9WTVVJQTZpaWtYS0lxcEhwNmJfMUF5NnVFczk0Z3hEaEZJcF9NQmtlMnVXb3NuVnRpVGlFbHd6VjBHOWl4SXRocUEzVVE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T06:30:47+00:00",
+   "extra": {
+    "publisher": "Help Net Security"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Kernel Gives AI Agents an Internet They Can Use",
+   "rank": 16,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHRrcjRrci1oM1FBVGVBTmg1RGgwYlM4eFVtWV9ZMDRvRk91QklEUjdxbHBmZHpqT0JkNTR6YmlFOG12Z3pDN096T1phZzlWVTJEai1kMmw4RmptMlczRC1sMVMxTlBJbG5qZ3hWR1FTMXVJek1RQ2k1MFN4SEhfMWVYOFcyc0ZPSzBjWTAtX2xaWGJVMFd3cWk5TXg3ZmJrdC14MA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T09:06:41+00:00",
+   "extra": {
+    "publisher": "PYMNTS.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+   "rank": 17,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlVVWHJ4cGJiWTlnN3RhMGhBakJOUlc5TF9KaGJqZEVpa0dIMmxBSHRnLXNkSFROZi1mRHF2VGpfb1F6OFdtZjd1ZWVyRWxVSzJvejlsLU1HdmZzY05CQ1J6SUMwNWJlbHl2TXlOS05tWXpEYW1USzJOZjUtY0FCMHlvNHk0S2lBTlE1cEc1VnlDU0l1N0tLTmNBVEdtTWVLTzdiRFdJWEN3OGxLeEdocg?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:05:00+00:00",
+   "extra": {
+    "publisher": "SiliconANGLE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+   "rank": 18,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2luZmUwZDh6bHdYNEpfU1dLNDdFaVNDdWwwcnZ1dHdqdjZ3RTB4eTIwWUR0YUFkY2JnZ3ozZ2lEajBOZHlMWF9QTHN2VkQ1a0xGT3RZUHhoM1ZrTlNmS211QVM5dE03cEp4VWlxUmx4RWM4elJGV1A0TUcyYlEwTkw3TzdwU244U1JBQjJxWkFGNXhwVE5iVF9HTURkSHgzVU54dA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:00:05+00:00",
+   "extra": {
+    "publisher": "Help Net Security"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+   "rank": 19,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGVFNEpfQXVneW9qanpVRDVBdVBFR1UzdnFRTHZ6M0ptNU9DWjVORVpYSWgzZ1JCQ1dqcDdIMGZlSDB3V3lFX1Z2Q1BxWXlUazhzRXR2Nm1haHJTME1PSlcwMkJyaENKTk5sSWlpaHRVTHF5TXlYRUw2YUY0ZGs4bnF2SVAxcjFhTGY1YWktdm9TSVQzRzlGVF9MeWRsOFVVVFpXNUJZQ0o?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T12:00:00+00:00",
+   "extra": {
+    "publisher": "SiliconANGLE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "rank": 20,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lTS1wV1pwMmRObE9iYlJtQ1BFM1ZRMXV4b21MYjhEMEFFaUtKMXh3N0h0OUpEWEpMcnRRcGZhakxqeHdJUmgyMTNiZTNOR3FXRUZaOWt3RnZTV2dBbVZSejNTWU9iVkJGSGtUNUs5dVNteXRkdDlJNEhBWFE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T07:07:58+00:00",
+   "extra": {
+    "publisher": "Help Net Security"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Newo Enables Partners to Deploy Voice AI Agents Directly From Claude and ChatGPT",
+   "rank": 21,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnUxUUhkSno1dlNsZGtCZ1BzamdVUXZnUW9KWkxBZHpqTlhoaGVoQTM2QUowdHFYWVNtSnlwaS1oZllSeGgtdzdCUE9sWkFOSzc3TXhUZ0tDYlFMRXVyWXd4anVOc3Fnem40YWNfdlBGM191Tk5KMFFsWmMzem1KcW5lT1JtLTRYeHBSZmxpNmNSUEFZMm9EV2xsbG1hTkg5clVMODZ2MGlBNEd4dm81SkYweWo1b1VmMFpkdWFwT3JmZnloSlp2dlp0N2dJSmFKNDlKUA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:50:42+00:00",
+   "extra": {
+    "publisher": "Akron Beacon Journal"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Exclusive: Circle cofounder's startup Catena hires first CFO to help build a bank for AI agents",
+   "rank": 22,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWTJVMURUYXhwT0RCMWdwUEh6UnZvU2NsV0ZveERxOVZDRDkxcDJRX0habnVKSm9DUE1pX3NVRVJKNVF3UVJjQ2R2R3FodVBQb3QzZV80RF9RZnVkNzZTdHpqSlJpZ3EzNXRGTjRPUlBlYVpPTGlBcHpvMThpZnN5c0YyVVFqSGlLaUc1dHl0eXlONERCVVJETWNrRWhJc1l5aVRRZTBtRUhJeUlRQ1Uw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:00:00+00:00",
+   "extra": {
+    "publisher": "Fortune"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Google’s new test for AI agents: Don’t take their word for it",
+   "rank": 23,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tOGlFY2FmU3ZGeC1YbjlwOWRZOWs1YWhmUmJhNG5TMWF1eXgtTmFtMnBFcDZXWUI5MUMxV2diRWlQTFZVYXRFRnFMQUlacmNDWEFTTlh4bXYxODNGbkFDVk1Jbm84ZHM0MThRbWZGNGFPbm5WNXc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T04:40:24+00:00",
+   "extra": {
+    "publisher": "Help Net Security"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "FINRA’s 2027 Oversight Report- AI Agents, Prediction Markets and More",
+   "rank": 24,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWVEUGQxTm4xNndHbDZaRDV5bDNJVTlOOTRKTEt4NVFaUmdVWFJXTF9MOTdjSlpOeXdyTWZPbHdrRE1UZDhYVG1wUVZvY1c3Q3hfVUZhZ1Y1Mk9fUEZla20xUEc4cHZzdjhBWmcxX0tRQ3pUanVTQVMzZzJWeWlNeTE4SmstQ0NlczIwbDVHb08zRU5sZ0hwSERnY0d1eS1H0gGmAUFVX3lxTE9CakNVSUVaX25qZkdsbGJEWkE0bEVzLWcyQW1CMVdrR2U4ZFIwWjJUOVA1cUtENjNXUlFZZ3ZUMFpLczNlSnhqLXdUbnZZTEsxRTIzLTVGX3BVV0ViVU56TkktVmpCajAwSF9kSGsxNEltaXJHOXJpTDRzT0kzSkRjRjZUMkp3M2JpT0VCR3FHaTA1U0F0QWJsX2YtSE9vVU9DV01TQ3c?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:44:29+00:00",
+   "extra": {
+    "publisher": "The National Law Review"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Keeping Humans in Control When AI Agents Spend",
+   "rank": 25,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmJRZ183cVRKVVhqa3gyUHd3ODZIV0pXenJrQVpqVEUxQjd1SlowMzd0ZmxuVER4QkhPQlkzSnZCQ3BBbG0tUjZQbXdhMHhQUUk1dTRJcHMyNDliWk90eWhfbHhoYllJNGUwM3JMb1NBVGQxZkN0M1otQ0JPa0tkc1VTTXhaOUtjOFBHaA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T10:49:28+00:00",
+   "extra": {
+    "publisher": "FinanceX Magazine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Why CISOs must view agentic AI as an insider with privileges",
+   "rank": 26,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekxvWE9FVW1rSHAybXNOc05GaC1MR1dLNWdDWUd6Y3BuMVhrUVAxWjNhNjJzOXRzNlhMQ3FkYjhBSDlzeEpoNzJTZ185bE5heVh5Vy1tajFRRk9aWnV6c0hpQnpwR0Q3M01DRm10S0RaTkdQQ1hSN080SG5ZRkJnUUMwU1p2NkxVbXo1ZUNYMXE0WlIxZU44UzdTZWtrU1ZjV2c?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:33:03+00:00",
+   "extra": {
+    "publisher": "TechTarget"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "What AI Agents Need From an IC Layout Signoff Tool",
+   "rank": 27,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUFJBSm9iNVBHZVk0SmpOY1N4S1FNZU5LU1dDVksydGcyQ0lEcXlaUThGMkkxajBZTGcyQkYzejczU3NuQS1zRHhvaHdCZV9tWllEYkNmNW9veG1SSjJPMWNoTVRTcEZrdnNhNjllLU45TGsxQ2FINnp6M3NLZEtvaVBtaVZYQ3hkOGRfTEZpbEJodVlMZFN3cTVQWUNmbllhdUpJbA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": {
+    "publisher": "All About Circuits"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
+   "rank": 28,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd3dFSUNXX3NkSE0teWtZWUxDMjRhVVVETGhNV1Vhd1BGRVNBb1VBYndXS1lJalhsN3YzeGlNRUtRZ1k0YnhIXzRjcUJySGZzV1FzUl9Db0N4ei1mWlNMcWVTSmQtNTQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:00:00+00:00",
+   "extra": {
+    "publisher": "CTech"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "rank": 29,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0hoZ1FpZUV1eTNCN0VHTU9XQ1M2eTlnaGFhbFpETU5BLW9uZnpiTXV6amJxc0VGSVFDYzhkQlVEdXBkcVRWSGU0X0duYVJKM3NZQTFwNEU5ZGxBRm1nSm9lcHhuS2g5dkZYZDhIUGFRQXdKQWJ6T2V5NkRuNEpBR3o5bGc3Nm8?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:30:00+00:00",
+   "extra": {
+    "publisher": "The Verge"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Hops CEO: AI agents need a shared workspace to break the software bottleneck",
+   "rank": 30,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEw4b1RpOWZ1cVc2RFlhdV9uaEpEWS05TVViOHBnWE1xeGtXbnZCRW5xY2tlWWtHamVrX0prSk8wbnROTTdobm9DemliVVI2dGRXLWN2dlByWXQwQ1VxT2toNjdpbDZxWGMxZml4bF9jUDE4ZjY3ZjRqMi02Q3E2WEM0eG0zQVc0RVAzRzJOal9NMkl6dnp0M0cxWU41YjdyUWVRZW0xV1JCcFZhbDBkUEdhb2ZEY2hpaUtBX1pIa1Bhb2JGOWRaNmxUZE0?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:04:32+00:00",
+   "extra": {
+    "publisher": "Computer Weekly"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "WitnessAI launches intent-based security model for AI agents",
+   "rank": 31,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGJWZUdPNDZPQVdiM211NmRpT1QwMDhqRXR5TTVqVU1RSG9VODBGV3ZyUDNaeEJXNU95Z0h4UzJqLVlCNmtoOHFlY0N1RTFSTlB4bnFVc1JoU0pVT3NRYWpyM0o3Zm9USElJR2lBeDBtbVdPd2x1MlJ6YkpBTDdOc1NJSmVPVDZUUTdlV3A2ekx5Yy1W?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:54:17+00:00",
+   "extra": {
+    "publisher": "SC Media"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Google's ADK for Java 2.0 gives AI agents a flowchart to follow",
+   "rank": 32,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFFqRkQtU1NlWDR4SmN0ZENlcFl2MmN1ZFRfeW53QnI0ZFRQelRIejFKM3oyM0VBTTV6WTl2VkpxVjN0VWhPRHJBM0tlOWpqcWE3Xy1wRXp1eXk0UTd5Y19VeGl1TGRoRTVNWFdrQl96YzNHYU9IUDVMNWVnMF90Rll1X29kQzA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:50:07+00:00",
+   "extra": {
+    "publisher": "PPC Land"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "JPMorgan Rolls Out AI Agents for Advisors",
+   "rank": 33,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0ZEcVluLUxMX3g3dzZRRGFkUEN6TGZmV1NvODJBSVBscG05OExVQkNHUzcyTkU0QXNaWlZLVVFrVmRRQ2xNUlh3WTctWkRxaTZQX1ZGWmY2cUk0MjJYRlNlanVYVTJYRW16NU02X3BRNzhNMkJ5YWNfNDdCam1LYjNuY3ZvLTkyTnItZnRCaw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:36:00+00:00",
+   "extra": {
+    "publisher": "Briefs Finance"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI agents could be \"completely transformative\" for architecture and construction",
+   "rank": 34,
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T10:30:00+00:00",
+   "extra": {
+    "publisher": "Dezeen"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Who Should Permission An AI Agent: The Bank, The Card Network, Or A Box In Your House?",
+   "rank": 35,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVI0eVVqdV9jWFNzLWFFN2RoSXJsYjVyREd5MWx1bmlkdDJrU1NVZDh3bUFhY2F1NmpSc1VLYTJJVmM4ZU1KQURET2V5eGdrbjJXSGpmbjN5dDlmY2tPQjNfdDZRMXMwSkRBV2FSam5ZM09WOFRRclNWd21fQkdHeGZnZzRiZi1YNDFRaUQyUjdqc1ktYjF0NF9nZldlSEIzV1B3bFNNNm1rZFJrSHB5b2tNZGdHYXRoa3N1Tmt3VzdBa1FGTmJvVy1YZUw3V21GZEE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:32:00+00:00",
+   "extra": {
+    "publisher": "Forbes"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Adobe Targets Personal AI Shopping Agents with New Commerce Tools — LBB",
+   "rank": 36,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeEtBTFhsOEZHYmZtOElLYUxZZkVyeGRTRHI5dkJfalA3SVhWN2tCeU95SVE4OXRPY1JSbHpsaUp0U014djU0YW4tdERpd1RCWHVXT19RRVNYbndPendlakc4RWRmeHEzZjk2aTdXRHFoNDRsM2NuTENhWnk4ZWdmZjdGN3NiTEE3eUVPYUJ5QzVZTWNvZGI0?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T11:59:21+00:00",
+   "extra": {
+    "publisher": "LBB - Little Black Book"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Google is tightening the rules on third-party AI agents connecting to Gmail and Drive — here's what you need to know",
+   "rank": 37,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejQwR3FKOGNaSTMzMnRfdlozaFAzOE9fVjBMZWJWQ09zT0hEa0tTZExaVFZlM2M4Ny11X3VCdXpfS0dETkNMOGlxX08zNGFjX3RoMWRsRHRDaWNGcjZBWXZxcGxibUQwTmpDNDQ2Szl5RnFEYTRQSWJJNWZ6c2hjeTA3Ul9pRlRZdUhUczdXeXJlSFdkSlc2VEZwY3NNRTZXeWtTNVlPZDVLcXZfVmJXYzVDMm5nMlgzODU1TTB6U2NELUFpNnkyWC1SXzBnQ0dqeTJOMmZucGZISm8?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:05:00+00:00",
+   "extra": {
+    "publisher": "TechRadar"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "How to Design Enterprise AI Agents With Autonomy and Oversight",
+   "rank": 38,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdVNpbVFTN1NSTS1JbG9sVUxNWTR1Mm11RUs5bHpKTURrVGx4OVRYZUpyMW1LY0NDTVFJaXN0WHJKZDJhVXZFZ09VRjV2RDBzOTR3cEF4Vm83VjNrNGhfclVwWVFtOUNpVU9PZUJXel9uUXgxZXNlYU8xQ2FuNG5mbjktYkMzSjJSeTdUWEt0SzFyQ0QxVVlFYlJWdU02TEZHQ19R?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "extra": {
+    "publisher": "Mexico Business News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Green Dashboards, Broken Transactions: The Verification Layer AI Agents Still Need in Enterprise Systems",
+   "rank": 39,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1b01xa290eFJTdl94LXB4OUtjUG0yUFZzd2NSWlVHMFVIRnBmYUxUUXM3blcyRTRSVVZlc1dMVFEydlNUYmdsZEw0M1JvQV9SV1pBV2tGUnk1YmpmcFZuZVNLV3cwam1LaTRSZXc5VW5QTW9E?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T12:27:04+00:00",
+   "extra": {
+    "publisher": "Unite.AI"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "rank": 40,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OcDFULWc0ZDBkZDVodDlfXzBsTXRXVmx5Nm5RZWg5WG8xME1EUTNmWld4VURia04wTUpQTktlTDdnaUlBc0J2N2pUTVNiZGc4a2dIRC1tM014UEROVjFvcnY1eFBacEdNX0JXcDJzUEo4djA5MGc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T11:19:03+00:00",
+   "extra": {
+    "publisher": "SAP News Center"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay | NVIDIA Technical Blog",
+   "rank": 41,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlRKekZLODJmdnh6UXdWcDNpaXNFODIyMC1qQThncWhJOGtfX3NMNG1CY0RiVFllSU50QlpscXdCY3YwYzJ3N1B3OGUwMWllbVhwMl9XOXNPbHl5SlFIbGp2WU9yMDNTZTNBTW95clEyLURWYnVxemhXT19HQ0t2cTJBMjJDdy0xdkt1b1B0S2lrNndKUHE2Z09CZkFJX1RzS2Z1eTJuWlVSYzJ2eXMzVDl2Q2F4RzNabmxPVWFhclNibFZoTGFF?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:04:37+00:00",
+   "extra": {
+    "publisher": "NVIDIA Developer"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Why Cisco open-sourced Quarry, its AI agent threat-detection language",
+   "rank": 42,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckNtcWNLa214Rmc5NHJzNFBvSjRhOFJ5d00wOFdfMmc5SjZsQzVVc1BTakNpamVDNEVoVF9DeWhlLVpxSHp3UzRHa0dLQ1JQYXJUT3Ntc05aaVp4TzFRUGF1MnRRalluNFNmTlFXZ2RFSVNHQzJHaE55OUN5eXhEMURJajdKcjdsYUNvMHoxVEs0MkcwakdfaXQ5ZUctSVJweEdmcE5ZRW02TVRUYWMtVUVn?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:47:49+00:00",
+   "extra": {
+    "publisher": "ZDNET"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "WebRun.ai to launch Agent Feed to simplify AI agents’ output",
+   "rank": 43,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWRyMHdQRTkwODRlVHpwVzJJY0lkalNpbVdsb1hCWk4yaFU2WGVqLXI3Vy1idW55LW9Za2ZWbEF3Q3dVZ184RHg3OTBSOTI1b2lTQUhqOFpDWnBCQkpsQkpONEk5dk53azQ2V1RDMmVveVNBVTJVVm82QjdVSXZqbmg4dEYycXhrSlktYmlNT3hwUDV6RHFURWFLdGYzVHVSWGhLUHdRVnV1S0cwbkpoakl3?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:04:23+00:00",
+   "extra": {
+    "publisher": "Milwaukee Journal Sentinel"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "2027 Predictions: AI Agents Will Change How Enterprises Budget for Labor",
+   "rank": 44,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjNhY3B0SVpZSUdUZ3hWZXdpNW5ld0ZKbjlueldVdjAyYWc0cVhrVV9Ndjk0U3cwanVIX2dDYk5IU3dleGNrU3dfZVYxSElVZFNVcWNYZUluUU1EWmhoRXhza2Y1M3E2dGFlemhBWGMtbGwzQURRYjFCRzhHYWNEcDZ0TUNmeEw4Mm8yYTZWVURtZnlqV3JJdVh4VHo4WXpU?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:49:50+00:00",
+   "extra": {
+    "publisher": "VMblog"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Go.AI to Acquire Choji.ai to Expand AI Agent Capabilities",
+   "rank": 45,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmZSVXNwVW5aTkZoTm1RTk5leDdyakg0U1FyS3BRZ09tSW1Fc1lJb0Q4RjhBR3RsbTZZQlotWUFkVUVqbzBLY3g0TnlqekpmNl9iWThZejlNODl3XzRaal9GYkt5RkRZWVNNb0xLdE50d3B6R2dkZzE2bnkwZW1CU3ZHV0I3TnVQZEJ4cHdWWUROa0s2a3FudU1wSTA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:05:49+00:00",
+   "extra": {
+    "publisher": "citybiz"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Solid Raises $6M Seed to Expand AI Agents for Business Operations",
+   "rank": 46,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0VhNHRTVEFwb0s3UTN4bFVSVnlNVk96aGZtRmNLZ1NJdDE2WW9jckkwSl9oNnA2ZUlfR19lZUFJNnZ1V2xHVngzbF9zYi1aaldReVRjVWlKeXZKbEtveWFOeG5MdG9RS09CNGpZVDJyUEpsaWJhQVZtUzFKVUVyLUxzbFpMTkVEa1dNS1JDVQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T12:22:06+00:00",
+   "extra": {
+    "publisher": "Unite.AI"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "In 2027, AI agents become the primary consumers of media infrastructure",
+   "rank": 47,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2g3YlRVZHdDVGluZlZ6dzlvNVZDV2hwS3diUFZ2R3VZMjFmczFnQ05yNGZzdU05Y2FUVy1OMGtvX2M2WjAwVW52Ul9wZTNkS2NWYy02a1lvT21HcTMtUXV6Z0N2UTYwcEt6NEJRcDU1WEh4Si1XaTlfcHMyVzVJdDQwSGt6VnlfWnhOanRURFFyLVVVU3g5T3F5enZjZnc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:34:53+00:00",
+   "extra": {
+    "publisher": "VMblog"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Invisible Today, Indispensable Tomorrow: VeWorld.ai Ushers in the Open Market of AI Agents",
+   "rank": 48,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTldoa0lsazQ0Y1o1WC1RZERMcEZaQjh0aVFnQ2prZkw1eDFxSWFQbjgwbTlIaVFpWlN0ZXBHUEo5dnhzRnFDQnM4VDF3OVNkczFuaWxVeXk1SGU0c191bFI0bGZkU3l0ZjRhVFNiTnJwaFJjS3VXeE1YS0NlNzhMRWk3SWdBZXozNk16THA4SU1Sb2JBaXk4bjJPdlRtc1AtZlNhY3FEaml3a2FGd1BfTlA2Tm1ydkhBMi11dGo3VEVOOWhXWGYyVi12dw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:24:46+00:00",
+   "extra": {
+    "publisher": "CoinDesk"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Natural Seeks AI Agent Aid and other Digital Transactions News briefs from 12/17/26",
+   "rank": 49,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTBfcDlHWG42SEVudXNNSEgwZmw1aVgwNWllWnNmVS11cllFeE9UdDJNcDhfN24zNkI5UFNiS0tKa3hJclVLWDhRT1FJZGxQamFWRVhHZ3VXUXZqWVRHQk9BSVUwRWcwRHBQTWxKWUJ0ZUFBU1piLVhMM3VuZE55dnZlVDVfdWxQZWNGWHdKS0lLdzFLSkRXaXpUeG45QUh4eTFmTU4yR185clV2TmYyLXVxT3JoMVBNXzNnYw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:51:48+00:00",
+   "extra": {
+    "publisher": "Digital Transactions"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Making AI agents work at scale takes more than raw computing power",
+   "rank": 50,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWVsN2lfcExsRWJPZVFzTGRQNUZRZThVRzFlbV9kTENCdDlwWWZuVjBaMWN5MnJ5enI2c2d4SkpWV3JxSXdISFpDaHNtbFUxU0x2Rm1MYy1ndXR2dDM0SW01eDgzV2dxSW5vbngtSWIwUjJWODZvY05ibllWMFBTaHJzZk5lYWpKaW1jWXltT0tQU1ZQR3ZPOQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:41:00+00:00",
+   "extra": {
+    "publisher": "Business Insider"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Publicis Sapient and Ping Identity want every AI agent to have its own ID",
+   "rank": 51,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYlRVeTJ2MF9NRnZCcFF3SEtwQ1RReExzUXBpdlNWdTBtdWlyaXNjQzdoNFNJMGFjWFh4bkx0T3M2bUUtaGRyOThvdlJDcDJuYlpZM3NJaHR1V3BLWERTdWdEenEzYXdiUWc5bE8zSWRUSmFxWW8yNExNVERuWWhaXzBuV1ZSVkYtVVo0aFhaNlFLUnc4UGc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:15:40+00:00",
+   "extra": {
+    "publisher": "PPC Land"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic report finds top staff run 50-plus AI agents",
+   "rank": 52,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdzJQQTk0WkxlMmV2bGt2RjdGR3BtRldOV0JjZEZSR3N4MklfMVpZc3l0TlBrREFpLTVqblFyM1VpdmE1c2JtM2J0ZVVNNEZpdHZhdjBPd0tfMDFoMWJXd21YVWZpRE15ekU2bmRhOEJNU2JZc0hjbFFiS1ZyRzk1amtJeXdGRjh1NHM0Ym00ZTNJYVNrTnFCVkZqZkxob0hhb3c?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T06:00:50+00:00",
+   "extra": {
+    "publisher": "Human Resources Director"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "LiveStreamSalesAgents AI Review Can Four AI Agents Automate Your Live Selling.webp",
+   "rank": 53,
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQank0a0xCSVhSckNRR3ZFbV9GWXpzRTJxdmxfXzIwdnNkczN5cE1TYV8xbDNvNkl0MmxqTHRocjU2MVN1Mm9OU1ZrZk82cVhvN0E3TlV1NVJPTS1oODdoS1ZJemtva1d6WFVkQnZHZ0MwS2w5NXFoQlFEa3hSV1g0WDZMSjNJT1FFMjdWUGhKek15T2pHZ0JRRFBMX1F4djRKOHpBVEZjelo3ZFJTaVg5QnlsNmdfTjMxNFJZZG1uUTUyTVROT2F0bGV1cHdnT0hBZUlWLTBNMThESFZMc2p2REtIbzBXa0s1TGNCM1ZDQXBpYnc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:38:58+00:00",
+   "extra": {
+    "publisher": "The Arab Tribune"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Keeper Survey Finds Gaps in How Companies Manage AI Agent Access",
+   "rank": 54,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkVSa2hsVUVHNDM3Y0pZSlZCblVmZk9rSEZHbEl6RVQyc2V2MzdXZUJnSWxGVFI2TGNfN1hUQVdxcDJNaEh5MkdDMzlPZGM4S2szaU9UVWFHSEpKLU95d3dvamM4bV9CbzF2ZUUzSHlEU01ub1NscG1WTWZycmhULQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:07:25+00:00",
+   "extra": {
+    "publisher": "Unite.AI"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+   "rank": 55,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVQzb3l6eWw3MEl4ZTlnOEZqTjQwdVU5amQ5VGVhNWxiejdIaDNwNmc2dkI0cjd1eHRMYldMQ1BYYWdvT3V0Wk0yOU5pWDdfa1NfRDRIbzFkUm1hR2hRa1JobndQcDVGTjkwZ0REYi1BcVB5QVBsSU1sMWQyckJPakNPRGluQ2o5UzVOcTlCSmtCX0NmMVRGZFN3?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:02:51+00:00",
+   "extra": {
+    "publisher": "NVIDIA Developer"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Keeper Security Report Reveals Widespread Gaps in Enterprise AI Agent Governance",
+   "rank": 56,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGNCRUF5MUZWemQ0X2VuamhXc3hYT2RxdjNZMHFzc0kzV1hLYUtKUmdjUUlZQ2toYjNYbW1YMmRYeVZJMXBhWk9jZUpWbUtvYnZDSktlRk5JM0FXbkNMRlRqcEQ1X2d4RVZKemZHU0pYbUVUajV2VFRhVjhCVC1aaVROcjJVd0sxeVVjN0lNbHVyN2V5aU01V3I3cGc1c2tKTmRzaVB1ZDZabkFNZDJzZUhFT1QyeGRnSlpn?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:38:14+00:00",
+   "extra": {
+    "publisher": "citybiz"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "GCPU Runs AI Agents, Their Files and a Python Interpreter Entirely Inside an Nvidia GPU",
+   "rank": 57,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVRKODNMbjV6WUpsV2pJMnhoRXQtQlE3RVV5a0pSNk05cG41cFhNRDZ6X3JxM2VjRjUtV3l1d2JnaDNtTWlRWHRYMXl2R2F4ejBVMW1OX25ILWZkSjFlSm9zdlFYTW1uNXotVk1CTVVKNE1JSVRVa0d4aEhzM0k2ZVBkNDRObkhTUjdUSDR2NW81dGZSTEI4dEhZZ0VudE1qZ2Zld3I1N3hqTGpSZGIyTmkwaVg?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:08:37+00:00",
+   "extra": {
+    "publisher": "Hardware Busters"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Agencies are deploying AI agents faster than they can account for them",
+   "rank": 58,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHh2VERkSF9pekVXV1cteHR5WGYwWGItMlhWV0VaTi1xbGtVRDBGdHQxdjR0SEN4S2taUE9NTGVsVHhvRE1xYmg3RXJLcGNqVGVOanN5ZVYzODdvWnphVkp2alpkMnRTcGU5T2xmUkROU3dOUVlwTWduVVE0MGhhaG02bUw4c3dMNGFwWVRiMjB1V3pFbmZqb1NnVk9GM29tVFYycHhodzRTRzBWbkxiUjFFa0hlSFcyVGJpSzhn?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T21:51:21+00:00",
+   "extra": {
+    "publisher": "Federal News Network"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Perplexity for Engineering brings AI coding to the Mac app",
+   "rank": 59,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NVNkMtNUVVV1ZRWnplUU1kZUFNZ1NPWXlWSkZEUnNCZWVJSHdERFo5S3JwWmk3eE1FWHo2Yk02UmU3eVhNTFBXemFMUEwwa1d4SWhzQURYYkUxZW9BalVjSkVfaDg1SFgzYzZjb2NLY05QLTlBZmxLOVdFSFhySG0tZlE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:02:00+00:00",
+   "extra": {
+    "publisher": "9to5Mac"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "OpenAI: AI agents overtake chat at APAC firms",
+   "rank": 60,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPenRtcTBXcDd5QVBkaktmbkgycV9mV1FzV01VNk5CaGRBM0h2SlJCTXdHdXBEcXgwT00xM3VYM3ZJYV84SGdCQWVTWFU2bnUxclNaRG5SNVpWWnRaYTYxX3NPZlMwWnY0bG1WMGQtTjRQOGx3UUM0MDhRZkx3ZG1CaGlzcXlCYnNLWXlDTVU4V25FUXQt?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T04:52:33+00:00",
+   "extra": {
+    "publisher": "Computer Weekly"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Adobe Launches Tools to Help Brands Sell to Personal AI Shopping Agents",
+   "rank": 61,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMERoS3RWZUpCaTNXc1JjekN3bUxSaGJOQ09xNzR6WTFYNEVsSEFoWDJWQ2tEX1BUUEpERmN4QjdaZzNRWGNuN0xZVUI5bkxuM1lOX21uTHhlTVhsNG41STdKMVFJenVrTklaNWxyd2NHMk1GbGZXdUFLWWFfcGtIYTM3aW9GNzFHMkVYaER3OTF6Y0VVdEtRQjZGcTVQQmc1d2Fz?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:15:00+00:00",
+   "extra": {
+    "publisher": "Technology Org"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "rank": 62,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmpYUE1hWlNpQk1vU2ZkVXM4a0JpMW9iZFRBQVprNkxZd0otNWxNTFU2YUplSTJTNGR2b3llZ1FjV1Q4VmpQeDZiSlhGVjZaWkpBeGd1YjlRU1l5dHhvcTdWS1hUWmFYU2VRUXRMUF9aYWpZNGQ3cDJIRnNKSUJBLWRsN3hRVHNSVUxPb1djczJETXJxNkpBeWZYR0M3c0ltMURZ0gGoAUFVX3lxTFA5TGlMQzZvUEZEVkhxdnJDdmdRbnBtMTltMl9ha19PaGhtWjJ2U0JwOVlBRGJFTTQ4UUVjRGhjU3Z6RTU4OGpQckNydEhnOXF0V1JhRUF4NlY5a2lFamx0c05MQTM5SjRlVzBudFBZVkhMUmhTWVRMTVUyV2t5ODMzZTVrZ1J4aXczMzlmd1RwR1BhZk5waENNcWRYY09PUUw4OXV5ekpvNw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T04:32:59+00:00",
+   "extra": {
+    "publisher": "Al Jazeera"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Google's Ask for Me placed 80% of AI agent calls to businesses, Invoca finds",
+   "rank": 63,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGlMRU4wdGZLSGpSZUUxVGJJRVJrRDFXRnZnU0VNal9sZmhqTDlEXy1jOHVEMllJT1F4QnRLT0ZzVUhwV1ByV3pmS1diWFhRSXpYSnowZVk3cjM1VGVIM3hMbC0wT0ZCX3VQZjlYQ1doeFZmWlJxQXl1U2JRMnBDZWh6QTBKalRmclJYNnkweVQwd0dUZXc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:06:02+00:00",
+   "extra": {
+    "publisher": "PPC Land"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "rank": 64,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JdF8tTkR1WmI0MzBEOUt6N0otYzhVVVByM3lkRU9TTEQ2Y2VvRWVTOEtzWllkYTZVQWN6dlctT3JDSEtWeC1rc3VWZWRhV1o0VEw3OGRPQQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T17:57:36+00:00",
+   "extra": {
+    "publisher": "UN News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic reveals trove of biological targets identified by AI",
+   "rank": 65,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHNxbFdnOHJXMGxtSkRubWlZSzBtZF9ucmpBbWJrZ3AwMGVQakRTSkF5aTdRalc0ZFJWNzlwYmQ0aFlVZDBFWTk2cmtZenE4U1FqR3ZNYlM0YXVIYmxXdXRka2w3SG9iN1puTTNicW5zZ0M1eDBRX0VaMHBhSS0zQ2F6STFZRDlIa1IzRzQ5NA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:19:13+00:00",
+   "extra": {
+    "publisher": "Axios"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "‘Bodes Well for Starlink’: Elon Musk Predicts AI Agents Will Send Bandwidth Demand Soaring 1,000X",
+   "rank": 66,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaG5haGNyYnlWQUVxM2tJVy1QV3M4MEMwb1Q3TUU5YTJXZXpNZDhkNUxpWktSU1Jrak9Idy1hT2Vydl9JS2l4endOWlJ2dEJsX2doTEVUZmR5RmNPZmlnNUgzbDEzQ0Y3Vnp6Ri1QQmh3cHBJQkZEZ2ozTFRNQ0VYTGRXVFNNdXhhNWFsU0M2QVcxcUFJWjhfcWdvYzVkcVlHOTUteFI3RmU5bWJXTXU4QUh0Q1dYLVJiazNBRlB2RU0yVFJUdEtlbmdaN0VMNlFiMnJ2U2x5LUllYkJFenFv?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T07:26:03+00:00",
+   "extra": {
+    "publisher": "Benzinga"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Go.AI buys Choji.ai to bring coding agents on-prem",
+   "rank": 67,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTc5c0QxXzBEVTNmZHZ0Qi11cU5jMkpNTE9aQU1kRTZCQXRUNUZ3U3ZPb1p3eUtpQ2hHLWJtYVZIMVpndHA0NWFzX2hKRkpMSDIwbm0xOEE1YVhJVFM0Nmdya3VkZGZRamFWVFltQy1teHJGUVJrWlpoTzlDRXhUV25JcERfSDFYdTFEZQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:35:10+00:00",
+   "extra": {
+    "publisher": "Dealroom"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Opinion | A 1950s tragedy taught the medical field a lesson. AI can still learn it.",
+   "rank": 68,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQS1ydVlFMlpySVJjdlYtRzZ1QkZUblozOWNab1Z1ckVVTXgzckNWZFN5a25PWENmV2FPaURZcS1XMzlob0UtaVpleF8tWDc0Z0ZabVFvSGJoQ0dLNjFaNmlXR0JEdUFGbVU1RzZGNFFyRXZfMnJDWUpKTmd0NFlYdGlnSEVaeVc2bkxmRXhpTlQ2Z0dW?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:04:03+00:00",
+   "extra": {
+    "publisher": "The Washington Post"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
+   "rank": 69,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:33:38+00:00",
+   "extra": {
+    "publisher": "The New York Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Your AI Agent Can Read the EHR. Who Decides What It Can Do?",
+   "rank": 70,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZXh3NkdsdDI0UXJ4Q29OWVN1Wml4aWYwREs4cW9JeVc4YnRrZVgyd3YzemlHRS12Rm5OQ3dUVVNabnpXVnh3bGt5dUZkR1VxUWJtLTJnOXpxRll6bjk1UnlTM041Sndh?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:14:41+00:00",
+   "extra": {
+    "publisher": "Unite.AI"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "JPMorgan Stock Forecast 2027: Could AI Agents Drive the Bank's Next Wave of Growth?",
+   "rank": 71,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTRKY1pNTFAwSTRQWVJ3aGdWTUMxYzgzcHc0dkJiQmtpTUswTEV1UHFPZkQ5QTdzRnNvNlZvS3dhb3pHbmpyS2FLMzl3NVV5b1Q3SFk3MG5kUmMwQzJxZkd1cWw1Nk5iN0hKUHBBZFVIcGFYU2p4Q3Rtb05GaFVnc1pkY0tqSWs1b2RoRXZYazcwSTZuTVZIdjF4RVZIcHVDekhrTjJFSEpISzFreW1z?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T16:53:53+00:00",
+   "extra": {
+    "publisher": "Coinpaper"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Personal Agents Struggle with Emotional Intelligence",
+   "rank": 72,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTI0SUZ5SEhpQmtCRjhJb2FFZW1wYzhpRU1EMXpabWZTOG5PaE5TUkJoUV9NUmcxZU51RnJrcTNqRXhtb1phX1JhTW1oUUtKc25GNlNIcWNfSW9CajFkYklIdFNPR1YzbFB4NnlHclhvM2h0WGdHZDlSNXdyQ2R0NFU2NkVDX0lSbW9Tam54alo5OHAyN1dZSXhUZEVjQU5uRGc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:01:00+00:00",
+   "extra": {
+    "publisher": "The Information"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Brian Armstrong Says AI Agents ‘Substantially Outnumber’ Employees at Coinbase, Like Anthropic",
+   "rank": 73,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbEdTU01WSjROb2s2ZnhxdE9MVGYxV1J2RGN1eG0yYjRXUklERU96amZ2QnRZT1JQemJHb2pHTnFzZVVlclJGYlpUUmh4Z3hXekRwbjJRSHRTdmtCNVZXRk5DMFRveU0xTzQzVlg4bi1hOHU2cUlsN0VqdjlvMHJNN0hJS1h4U2NCRm0zUi1vOHgtTUFia3p0ZVBWeXJId0FmeEhqSl9aNUgwLS1sQloweXFZSW1PU3hDdDZNUHEyd3M4UjZBTWloVnAzcTJHdFMzYnNxeWFlUnpuRk5xTE1RTFBGb21oRVdK?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T08:16:32+00:00",
+   "extra": {
+    "publisher": "Benzinga"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI agents are running into a busywork problem",
+   "rank": 74,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-15T19:48:51+00:00",
+   "extra": {
+    "publisher": "TechCrunch"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Platform Teams Can Govern AI Agents by Enforcing Rules Outside the Agent",
+   "rank": 75,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1lvUTJPRzBzMk5KMldFUVJYSEtkSTY3SWNuLVZiYlEyVU5RMUJUOG8ya1dBTUhDUVZ5YXppLTBsemg2TkZnZC10Sm9pMHRvUmlSZ29TWEp5eE01TFVoVXpITUpqTnF0TDVyQUJTaE8wMWFCLU4yb2l4Y0hxMmVrTFBBWEtKWE1lVnA0cTdrT2NhcUtIYkl0R2xSZDJySE5tY2l1LW1UbkgwNkI1MzF1OGY5Mm8?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T20:40:57+00:00",
+   "extra": {
+    "publisher": "IDC | Trusted Tech Intelligence"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Resetting the limits of enterprise IT",
+   "rank": 76,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVNzQVBUSk55eHFmX3NNazA3MmNvRkFhc1pSeEthS1BSTHpNTzE3aEc1bmE4M1hqdFZoWEI0bXh0Xy1JMzB0eEZnNE1lT0czd004UnZZY1Z5NklCYm1rTXZuT3BCeHFKX3NHd3ozb21BZW8xVlJ3WkkzaVhMQTRjM3RLUE0?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:55:53+00:00",
+   "extra": {
+    "publisher": "CIO"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AVerMedia Launches SV111 Tiger to Accelerate AI-Powered Vision AI Agents for Smarter Cities and Spaces",
+   "rank": 77,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPek0tOWhYQTFfQTU3dl9qSXZiLVZ1VTdMZlN3MHdTTF9CeFlEWElVRl9YbzFLcFl3dnI1M1VISWNpaTJwQkQ2MjlSTnUyUWlHQTF5OU5PbVZKbm82dzJzRUJLQmlSLW5teG5UaG1IdXYtdUIzdFBudTN1dDkxelgzLUpkcXJvOGNyN05tTS1zb1ZWZmxqZjgzUXFxdlRBbkppTkRXUGFuQ3hXSzZldzdpVTdfV2dBRTUxZ0Ria2tuQ0V2RERQSU5vZ3JGT1d2UGtEWUpuUUtSOW9kcndWdm85TUV0YlFjN041MnVQd0tNUWVXdw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T10:20:04+00:00",
+   "extra": {
+    "publisher": "Akron Beacon Journal"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Cyera bets $1bn that AI agents need a new security layer",
+   "rank": 78,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFk2ektSaUlFR1ZWQkJkY0RRUVIxa2o0TXJVaVkwWU1hMGJ5SzRxRTc1ZDR6SmxsRkRCOVIzZHA5a3lRT01DYnctbFhYYjA3dUMwYk1BNlpheDltV0RYS0taMVY1cGs4QkhKQS0tSDFKTW5DRlVpQm1HNzVzY0VyUlFya3RrLVViejBsWk96cHVDeGha?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T09:37:45+00:00",
+   "extra": {
+    "publisher": "FinTech Global"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic and Arm Extend AI Agent Control of Physical Devices to Sensor Chips and Robot Fleets",
+   "rank": 79,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeW1sWThEeURwbWNXNVNST0xhX0pfLVQyRmx0T1B1dWZpeThGbVJjSG1HTU15QXpTeEdQR1NLeFRhR2pyUEk5QUNsdjJEOU00UlJGemVSSE9sOFRLTGpEMVZ3UGNYS3k4OURLbGdPRTdjczhmaG5vbXJ4OUJtXzVEX3dPdFU4aFlUd3ZQUlVHdGJSX3p5LVVmSUdyMjFBZjJRNWMyYzZfTjNNN3M5V3V3dnFSUUVKVHhhSUxoVVMzRElRWWU0bXVPQWdWSXota1U4?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T11:22:38+00:00",
+   "extra": {
+    "publisher": "Tech Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI Agent Platforms Battle to Lock Out Rivals",
+   "rank": 80,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekdiamVqNFZpV2wwS2EtZ0p3elBBX2I0aUNFSkxhVUJ2a3lCbHBKc0QwRTVnRVBIcFNiZDlHaGgwWVA4WEttam9uWlJnd2V2WlNRMzd3Zmh1R0RHRWlLRlZLejY5TWNITVRvWUhBMGJLM1pQQ0o1akdVcGdTSUVNclFaZUtIV2lY?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T15:37:10+00:00",
+   "extra": {
+    "publisher": "조선일보"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "WhatsApp AI Agents Get CMA Reprieve",
+   "rank": 81,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYQXN3YUJkZmZoM2NqUzhmczF5Wk1TU2NzMGNtZmtfZkJFVUMzZHdRMDNlRU9ZNHNuV0lFUnpkeXdzTGhoRzVqdWExc0luRml4MXJmVzZHY3FkanN5VVVOY19GbDhDMk5jdTN3dzBCTm1UT1UxaUZSYw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T12:00:02+00:00",
+   "extra": {
+    "publisher": "App Developer Magazine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Transmit Security Acquires RainGuard AI for Agent Threat Research",
+   "rank": 82,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONlVmTGpMc1o4MjM4UE5QVF9EQldMTkdrNHdSUThxX0VBMmxJR0dhSkgyNFZ5VEk2WUMtOHhxX1NZQ0VPSVB4NzZEaFAwZlJ5dWc3a3FvZDRRZE5aMVZRN20ybWdCY1VsLWtIMzQwSlNyR3JqVFFiT1VrZjk3UENBOThIYS1oazgtZm9Cc1lHTUk?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:38:04+00:00",
+   "extra": {
+    "publisher": "Unite.AI"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "rank": 83,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYldlX3k2dXN2VnZDMGwwc05kay1Gc242UVdVLUQtcmNQU0FKWGNuSVlSRXFIZmJ6YkpCaXEyQkRfdjg3R01CVm81ZWN2bS13NG5uTGtCODJ4bk4wbndnTHJORW01bGltVFNBT2JJSTBfZlhnTHV6LXdRWXhRQVpINWthWEktekk?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T18:16:00+00:00",
+   "extra": {
+    "publisher": "WIRED"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic unveils AI agents that can control robots and machines",
+   "rank": 84,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:25:00+00:00",
+   "extra": {
+    "publisher": "The Independent"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Fiorano AI Shield to Provide On-Premise Threat Protection across Agents, Applications and APIs",
+   "rank": 85,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3p1a2ZtQUl0cGdhSWtyZVNDRm5MWEhwYnR4SjlCd2xGUXJLTTQ5djNxZGtNMEZtdjcyWXVPdTdrM01xNGU4dWwwZEZGWFJhdHdNMlRwWnlIN1h3enJlUWU1YlloN2pzM19kd21US3FTMTVmSG5BWWNXNDRFNWp0c2o2T3MwT0QwOGx3MGozc0hEZGRIUndqZEZwaWo?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:00:00+00:00",
+   "extra": {
+    "publisher": "Yahoo Finance"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Coupa: AI Agents for Procurement You Can Trust",
+   "rank": 86,
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2plVHJfVmZ5ejgxUFptclJRU0pYTVVCb0k1SXZ2SWw2RXBPQU5paEdYd2J4MXY2a0dVWDl0VmFrNEpmZVVHWVRjU2wwa0gtOW4tRl9ScFBPN1FKeHA3TnVNTTBhU3Fhdlk1c0ItUjdWak1xa1lQTUZZZGR0TENBbS0taU9DZzhL?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T09:36:31+00:00",
+   "extra": {
+    "publisher": "Procurement Magazine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Meta launches its AI agent in Israel, including on WhatsApp",
+   "rank": 87,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXcxcFI2NVZ1NGdSRGh4YWtOX1YwY1A3X3dNSnNvUjBXZ0VJTlJhZmdUNWpSaXFHd0MtdHl0dGRXc0ZzcnlqLWZxbGVFTUNIejlveDJpWDhEcGhfM2F2YVp3a0J5NS1aQ0xMcjJIaFlVU2dObm8yRDlJeDlRaUEySEt0cm1rNjhqcjBxUGZmdjRoSlBlQTFBNTBtV1hMR1E?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T06:05:42+00:00",
+   "extra": {
+    "publisher": "Israel Hayom"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "a16z Predicts AI Agents Will Work, Spend, and Hack in 2027",
+   "rank": 88,
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkV01TbFkzTGt6Y1pDQXhKNmdVQUNuYUM2ck1FaHA2QVNXSlJKNWRWc0tjUjUyeGxvbFcxaGhBWC1pVVdmOEI0R2RBVjlUREc4bjQ1YzhIYmoyTUtXMHRPZ3hKbw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T09:43:02+00:00",
+   "extra": {
+    "publisher": "BeInCrypto"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "When Should AI Agents Approve Work?",
+   "rank": 89,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OSzhvMmZNbU9NSVdtWVFmSDZ6S3NZUDZSRHFlU0FxQkFIV3ZoaHZLeEdQU1g4MmxUU005RnRlRGZPVm1qT1VOUUZhWGFVaWZBTnRXY1RzOGNiQTJONlV5d0pHWExCMHB0RDNKd3l0cDc0WTNyak4tMjBOTQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T10:37:42+00:00",
+   "extra": {
+    "publisher": "eWeek"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "South Korea gives every citizen free AI agents, backed by homegrown models in a bid to become an ‘AI powerhouse’",
+   "rank": 90,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUVjSTl2STZhRWZjcXh0cnFkeXh3UnJDdUc5c3ljVm0tbjBYSlZ6OFBucW9mSE9hWm1nSGlFdEc1N3dILVZfR29VcEZSTTVNQk9YZXBfdmRLQWpHUXl2Qmk3SDNSbE5JWVVrODBBeTk0bDlkajZCOU8wVEZRUEkwTA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T13:49:00+00:00",
+   "extra": {
+    "publisher": "Fortune"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "KIME raises €5.8M to help companies market to AI agents",
+   "rank": 91,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWxNMWJiUU9aZXRPNG42UW84emswcUpxbnQwSXd6bGUzY19vVzNSLVJwMkN1Y0VaNDdnTTVBSVkwVm5JOTFVZU1UZ25VRmhMY21wZ3JpcDNKdE8tR3U5eFFlSXlkX1cwMU9rOFYxelowT1Zkbm01MHZHRWQ2WUtlT2tya19Mb2RlSjNJSQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T14:17:41+00:00",
+   "extra": {
+    "publisher": "Tech.eu"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU",
+   "rank": 92,
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcjFlZ0Z5bWhJSmpJMGNkSnhBQm9PRjlzSzUtdEpiX3NOc1RHM014UkttSXFOcVdWbVpjYlowdlVpUDVJcHlraTBPV0Z1empVN0pyWjdZR1lDWi1HTUVFM2tvR3h0ai1Xc3J4SlBRN2VxT041TFgxU2dWeEQ0X3R4MjNsWTBfNGxYU0VQdzZDWFExZ3d4cGpnRjJ1ZG5EMnlDT2tfcWpaNmhfeWRkdkJUNzZvNm8yaEd5MDlJNkNXUUhWeE5OM21Qb1JkVlN2WmFDWllfRXVLeGxVTzdWbnZQbldYX2lCMFB1Z0FVd3hCY0JraWJkYkZZZTVmM0VXZnp6cGU1U2xpdWQ3U2FfeEcwbTlXQnZoZkFIQnAzU0p6ZTJMX3VEbnpXV2RqOWQ4M01ZU2w5NHoyRWpneFhuRnRGRHVYZUcwV2RwcVJfamI0aU9EZXFuUGctYTAxZmphVlVzZmduT09XbGQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T15:00:00+00:00",
+   "extra": {
+    "publisher": "Tom's Hardware"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Announcing CEL Skills: Empowering AI agents to author, test, debug, and optimize CEL expressions",
+   "rank": 93,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTFBUjI4SUZEVXJ0dzJsd0E5R1NNOVBUVTF0SDdnWXJLR3R0bnhRZFhOcjJUUkVoVGRNNEFZSnp4czNNUHN3Zkt4ZW1JT1RtNUJyY3JlWFoySnhjU2gyR0ZZWENqRGpvNHpDalUyZXFmOU93RVF2cmd6MGM5dGtwTHN3ckNSWDBaTHlUcEI1Q1EyRmdZS2t0OE5kYUQ4MUd5Z3pHYmxRekJKSUg0Rm9qRi1RZmNQSEhfUjQ3UEh0bHJnNzBJZ2djRXhwS0hxaXhOMTlfVEt3?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T19:30:46+00:00",
+   "extra": {
+    "publisher": "Google Open Source Blog"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Superfans app OpenWav to close as startup pivots to AI agents",
+   "rank": 94,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVng0S05PSS1sWVMySEpqRjZ6a2ZnQTBtVlU4OEdjRzNFRUt5d2ZIQm5PcWtRdHlJOC1FQTM1anF0eUxWMnhkMS1fTmhHdC02TzJmSzlLTUxOUlFGZW9UQTJmRXF4dGl3Wm5PbFJ5RTh1YjB2WnpmMllfeVV4X1R4bE9SOUd5YXp4N2Nqd0JXR29HTlJfTlFPVmVZZw?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T13:30:00+00:00",
+   "extra": {
+    "publisher": "Music Ally"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Meta launches its AI agent Muse in Israel after trying to block rivals on WhatsApp",
+   "rank": 95,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6S1BvTjJvNHNpUlpnTFlHRzFPVXRrUy1UeGVXdEo0eVZQUzE0WFZxb1FmczJMZ2VpVFAxVGtlbDdWLVVic2E3Z0FsV3pTN2dvdG1wXzA3RldLbjU5a0UyMGg3eXQtM2xY?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T07:50:00+00:00",
+   "extra": {
+    "publisher": "CTech"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "AI agents don’t sleep—neither should your control over them",
+   "rank": 96,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZldLODBoNTZfb3JTZ084OWdBaVJZZGhpWExHOTZib1cwQWFmTjVaMldMdDEwVVdtLUc3cldQVVk3U2p5Mkt3YTUyTFZtSW05N2lGV0FYNEtRWHJTdkZ6cE5vQ0NmR1ByZUhyaTAxbFQycHV6Ukx5Z3NLQ2w4UzE1eG1oV254SlpqMjYtOTZvb2ZuMzFDWnNWYVdqRQ?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T20:13:41+00:00",
+   "extra": {
+    "publisher": "Fast Company"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "What Happens When AI Agents Start Choosing Banks",
+   "rank": 97,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDItdGFBcERTeWNEaEcyTi1Wc0dfLVEtTll4TWRFR1p3T2gwbjlxSG1NTjVlSFZuME9rZ0FJaUFOUDZ4ZERkcnhJdFBiNkx1ZVJpRWkyUjluRjZhZnMyTk5DaG92NHM1WERsZWI4LTJJaF9aeDN0c0pHcVlvbzM4Q1ZWbU9BWGdUd1VWT0VTdFc0aUdvbXh4a1JReEpLVnl5ZHNwMTVR?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T21:22:28+00:00",
+   "extra": {
+    "publisher": "Forbes"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas",
+   "rank": 98,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "extra": {
+    "publisher": "Endpoints News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude",
+   "rank": 99,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWJTVmdNMWZTM01GNnlYR0Y4LW15Y0JDLW13RExGOW04N205VGZDZEVRLVlvZmRfQktSUGpybDBTc1Y0OVQ3Nm5QNTI1VU1jeHczZ0JlOWY4SHpwS0xYYzFKRWtTSTJyLTdLQnRkb2RNZExvckhmM0REY0JqUkZtTm4zNmdSSkFCYU9PbzJZWHZGV3R4eUIxN2dB?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-17T12:43:00+00:00",
+   "extra": {
+    "publisher": "Android Authority"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Citi Is Telling Customers to Keep AI Agents Out of Their Bank Accounts",
+   "rank": 100,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkYjdKUHNmZkh2dG9ZdkVtYUFtY09NNUdyMmtReFNadktmU0R0d2dqY3BSeE9uNFozOXZwYUxFdU1saXZHVDZwZWNPLUl5VmN3dmJnMFZ3MGJmSFFERkFYcTFhc3ZWVURkMjVWeE53QTlLcXN6T2c?oc=5",
+   "metrics": {},
+   "keyword": "AI agents",
+   "published_at": "2026-12-16T23:03:00+00:00",
+   "extra": {
+    "publisher": "Business Insider"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Mall operator Westfield criticized after skincare store rebrands in new space following consumer complaints",
+   "rank": 1,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSTBUT3hzSlVvbmEyTnlGZ0NDaHpPenFYODFRVDdxOC1zbFNiNmE2WW1sVUlFOUZaR2FiUFdPdG9tVUFrUU5CQzh6TktWVVl1ZmlhdFQzUXhZZUJ2aDdObVNDNmdZRGI0ZXJkeHl1MHpkR1p2MkZ5RE5jU2MzSkdtWS1kUXNGYmQtejRPa2ZsVzBpMFNBUkhHdkJjRlRIODhWWFg5Zk5XbHZmakkwdkc1NHRiUGxEZjdWbDlHblNR?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:13:49+00:00",
+   "extra": {
+    "publisher": "CBS News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Plexaderm Skincare: Holiday Special",
+   "rank": 2,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbHdLTk5FU1dqV2hUdFE0R1BBU0V6OHNzQUI5eUt6T0dNUVhYUmF0eTlUVmVFTW82ZjlRdGhDZTZBYlUydlJGeFV1dzlpVGFkWmpsUXpFOFFwbTlfc0FiNGhubG9BZGpWUGdrYzdidDJESUhpZmNHbm5tVzRweFR0OHdsQ2ZYVmlMcDZ3TFduYUg0TGdpNzEtM1FSaEJfd0Y5RUdWX2lJOHIwbXVUNTVxcTBRVzVTS21VZ1BoZ091LTBEZ04tQ0ZYa0NWZEFZQ3NkRVdXcEFOVWVSdWtLNklHX1B2M01JemZSWTFJ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T18:15:00+00:00",
+   "extra": {
+    "publisher": "firstcoastnews.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "More Science, Less Guesswork, Solunesse Rethinks Anti-Aging Skincare",
+   "rank": 3,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV09uNmMzLVpvWXdVUEt1eTdVZ1NlQ2pGRTNTR3JwaWIxcHJMUnRlcGpqQTFkYlpvVm5vZzFSZDg5ZDZhM3k2a05xQThOazVXMnhhdHNIcEp4WXhianR5YmRXQjlZdDN0MHhIaG5YVFVMZ05yUXBDRlVzTjFlZ2RMQS02S2UwSEpEenhnSUVSaFFjSmh4SnZPamZWQlZkbkE5WEVncUV6c2dFenZDYTdOTFhmMzhjSVA4b3pGSUg0c1Q4aU5VbHVlc0szbUY2ZEVrZG5jQjZDMTZPWU5sOTRRX1kyanh3SHYtdkNFNHJ2Zw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:01:32+00:00",
+   "extra": {
+    "publisher": "The Batesville Daily Guard"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "BYOMA class action lawsuit alleges skincare products not oil-free, alcohol-free",
+   "rank": 4,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEIyeTh6c1NsRzNoNEhyRk5TVXZDNUxTM1kwaWo0WDR5cGRmTDVoeWtrRnlxVE9SX0Z1ZkI0b3pNNjlwU25TY2FFWnhqRE9mYUt6eTRrTnhBWEp0dVBYLVQzUWU2aEpwaTJVNGlobzFpdHdnaXFWOWNTcHd4S2FmX0l0SFI0aUVORlBzT0RXNHQ0dGl3ZzVuVl91NHlhNHFsOHdhbVo3Nm5IeUxoQ2ozX3JnV1pIZ1JqNFZ2bHBSbzU0eWh2TUN0ZF9fX2dTVUkxNXBMNi0zbw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T17:03:22+00:00",
+   "extra": {
+    "publisher": "Top Class Actions"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Blue Nectar Outlines Ayurveda Lab Initiative Connecting Traditional Botanicals With Skincare Research",
+   "rank": 5,
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelgxMk5pd0xaWXV0X1l6RDBrTWpsYUJhc0JrNTRBY1c5MDhCdWlfOHVCVUlMNFBQQ0tuU0J5Y21KNWw0Wks2Y1B3NVV5enhmR1Vpd0xLamhDQ19MczQ0SnFfZno2ZGNRWVFiNnEwUDdpcmRENHhyc0phSzczSWRDTHlLMnllMkpHem5iVExJWE9sNGtUN1NKRjVhd2xqRDhzSUxYVUVwRHQ3cXktUUxpMmRFRGRiWTgzWk5INXZyRTBxaG05cXhkdzZIMDN1VFV6TDZRQmI3VkItUi1FeEJiWkhhbHRYQl96?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:34:53+00:00",
+   "extra": {
+    "publisher": "USA Today"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Prequel skincare brand launches at Ulta Beauty stores nationwide",
+   "rank": 6,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYkR2RDlZRWxFbWYydUYwYS11a3JaT2o5aDZNRVE5QnJlV29UMWk0dWRWY1JpVmdDODRHLWltQ2ZDcEdra2pBanEteUNoRHZKcTVmTlpNcXZEOEpvSHBqSUxKcmlqY0c4bzVpR3Z1UXFVZ1hFb1FRckJ4TTBvTE9EZ2N6eVliR2VaYzZmR1czMXUxZ2hUZE1CX2NmTEF2azM4QUpSbHQxbmdMc0JNWkxHZGdpM0tUYmxMWThTYVl0NTM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T18:02:23+00:00",
+   "extra": {
+    "publisher": "StreetInsider"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Skincare brand Loops raises $5M led by Springdale Ventures",
+   "rank": 7,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak53MkVVTFMxaEtwMEc3TFVHcHJBQmt2WjdJWTdEYlRQc0QtZ01ReWpuWmR3a2c4NVp6Z0UwZ2QyUk9McGV3ektIdGRkeHQtckJKVm5fU0xzQzNxbGhCd2FuSDRiSDRFak5UWUVmckM3OURhdWg2WlUxX0R3b3BSRjdkWXlNMGJBZWVxX2tZeVI4OGVGU0E?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:21:09+00:00",
+   "extra": {
+    "publisher": "Dealroom"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The 25 best skin care gifts of 2026 for every type of beauty routine",
+   "rank": 8,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNUtZWEV3b0JiWGpNTVVYV2Q1NXpHZXpKLWJJRktILVgwNER3bElqa2FnZnZ6SmFCQUtab2JqRVhJeGNkM1laTk5Md3daVS1mTVdXcHhWTEpyS2p2TF96RmtKNEswZk5kQXFTQzF3?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T23:00:00+00:00",
+   "extra": {
+    "publisher": "CNN"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Ollie Skincare offering locally-made stocking stuffers under $15 | By Kerrieanne Lischka",
+   "rank": 9,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0ROeUJzdnM4N0dxT3RaVGZCWmE0RWJPZjZYcjdZZ1dMSDJudGU5Mmt4NDhWREx5UGZPdl9UMldva0JXOEZobE45aDlMdk5LSWVORjRabDhtNVV1OXhDTjlFSGQ3RFhCWm9PU1BLOENLbmFWLVJSN0psd19VYWRia1I5X1A1ZnNQdmdJNTFpSmlWM29VOEdsYllXdDNZZHJvdndUb3UtTEV3WFJxTlpUNXVnNnBRLUdrNXBVUkszUm5zZ3dWa0pz?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T10:44:00+00:00",
+   "extra": {
+    "publisher": "Washington County Insider"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "P&G Acquires DRMTLGY Skincare",
+   "rank": 10,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFdiQ3lUVlBabng1c0tFYkpnMEJpNnlCVDkzRzhOZHJwU1hrNEdITEVLSDZaZVM2NnRRd3lHZkZLQmdmemhRenZOcjcyQUM2b3Y4Y1FsNG1jUGxaaGowWDBvRE91MGpwdTgzRkVaVE9GLWtXaXlhWnRCZGRERWZBYw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:24:10+00:00",
+   "extra": {
+    "publisher": "Beauty Packaging"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "These are the best Korean skincare brands for glass skin and a healthy skin barrier",
+   "rank": 11,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUxCd1h6dlVxczE3N0dBV0wyd21kV1ppT2NKVnBjcXRJQ0gxSEJTem5EQ1FnR1hLX1prTXRpWWdMY2g0SWNoMU9VMkR3RS1BMGs1VDJneFRyMl9FcERvUTQ4RG41U0JZTVFVN0lJMkllaDFuc1EyTWJBWHNWaXo2cUFaZ212WTdWeGxVQXdIZ2h3dlJaOGdaWUVfby0zWDlBU0RlaHpKc3pVdUhTdVhtcg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:18:00+00:00",
+   "extra": {
+    "publisher": "The Independent"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Let's talk about hair loss. It's something many women experience as they get older, but what can we actually do about it? I sat down with dermatologist and skincare expert @drnaanaboakye to discuss treatment options, from minoxidil to supplements, and what",
+   "rank": 12,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS2pVWS1obFNFbUgyZ0hMa2oxenoxaHI5TXNmTS1fdkx3NXR1UUFSX0xfSVp1b2x1cC1Va2lXMENpWklIbnJxbnN2NVVZVEd5SVd5Qktn?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:30:05+00:00",
+   "extra": {
+    "publisher": "Instagram"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Scarlett Johansson's Skincare Brand Relaunches Just 3 Months After Shutting Down. Her Future With It Is Unclear",
+   "rank": 13,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWFQcGtKVE5yQTRxX0tzcENwZVM4NmtHT1p5WUZ4b0VLeHB5RlUycktCTlpubjRESEtPTzB2b0Rzck9NclVrcnJRVkl2V0ZfLXNLQWd5blVRQVZlSVNsdk5VeVlzUnF0YXlXWTV6RXA4YlF0YS1adnNYY0t3b3BUXzRSdzFVei1nTk93YzR4dTduQzJiMWhQSHdUYjhIdE96SURfTVN5dTFIdlhYNjlOYWRxSnM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T21:13:27+00:00",
+   "extra": {
+    "publisher": "Inc.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "19 Dermatologist-Founded Skincare Brands for an Expert-Approved Routine",
+   "rank": 14,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9faWlxZWRfVndsVm4yV3JLQkd4UzJGSDZnaHBUR1BPWnZ4enVROXNJdi1xc3B4aFVlT2tYQ3d5Ml9IZHUwVXJMS0FpenF5Q3BNbU5oWmhXeVhvZGFmYVByTnBZWnR5OXJ2VW1RTkd3?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "extra": {
+    "publisher": "Byrdie"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Dermatologists Say Growth Factors Can Help Skin Look Smoother—Here’s What to Know",
+   "rank": 15,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVLUFYTWJBekViM1JZeUtia1VTd1dOekIzQl9Ib0hoWDcwcHM3X2pJSnRYdTJsSGdZXzEtOHMtb1kwcExEMEo1WXJ4WmFkZ2dSeUxLWGk4ai1jN3d1eklnZXVwQy1MRDlEQ1ROWUpadEc5YjEtQTVlVWdR?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T18:05:37+00:00",
+   "extra": {
+    "publisher": "ELLE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Skin-care experts share the 8 things everyone should be using during fall and winter",
+   "rank": 16,
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNS0dwZkhSU1pqSHBYMzY2a29ycjczWWhsSDItZndiMkVHb05yMXlBUDlmLWkzMzNKOFZfSjR6T3ZyY1Ita2YyOTZaOERRWEJvbjluUmN4YWZXcDRPTVdBckQwU1RfZUNqMmNncG51X2cwUnBlOFJ4eHdDbXJTakhiRk4wLTdoTWZMTng3ejNaei1tWlAwbEw5ZDdxeFBWV2YxNURwMXZrMlloUEVGd25hbUZtdXljb3N1bzNZbFI2TXlEVFJQUUE4bVpyNWdQS2VudVZvOEVlRnU4RW5FTk5WVHJVRHg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:03:44+00:00",
+   "extra": {
+    "publisher": "Yahoo"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Prequel Brings Its Modern Approach to Dermatological Skincare to Ulta Beauty Nationwide",
+   "rank": 17,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaEhlWVpLbGFQdGJURExBRU9SUUlTRHVHYjZOT283NmluWUVCOWxBMGlNRUZtd3VQSDFnblV1X3FZRVN1amFFXy1SdGxVNEFzUDFtdjNWbnhrYkVXRTRISVFpb0k2UTJYMERjVHlSTFpNNEtiQlo4eElFRDJJLThucjhJcmdHVG02alA3dXp6bjM4czFpeWJGcHB3R1RKUU1fVHVYUkk1ZkJFRVBSeXk0UU5oUFg0RGZnY29ZZUQ3bFJBVnB4OTFtY2xRMFEyYkE1S0hjXzVTUHhSSUk?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T18:00:00+00:00",
+   "extra": {
+    "publisher": "PR Newswire"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "50 and Over? Reach for These Top Skincare Brands",
+   "rank": 18,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHRrQVVWSDU2V1E1cnZ1eFZOYzA2Y1JFWk0xZlFHRkJaeFhuOWM3VGhoY282S3ZwSW5aQzk4dnIxemJsZmRJWmc0aTVSQVB1RDhtMnNsRDIwMEI0Z1BubmdlTUVqYUYtdnNyNTAweFFscmtGc3NsLVpNdmFrS1dXb3M3MC05M1NmNkthWmp0akdodnp0Smo0?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T19:10:53+00:00",
+   "extra": {
+    "publisher": "Harper's BAZAAR"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Mall operator Westfield criticized after skincare store rebrands following consumer complaints",
+   "rank": 19,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2VFWG9TMDdCbl9mNjc4d1pyN2FkU0R6XzBoMjRQekgxLUpSazVaLXhSbU4xcDJETk96em1oRzM3N2xpOFJRaW5nVHJRQ2EyMENwelhUNjRDMHp5VzhlUDhoM1dJVjRZMnV6RHZQOHNSSzJrZnpaRUpJbVhBUmtIU3lwOUhxa0FQSmRVS1U3NVNWNi1ZWUdxQTduV0ZUWTREMG9MMmg2NDNmd0toaVFYRnU0Yy1SREMzRzVJeVNud0swSmR2YzU0NGtEWElDbXlpbmc?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:01:00+00:00",
+   "extra": {
+    "publisher": "CBS News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "K-Beauty Trends Set to Define Skincare in 2027",
+   "rank": 20,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDlHZlBvd2VlNWNWOEJDRTR6WWNaRlUxanotaVVpRTR6b25fRlRrSFlkVEVBX1l6MUpqalNIRk0xbUtPb1JDMHdJNUp5MXhnLXpTanlfY1dzMTNHY2FVRGp3c2U0MmdsMjVIUXlDb3RTSkZhS3RYdmJPdEsweDVYT25INVp5QUJ4cUFVcE11ZnBRQ1gwTEZvNQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:32:20+00:00",
+   "extra": {
+    "publisher": "Beauty Packaging"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine",
+   "rank": 21,
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T16:12:42+00:00",
+   "extra": {
+    "publisher": "ET Retail"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "P&G Returns To Beauty M&A With Drmtlgy Deal As It Seeks To Regain Ground In Skincare",
+   "rank": 22,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QOEJqNUZFUnhIekZGVWFOYTZpNlJfQnMzVlg1S0s4YnNqZkpEOVNSY3JFWGVheDdWNlM5ZEtTeEg3QzhFVldjUVNmenhfUE1qOF9DaFVjR2twUkdhbTlqN010S1prVTRqN3Fn?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:29:30+00:00",
+   "extra": {
+    "publisher": "Beauty Independent"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "I'm Avoiding Needles for as Long as Possible, so I Asked a Plastic Surgeon for His Skin-Longevity Staples",
+   "rank": 23,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQldJX09GaE1CblNLTzRiWm1vRGRlME1OOGVSa0ZCSGtNcmI4Xzg0MmkzZHVwSVBTaHkwV2JvM05UT0ZrRFdxSllqQmwtdWVjY213aThOX09xUFJLa2xRTDF1enJvMW16NmxqMWdVeGFKN2hOckVtRWVwdGlRSERqNkRpMWU?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:00:00+00:00",
+   "extra": {
+    "publisher": "Who What Wear"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Exclusive | This French skin care superhero was a fixture on the set of ‘The Body’",
+   "rank": 24,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSUJMdGNkY2dtMVo5d2JyZnI5SWdsQ2ppT2RnYktrR1dGNGdkQXFfWTFONlhoQ3hwdGdRNnh2elBaREdqaHpLU0p0aTcyQi0xa1k4U0VWOEpjRjd1WkNOYWZxWThNQ21OYU1rSUdMQzlmUlJWM2QwYUlmckFvcVNnSWNaNUthRjdXMUZCN3NvLUM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:09:00+00:00",
+   "extra": {
+    "publisher": "Page Six"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Beauty giants bet on specialist science-based skin care to fuel growth.",
+   "rank": 25,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEowdGlLN014NmVHWE4tZmNhM0NVSm9KU1I2ZlZLS01oUTg3MWRVZEYtbjlEcUlGYXFHcTRfdl9KZjVpMzBtbUdDU3VRY2t2NkVRUnRvQkw2dXNTYUtfYWdfT0ZUblFUMlVfRjllRENQMG42RGt6UUpsM0dhUi0wUUVpNlFjdEhUWlEwM1pQTVFRRFh6dnNZ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T14:53:35+00:00",
+   "extra": {
+    "publisher": "Personal Care Insights"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "KOREAN SKINCARE CHECK | Dear Ohneul promises softer, more hydrated skin—but at a price",
+   "rank": 26,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzNNdFQ2UG9kdGdBTkZQN2V1T2hhYlJmSXBmSE4teHhCSElQMlhYR0JGaHVLMzlpYjVUdzdnd2t5TV9MVG9LNU03M2JaOE9LQThidFdJdHRQYVJ1TjVLYVZfMVJpbUdyd3lHRHM3aDVrZF9qczFOQktaRTF5bGFrNHNlcTNLVTU3VWV2cmR5ZWgyQkNSVWlEaE5wdXkxOHhDQVM3QWh6aFk4R3hjY0c5X0lOcHVUTndsUUlSbnBIUUU1S1g0NmIwNVp1aGFNU0pPOWZaOHdDaw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T22:19:43+00:00",
+   "extra": {
+    "publisher": "Magzter"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Skin Soul Botanica: Natural Skincare for a Healthier You",
+   "rank": 27,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSS1LamxuUjE1UTc3Tmc1VFY1R2dTTXRVLXM1RzR5dE5OTklEbkxPWGNWWTdvQWY1OTBaUzdlZXp0RUt4em0waG1VLUxKUlF5NVRNVnAwV0VWWnJzNzZqOHdYRUZiX0NUYWU1Sm90SVhGSlhaRmE4Uk9OUFJBR1FsQ3NPNXc2TnAtODJoaDltdlBlQnk1Mnln?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T20:10:05+00:00",
+   "extra": {
+    "publisher": "WATE 6 On Your Side"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "My Sensitive Skin Is Difficult to Please, But This Brand Never Fails Me",
+   "rank": 28,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTmpPMHJRX0g0bEpHeUJUSjczR0ktNW1HdGF1akRrRFdKN2l6QmtjRzdxMkxJRnhvcjBqOE5PSUxBbTZNU2ZRMEdMc20wb0pOQkFycEZMRXpSbWVYaW9ZNGxsUmJuSm1sVVEwYkV4T3k3WG5G?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:00:00+00:00",
+   "extra": {
+    "publisher": "Marie Claire"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Unfiltered: How this creator is normalizing her skincare journey on social media",
+   "rank": 29,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmZnV1FaVG1IUzJyRHRCR2dzdWlIU3RXbngwb3JlUnRlRlJmTjNVc214RmhRZjVzQ3NaaWVKckVVR0p4djhDRV8tcXJtckhrS1hKNVRLMTJPZG9CVW5ZR0d1SlcwaVlqSnZua1FzQy1EWnFnOHQwZ0xjOGVsMXA5cldvV3NqeGE3eF8tU2dFX2ZyQ3hObUQ2akloa09mTG5ZU1FFSU1HbjI?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T19:19:17+00:00",
+   "extra": {
+    "publisher": "Newsday"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Prequel skincare to launch at Ulta Beauty stores Dec. 26 By Investing.com",
+   "rank": 30,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUlYZFNaX3h4bVhTWWRCdXJaYXRsam8yWVIzTzhwLWlyRElEMUFaZEx3NWl1U01PUzF6Tl9PLTN6N1hhbGZvNTNYUE9WQUYxVHBhZlRkSkFvSDhNaXlfVFM1S1d1WEVuQVBpcGJvdUhKSjRoTm5HcGc5R01YdUI1aUhRTFM1V0hrVGUzRzExaUtfbkhJWWdGdHp1dXlZTFZXTGpac1hvY2ZwdXdvbGVrM2R5WFk2Y2M?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T18:06:00+00:00",
+   "extra": {
+    "publisher": "Investing.com UK"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Summer Fridays Just Launched Sheet Masks. We Put Them to the Test.",
+   "rank": 31,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS0R6QkloUFZERm55R0hNcnRHYVlObnpkQ2FVMWFudWZ0LTdYUTVmR2o4ZDRfenNnYnU3VHJEYWlRN0VFcWpjNmZYWUJzb1VJbjVBMGpWTUE2aUpyeUZYSm1ZLWRMR2VKRXh6d1ctcHU3YVVMalRMMzk5eXBYUXJWbE5GVllBTUFmanpfZVBfcUdKZw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:03:13+00:00",
+   "extra": {
+    "publisher": "ELLE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "My Skin Usually Looks Dull in December, But This L'Oréal Paris Tinted Balm Keeps Me Glowing",
+   "rank": 32,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUhadzJ6cVU4bkZwdUVEdG1xY3Uta3ZxaDhfRWlFNXZvUjNxM25JSXE4ZGN0R09kS2tJcGQ2aTBpczU1SnV6bzVEb1huN1FZWC16a1lqUHc1MC1XdnlDeGZhVXRNcW51a2o2MnJmZEdzMEVYekFQdXo3M2hpU1VtWjllNXhUaWZMNGNR?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T14:33:43+00:00",
+   "extra": {
+    "publisher": "Who What Wear"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Banuba Expands Face AR SDK with Advanced Retouching and AI-Powered Skincare Features",
+   "rank": 33,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ29xYUJGQXRNaFh6NVB6c2xSX29RRHVzQVlZdmpzWWpXeTQxcjhWREw5VC1qTmNWaE9fc0tYN2FialhRbUFhR2JlS2wwckJlNmtjeGhjUDRJZ1FQbmZrOGh5blBHVzRtQjFIdXR3UW8tcjREMnRReEtpSk9YSnFEZk15SVdvS3dZMVRxZXFuM1F1MC15SHVrNW1zUEdmT2JDVkhfNlc1bFJiZmZ1WERzT2hpcE1DaWdWb2Y0cWR6aXBTRXFCVkFhcmpKcmJnclVHZE1HS2VEWnU?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:16:00+00:00",
+   "extra": {
+    "publisher": "Business Wire"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "More than skincare: Ageless Agape grows with purpose",
+   "rank": 34,
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2Nud3FXQU5oWkM5V1BjYm5wMkZycVpXUWFZaHJsWThRS0VkU09jSDhUd0kxbjIyUHRIc3RDa3ZCODFuMUZ2aGdsYVRtTUNZWEYyWHNvSVZ6aTlMTEVJbmVackJDWGxlbFVJZGxNVFc0UWxKSXlqTjNOYUE5QlREZ2oxajBNYXQ4NFcyd0ljcXVPWnFralBfLXp5cW01dDZjWERmU3pYTjhmclRKT3dCOWRzWU5CcFEwdjU2MU51dlhQU3NBd2RHMGxocWVweUt3Um9yTWc4ZmFYSENuS1ZqUy14UVlLVWVtd3RlNHVsSQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T16:45:00+00:00",
+   "extra": {
+    "publisher": "Madison Courier"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "I tried three Christmas gifts for bald men and one really impressed me",
+   "rank": 35,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUx5WDE5dkIwMElpSGhDd0VGMmwzN19sWTJlNW5Ebk1sc2RTa3N6WGIyRmVjY3RwYmVjUWYzbUZSNFpZWDdUdm1wNElpUFQxTm15NXM4OVJEMW5WOWpmRS04RTN6N1JkSzV0a2t0Z3RybnNuZkJfRmdiQkZYZ1Y3M3JKc2RYSm9PNGhscktVZ2toTTAxbnIzZ3FkVS1OejQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:32:35+00:00",
+   "extra": {
+    "publisher": "NationalWorld"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
+   "rank": 36,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dzFDZWs3dzUxQ3lHa3hnR3o1RlJiVnV2VVk0NlE4UkFzS1l6MUdabmZfM3VOQTE3OHNJRFJyYXRmQkF5SHJJMngwX1FCSEhobVpRR0NRRGZhX1BuSDdQMkZDNjFGWVpKVU1iX2UtV2xqSGlHWWYtZzRB?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:00:05+00:00",
+   "extra": {
+    "publisher": "Cosmetics Business"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Aidance Skincare Updates Femmesil Soothe Stick Regulatory Documentation for December 2026",
+   "rank": 37,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWG1fRU5ZdDN0bWkwMW1hbDd1aTY2dmdxOGd2ZmN2Z2EyckpSbUxYSkJ6S1JrbmRjV2tzSjFjbHZGMGRjcHFHdUZqaVo2TXpMRF9mMXBuTEpWV3dZX3NuZTFCSDluT2FUM1hIT1UwYUJUNS1fbmZKVGU5VG5vMlRhRFFmQW1yVkkxUGFsX1ZIbVdzNGZuQl91WkZHSEdzMGRXR2xzV053R0RNb21PYmlzYkZ0TjFNMEU5?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T01:51:29+00:00",
+   "extra": {
+    "publisher": "GeneOnline"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Skin care products at Buff City Soap",
+   "rank": 38,
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEhYVHJ4TFBPeTJaaldSNnUxbW5pYWtleGxUSVE1aG1xQm9VSmJ1MktVVkpYMWRzVDh0UGdKZDBSdmNGSU0zX0FheHAwTnJ1QjFZRmpkVHhZWlkyaUg1ZXhub3NsNlF5OGhmT3EzRFAxQVRpaGhjNnBQQlBnR1ZQeVB5NA?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T14:48:53+00:00",
+   "extra": {
+    "publisher": "KTALnews.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Tara Burns' Skin-Care Routine: Tretinoin, Workouts & More",
+   "rank": 39,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wa21ydlhDdW5Dai1ud20zWE1hWDZ4dE4wRUpiam90MFpldkVmbjVFQlJNa2t5Qm9HM0lON014OEEzZ2lRR3dWNWVVeGx1SVhrbmlZazkyQ0czZ2NJWGk0MTAxcDhUcDg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:31:06+00:00",
+   "extra": {
+    "publisher": "NewBeauty"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Summer Fridays Enters A New Category, With 2 Popular Products In A Fresh Format",
+   "rank": 40,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcktMRDNZVkpBQjdPWnpTZUx2V1FCNGNQbzlfdWc0a0hnMlNNZ3R5R2N5QlhUVXUzYVlfRXpfczJjQUw5Q255M2lfNDBIdGp0VXFJTzdmNlFJYV9IX1RUOXB4SzBPUzIwUFBnVjhFWEI4RWExdG1YdDJnZ0wweHZVTkN4eWVFakpORE9OaHA2X0Y0OHU2ckNaU0ktZGFpZWdIX3Ffa0RMTnh3eWo2NGpobDZFX0FEMUlKcTQwU3Q0M0M5RjA4eWRiU00yaDc3MzJG?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T16:00:00+00:00",
+   "extra": {
+    "publisher": "Forbes"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Procter & Gamble acquires Drmtlgy",
+   "rank": 41,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmJVUlA5ZVp0Y00ySjByeElRNUR1UTFqY3REX2JsMWs4aEdJakNPWWc0dWE3MWw2X0FjUFppWXZTM1gyVHVEdVNUdlNibk9YT2pHdnp2SU5IVWFzZWtfOTk3VmpKaXo2eVBnUEpYc3VISktNUFdFNUx6MGlQZXhaY0R0V2V1Zw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T04:33:30+00:00",
+   "extra": {
+    "publisher": "FashionNetwork France"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Andalusia’s skincare line does not contain a single millilitre of product",
+   "rank": 42,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHdTaG5pekQwVnlRRkdiVlUwdjBOSlU5ZTlDMkp3aVRfR1YtTDB3S3h3aFRJTEd6anFKTjd4NlhabmJoY1RQdEpVSzIzelhFU2xjVUd5VnBTWUNCTEJwaFkzZ3B3ZDR4c3ZoelFjZDNQclZjZFI1RUVmdkt0SDNuTk9JYkQ2TTVzZlBBSHhBMmhDNmhra2VmU2QzTmR6Znk3TlVSQkRYWkF6eVowbzFEdUVuMA?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T14:39:03+00:00",
+   "extra": {
+    "publisher": "media-marketing.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Ice-water dunks to honey and DIY masks: Skincare habits Kareena Kapoor, Alia Bhatt, Priyanka Chopra, Kiara Advani and Malaika Arora swear by | Health",
+   "rank": 43,
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTnRSX1NENW8xTlFqZ1pOd0J2eGpnOEt4UlhJcldzYVZjOW51OXN5NEtDeHVwenRoX2xMS2JNSXpubVBPb0x6Q1BHS2FjT0lYbUdqRFhJbHlpWm5aZm9nZG5ieFZtRWR6b1A5WjE3RU1oOGcxNUpQM0h5bGN6LTJmRG1qUE5fRDFrZGRpVGpVNGN1YTQ3eEpkRnZYZHl2V25mTDEyZ291RTUtTWhtdUhESVZsSllGWDRxUUctTVh2U3NCZFdtaEE2NmhiQWVEZnVMUVJIc1A4bW53cnFxT1RvNUFzd0Q4TjVtU09tRkVFQ1M1Mkt0WDJtaGRCYXdKVmwzb0E0aGdvMEtzbHZ2empVSVB2cWVlSVlZMGwtaDV6bk9KWlpIM2FIQ2FOR0vSAbICQVVfeXFMTkdjQjZpbFNnSHFic2FEbHN0Z2U1UlJ2cU8ycXo1c2FrWS1jLW41d25BZUJKVHFEN3NHNlFwMEtFVmJTakZHQVdYQnpHV0pOMlMxR1dwclBHX0NaS3I3b0pGNEVCY2dEZFNNaVRWbzhvV2dzNlFudnNtYkhsb0NJTWZHdFlMTTV4U2FQVW9Yd3pnaTBLSjk4VFVSVEltUjlmVVBwZ21BU0FFZGVoelgzaGlBTmpKRmM1RFFVUndfRjRGTGdqX1h0MU44bkpYVGFVQW10aEt4ZzJyX3EzQ0FUeFlOcm94VW9XUExqZFhLS2lwNThVMDg0OHdlY0xZNXlnNjBqaTFLZjhJMkp2ZDZ3bHQ2c1JaSU1ZY2xiRFRFeFBzQUZNdEpNeHpoeGsxSTRNZFBB?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T11:46:50+00:00",
+   "extra": {
+    "publisher": "Hindustan Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Bio-Xin Cosmeceuticals Adds American Accreditation to a Science-Led Skincare Model in Bangladesh",
+   "rank": 44,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN2hKS19GSUpvbHhmRjAxVEhJLVdoMWJ4OEE0eDRtdk9wSFNKYlJvNVFhVENkNHRHaXRpOW5JczZxSmd3WG5VOUs3NDUzYy1lTWthSDBXcnlSMXdsMnRKaUtIYkcwUjJhclNOWmp0MUZndk1sUVJaNEo0Tm5KZkdyYWZubG9PRUlDRFhHd2N3aTNPTFdvUDZVVk55ODBQYjlsZHVTaDVhSFN5ZERiMi15T0VSRVJDSWw1UVJSeC05Z1phdw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T15:30:40+00:00",
+   "extra": {
+    "publisher": "Startup Fortune"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Summer Fridays’ New Jelly Masks Will Save Your Winter Skin",
+   "rank": 45,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mRk5jbW1tQVpmNlNzX2E3T0pudWo1NnE0THpwVEpsZTVqUzBhNDU3VWtrdTlxMklBWEhZWmJxSldwbkhWd3BFU05NMG1DWXhvbTQ2eUhOOEwtS2pKV1EzWjQ0eThNNlNXQzk2NFctV0J4Zw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T16:59:46+00:00",
+   "extra": {
+    "publisher": "Byrdie"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Nykaa buys 55% of Deepika Padukone’s skincare brand",
+   "rank": 46,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTdKSWFYQ2hlY3VSYVZ3M3dCRl82ZHVpY3RyX3J5WXVtMXlvVlBxMzVLY0FfLXJCWUVhQnM4T0gyTzJBcURLQmV1OXFlNVYwb2FCTlBKV280Ymh5NTZiRWQyZHo3VWpiUWI0LWtZeTA1TWxsaTZxTlBleFk3N09oSlRZbkM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T00:25:00+00:00",
+   "extra": {
+    "publisher": "Tech in Asia"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Scarlett Johansson’s Skincare Brand The Outset Has a New Owner",
+   "rank": 47,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnl6T2tXY0phc2ZUbEtWQUFLRUJJLXdHMFJYX3FxcTNnYmVza1NXTmk2cFgxV05kZmdHR1BxM1d6LWRHZi1BVlZhaFpGVEdaaV9Ea0Rwb2tubWFUUEVFVklBUmltSmhtZWNYYmkxakp4OWNCTF8yY1RXZnktRm5nUWhDMlhkUWEzVDQyVGhFeDc4LXd0RnZtS09QSQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T17:43:55+00:00",
+   "extra": {
+    "publisher": "BeautyMatter"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Best Christmas gift sets from this J-beauty luxury skincare brand",
+   "rank": 48,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2szSW5sUGlhNlJ0V2FQOFg3ZldjQmIzdXk1d1d6QkVqbXBma3Nsdy14cUhYS24xM3dXOVJNX2x5NklzbldKNzBjTmRZdVZPTURQR0psWnRQZHo3NkZPX1ZxSE9MNzJMX2tUSFR5WTZrbmhMZzl0RHhKUWhtdjdjOXh4YnhzNk5sT1BlVFpnc2swcm00R2thUjVZU3pmeE0?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T11:33:35+00:00",
+   "extra": {
+    "publisher": "London Evening Standard"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
+   "rank": 49,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTNoY05fbXFHQUZpWDNlQ0ZNYzB5bXpESUhXOU5lUkpadTJYRDJDSktLVDNiNGY5aU81bE9vNi05TnB4VGtzWXAwQTQyR25yNlZGVFFkdTRjZVowNzNhY3JLTHI3WjZUYUQ1a0ZPTkNLRVUxclZNMFZETWdfZGJhbFN4RzRVcnFBeklrUXlrTU04eVhybnlwQw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T00:48:00+00:00",
+   "extra": {
+    "publisher": "Yahoo Finance"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Matrixyl has a second life outside the jar, and peptide skincare brands should pay attention",
+   "rank": 50,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56aF9VRVQ1ZnhGdlVKZUdaajV5V3JsYVNVQ1RZamJJMVAzczhubjlFMmtuV09HRS1peTNVYjNfcHNPeENDRGJBMmtOVHZRREdCQlc3YlQ0VjFUaWdzMDBCN0pDNHUyMEs1QWRKcmJTUUwtRjM0MkZfNEcwY0U?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T12:03:35+00:00",
+   "extra": {
+    "publisher": "Cosmetics Business"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Is expensive skincare really better? Why the beauty industry is rethinking value",
+   "rank": 51,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96R3BYRXBabWM3ai0yUzVQbFREdGRPT2FoOVNoSjBWNUc1UTJUM0xBZ1JHWUtsclpGNHlrQzZvZGowcUdzbURJTUZacnNTZzJhSHVkQnFvaUp5ZWJsbEhObXF5aTZFWmk1MGd3OG1wYw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T20:52:24+00:00",
+   "extra": {
+    "publisher": "Square Mile magazine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "From glass skin to wedding-ready skin: How is Korean skincare influencing pre-wedding beauty preparations? | Health",
+   "rank": 52,
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYXVvQWJXN21KdzlMZUN1SnNSLWJudE5CcnVLWkI2dWFRdHJNaTZ2SXk4OGtSNDh4Z1JoNnhVZFViMUxMQUtpM1AwbDNiemlSWW1IbWFGWEhHRFdQcEs1RkNVcFhaYTFQeDk2OWRrZDkxUWZNMnFzUGYwWVQ3M2w4aTN2M3pUdWxVaUc5a0VaTGRhcUZPQTdOdF82TDFlYWp0dnFaWFY5VWl4WXV3OENpblJVUUhOcjJJYVBEck84VTdNdXN4UXViNGxqWkExWW5XMjdZdl9UXzJmQlNNS0phUWtaeWxwRm1YUnFYOHdXblRJcjcyM01yOFZJd2k5T2hZQU1V0gGIAkFVX3lxTFAxNHVLd3l6RFluZFFFVTlnTGVUS0gxblpGa3hQOUFhZDJVREZhYnNSTllJNXhJQVpMcXlXNjZUcGsxc24yelNpbzRhUUM1RTV4VlhRTXJ5TmJiU0FjeU1PbEZ4dzdmWWNnYUhlMUQzN2JLSVAwSEtGbHdQVlBmbE4zbUVtMllxZWRicTJJNnpybmwxaVRPclZPcW5mdVJZd0w4bGZHZ3B6N3JtcGxrczRsRUY4Y0oxTXBVa0pHMzJja0pmU2RKUzNpTkVCLWJyZEN0UHZ1eXlxbWVHZTd6a18tQ2hrN0tHd2M4S2NtbmtST3kya3RjYTFiRFZrSXU2eE9MUGF6ZHRBZg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T06:30:28+00:00",
+   "extra": {
+    "publisher": "Hindustan Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The 3-Step Routine For Firmer, Smoother Skin After 40",
+   "rank": 53,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCc2RYZTNhU28zSGlJci15bW5UTXZIcHFOVWNEZkl1X0ZlRHk1a0hjX0NhTldZWm1Hd21XekRoajVIazdnN2xoQm4zRG92S1ZVQUEtNGRRU3NrbUlRNlJzblZlSDZWQ3dkX2RtbWhnRF9NUkpmRVFJOFdKV2VMQQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T22:49:12+00:00",
+   "extra": {
+    "publisher": "MindBodyGreen"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Martina Cau, skincare explained without false myths: \"A few products and sunscreen all year round.\"",
+   "rank": 54,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXZmeUk2N19XZE5oVk1sTXZwZGVpdmZ0YTFqNG1WclM3eFJlLV90a2djc1RIM2thSXBLWU85T1l1VldpVUljXzNRYkpqOGtUTl9vbWhyUlVGM014X0hpNkl5UUI3NkExTGgwcGhHTTFCV0FsaXRDZ3pXSkFBMFBTUUVVQW83b25tNERoaDIyZ0V5TV9SVVZtNllVa2NBMGJEQnhybHNpU0xHWGZkbms4OGdiQTlPaDZDX0FLbWVvMWE1SXNuN2JSN3M0OGtka3dHVW1tdGlaZTVZUdIB4gFBVV95cUxPSkVDQm92cHJkeTVJN2dkWlhseGdOc2cxX2VlS2ZrMXEtRTJWTU5pdnNFUGctR0lqczVjRG92TUF6OTVQamZDbDdIdFRQQ3MxV3dLODFBM1A5WXUxbVlOYVk0TGtqS0dlckdqZi1YZWdKYXdwbW1VZ09fZVdxYUp6eF9MNC1GSlRsU080ckVpY1dDdTljMGlpQXJkd1BrcmtFTkdLcENoNWlsY1E0eG5VbUp1RDZfN0gzeEVHYUtmdXVXUnBvOU5GYzhmYUxmWmZ0WFlpcUtmLWtHdjVSTkx4M29n?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:14:50+00:00",
+   "extra": {
+    "publisher": "L'Unione Sarda"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Vijay Deverakonda's skincare brand Unhype sells 75,000 units in two months; goes out of stock amid...",
+   "rank": 55,
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOckVnMnNXVU5TWHRORU1NeDdVRDIyb01ERlJZY3A3dC1TUUNFWEtNY28xWEVCYVhLcVR2enlpOUJGVEluSEZIandqSDlyb0xTMHZFT0M0dlc4VG9fZkdLWXpBRjNnUlZrTHdKX3lZbmVjSUd4X1dlU1NmdkZILTg3N0V1ZF9wajdpRmZvRHNrVXA1aEZyOV9CbU9lXzVyZUpJZ25ObW4xaktmUFhsbTJQOE4taFJ1TW56d2VCdk54Z3JycWxaUDZMMWNyMkFRT0pSd05uNjBvQVl1VHBYMF9RSU11b1pNS204ZnRhaHR0RFJjZTB2MDlVU3FXQVdIaDRISU5KRmpRc9IBjAJBVV95cUxNdnMtem1OcThyb1JTdzZTNDRDWnV5RUo3eHNUYXBXODFTbXJ2b093aEttcllHM241LVNTV2ZOMnRLdk94TUlqd3pnY0sxOTZsWnJacFRRNTdneVpQVmxBck5TQTBIbzc2eGtHRU92RHBhQi1fU2RyTmxyU1hFajllbkwwOXRVUlJ6cjBmb3BwUGNKZlhwblpnSHJIZm1zNHJuUHQtYTJEWGRTenE3SlFrcmVydENBRkI2TVROOVZoOGVaeS1IWTdCanQzNmNqaS1HcUdoeHlzRlp4WENQUFdwVUExYndBdXFJeEhWTUJvVnd3NUFpdzRKV3FhU2lzZ2hsaklDZ2llOVVXeUVo?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T14:04:07+00:00",
+   "extra": {
+    "publisher": "Moneycontrol.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Middle East Skincare Market: Gen Z Drives Growth and Innovation",
+   "rank": 56,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXBRSlp4Wld6eVlpd1hWUld4YXZyUHFkOUgxNWRzdzZNYXZ6dGFyS1RpNXVBLWY1bzk3ZzIzUHlBNUNNSzFHb0RfbkpXV1pHblEwZl9GcWFyZ0REdS1GWWpjTUZ3eUpEbmpzV2VkTWk1YXotb1ZaY2hjeW02R0w1enFGUUJwU0FHQ1Zj?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T20:11:26+00:00",
+   "extra": {
+    "publisher": "BeautyMatter"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
+   "rank": 57,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUM3WEZnc1lpSk1hOEJfNk9KNkdVcUlaWVRyVXIxaTY1OUp3ckZITkhOSlliVE5tQ29GcjRjeThyeXhGdUVHTXR2VV9uV1VGLXJhdk1SZk1RQ0VkQVlZWjBkeG5kQ0dUWHNyMGJtVG94SEtYZk9hdEctZlpEWjFyMUN1SzNpOUVUN2RkMTdoRUJ0bHVyMGFnTVd5d1R1SThKWkw3X0lsVkNhblJOMWlCSG13?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T17:01:36+00:00",
+   "extra": {
+    "publisher": "WWD"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Tonnes of New Products Landed on My Desk This Month, But These 9 Were the Best",
+   "rank": 58,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNc0gwSV9hVmpuNzBOZGJCSjhoSTdTRXJYZE9PT2wwdm56ZkNveVF3Q3huWUZzQnFhNFJLQmF0bEl5MGQwQ3ZHeXpKSTdVT0dNVGZ3WGt3REFIVkZuRzczakIwZ0R6dw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T20:34:45+00:00",
+   "extra": {
+    "publisher": "Who What Wear"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "This Anti-Aging Moisturizer With SPF Can Replace a Whole Drawerful of Products—and It’s Just $17",
+   "rank": 59,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVGg1SVlqeC1KanNNWGtwQ3o2cmpaeThxZXd4SlhSYUVodDZISk45a0dVcERlTXc0dDhHNG9BMVRSaVdsMXUxckZWMExqY1A5VkhONjZFZFJrM19SdnlZczVpY09NRnZVTjJNenpQdHRGVFphcGJFeVdaREJ5TG1kNFJHdlFUeWkwU0dXQzF1UElnbHVJY21jMVd3VkV3SlFzSHdVd3dZdFlPVUk?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:30:00+00:00",
+   "extra": {
+    "publisher": "Real Simple"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 60,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMEVzdUQ1VDVRZWs4S3lmSDlMb1pQWUI1cnUzQlBPVGRFampZVXI2NWdLczZsZnJBcUg2TUYyblJyVUJISk5Xb2pPYVBRNnlXaGxFV3MzbEFFRTYxd3BUcjBKMlFIWEFKWHRES05ScHFQNUhJMENFbW9vc05qWlpfZkhuYkp0MnJpSXdtaGNPSEt4S0pJYzhEbzVDSERxbGhrT0IwQk1xUFFHYjcySmhUV3FvdkFVcUVleUl3SFlLYkJUZUdJ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "Statesman Journal"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Hormonal care, azelaic acid and budget hydration top 2027 skincare predictions",
+   "rank": 61,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ0JtbzJHUUZpRUx0NXdOU3ktU0JSUnZ1ajA4UHJXbUZxbmNmMTNWZU5fek5qUUlFR3JJd0dPcFU4WUVWYmlQZ1hQZjctNi1zQm5XTWZwRUtFeDhKMVE4OXVVT3VGUXF0Ti1MdDZwV2w4TllvS0FvbDJXVHg4a0JNMlBfSmhpRnVCYzJVN1k0SnNITFBlaGdvVFoxSFBHX2V4cU93dWJUR1M?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T09:07:59+00:00",
+   "extra": {
+    "publisher": "TheIndustry.beauty"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Maine's Cold Current Kelp lands $650K USDA grant for kelp skincare",
+   "rank": 62,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXh5dlZ0aFpmelc2NDNmZ2RKTExoME82QjFLNExpT3hPekt4ZFhMQUV3NWR1U2xYT0phNDVJd3lBcUFaMTlsT3JLSjdYSDhBcVl3d2xSalFOZUlicmo2cVNrQ3Z3MWpCeUctNWd3RlMyR1NMOWh6NFFyOFVqc2hETkN5WEdQVGMwb3lFT3dPRjVEUlkxbWNrLTFES3ZBNmtH?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T02:35:07+00:00",
+   "extra": {
+    "publisher": "Dealroom"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "More Science, Less Guesswork, Solunesse Rethinks Anti-Aging Skincare",
+   "rank": 63,
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWi1yZmwxNEhfVnV1Y2dVVHJab2t2QkZQRFJqY3I1LXVQYkZ3cmtua3dGVDB6bEFKS2N5Q2RLNHF3UWZxQjYzQ29udjVfOXY1cVpxd1RfbV9vdjU0c19KTlZ0cDB0bk5OazYzWTFyTU5za2FmeW1tTU5xTzRrVVAtamJfdGpNZjMtNU1lTHFpTm9jZlBkNmhzejNGa1RkVGpOM1dNMFZma0ZwNnVGWGEwN0RLNjY4T2tLbHF4Q19JZGM1S2xIdFdBRVZsUExvSFYwSGMyOHpIVU9McGozazNV?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:00:00+00:00",
+   "extra": {
+    "publisher": "ACCESS Newswire"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 64,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejFhVFIwSW8yTW1YZ1hOWjVyaWhPUkVQbGhJRlphWXV6Z2t5Z25CTVVCSjJYVGdicEhuSjdsRVpYRVM0ajJuSXNlZWtNSy1weUFjN2d3MkZmb0p5bmUzSFVNYW55bXZLaGJvME9QOUloOXFNU3YwUjE2TUNpYXROUjJyMFlKYlpWcHZTTDhEYmN3di1hZnNlY2hleFZwMk94cDlNREtRdXVNTHdJREdMQmdCanpxT0tB?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "St. Cloud Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Beauty shoppers save £890 on full-size skincare now £8.18 each",
+   "rank": 65,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDBDNmh4c0stSmp1bEdfbjZNeVJwLU9tVEZ3c0VJOVYyb2hqT094bDZEa0toUlVCa2RlVzNTRDZ5M01KRWt5YkNGZ0ZrXzh1M1FoWnZ0TUJWOWtmNG9zUTAySzZ3NTl5am1oRE5OQmlsSmpibGQweXByZVpMeHJXSFBzelZzX1JRTG9jZEw1eGU?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:33:00+00:00",
+   "extra": {
+    "publisher": "Bristol Live"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Olive Young Men’s Grooming Products (2027): 25 Must-Haves for Skincare",
+   "rank": 66,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ja2FjNHF3OGZwdF9tT2tSX0EwVlJmd0RnN0FyRVVHYk5hdU44SGtzVmR0OHMwUGF4b3BtWUFxWDN1SjU1OUpKSnBIa2dDTUE0R1lCNGFTTEJjZDdpdWlpcXJkc1ZNM1o1YU5US3QzVG5SQzJM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T09:28:37+00:00",
+   "extra": {
+    "publisher": "Funliday"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 67,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONlg0ZVVieUREVVQwWHZSZVpPSWR4djg1RVNhdVlwa3pXenVrZWQ1ZC1mREhhZURFM3lTX1Jhbl9SaHNidVNQNy1ZdkNjbHFuZmd5LVN2VjJESE1yZFRBaGJoZGdNeWlwVkpWMEhwT09LR0M2NzZNNXJvVXRJUTRzc3dWcnhBR0RyMG85cHZITEJ5NTVHVWtlYnFNbFlxeXA3RWV2ak5CT1BOZ0RNZ3lqNnQ5U19GbXhTZ043TjFIaXVab0pleWc?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Providence Journal"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 68,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ19vTFhoUUF6MjZ2Y2JWRGZ2X3VZSUhxSUN3OGVqMjFiVkYzMlRBVHpTS0NZZC01NldFZkpSc0FsSnFMVmR2d3JmMXFOMTNCbmJJemhuSW5vcHF0THVSQVF6TGhET3RQUUVEaUZFTlRsX1AzNEFjZkRHeU1SZzA0aEh4dlhPUFNHWi00bEFPVHN5Q0NUaWVLOUtIUEZDdFZldnAxRHJpbExZVGEybVVWZ2ZiX2dqNGs0RUU2M3Jydm9mdw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Tuscaloosa News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "A Day in the Life of Dr. Barbara Sturm",
+   "rank": 69,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ERFhSUU5kRm15dEZ6Z1FrS2Z2RjhOejhxYWFFZ2hOODN6UHIwOHlKSVFyYTRlMnU0Wi1aS2xLVnRSNnQzaW45bzRwNEFRNHRHSFdBWUZsaHBFNVJrcVBBRFpfN0RNWVByVk1z?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:45:00+00:00",
+   "extra": {
+    "publisher": "Hamptons.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Procter & Gamble Plans Acquisition of DRMTLGY to Expand Skincare Portfolio",
+   "rank": 70,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVXVHZFAyaHV5dUlIQkZ6Wm8wVi1Ca1dtWURuc29GYnRjc2NBUkprTGlPSFUyY0hzTjhoQmtnRjVhZ3pHNUZQSDg4SVMwMmhjZ0dBLTRKcC1CUEtWLVd0dzh1T0I1VzFreVk5d0dONFdiLXVha1ZsV0NuaEYwakxSSmd1cDJxOHpZM3I4a0d5T1hsMTZiM2JxenlIWTlZRVh4M1ktSXVEV0NMNUxuT3M2Q3BTcDZIenFmNUF5NGExTEtKeDg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T18:24:14+00:00",
+   "extra": {
+    "publisher": "marketscreener.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 71,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWw0clRldkk3VTJWekN4NXA0eHF6anZGci03T1BPa3BEMkNKNXl2YTVtUDFPYUtkTml5ZFNLMVJWLTJWMGR2cUhraEI3RmJMRDllX0FGVFNLTFUzVUhtcU9QMzBfZ09pc2tGQ203bjNuZHNGbE8yVGxQSFMzYTI5NGxKaWo2NVRVbDFjS3pZRW9tak1JU1hsdy1tX2dJdUNMTGR1LUMxQ2c1V2hqNXVieHl6WTdJQQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Journal News | lohud.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Best Winter Skincare Brands to Keep Your Skin Hydrated and Nourished",
+   "rank": 72,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWhfY1dVQVl3STFGc2F3Z2pvOXFlRURDT1A5RVlDT0NpdW84V1VtM3FLYmFLdzdRVVhBWjVlMElMdGFZWXZsa0x6Tll3Q2JObklRV3dVVEh4YldyNXNESDk5V3RSODlJY19SYkZlZTlOTkJFc0NPQmUxczc0S3E2YlhvZlFvU0x6M1NRX1RHdU1sMFhvQTEydnNBOUJFY2ZUZkJ1S3F3WmVyZV94Tm1vTW5XUjljY3h4TkFVelU5eFhGdw?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T13:34:38+00:00",
+   "extra": {
+    "publisher": "Indian Retailer"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Wearing A Woollen Scarf All Day? 4 Skincare Steps To Prevent Chin Friction",
+   "rank": 73,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlI2M3RfZWtkdnU4bEhHUDZndkVHYmFDUWVGSDBES0c2aURILWVIQkFrMmJ6ejl5blZzcFpySEZuekctR0VRdjNhVHJkT3BXNWxOS2lJZWFOcHMzM0xsaTBCMWZ3bXh1UnVTdlBNeW5IaG4yamJIRW5aLTJublp1TDRmNFcyTnRveWVIenB3STNxaVhNb0ViUGM4T2dTTlhxcnM5RXZ6ZlQtTWtCcjJUOVFNUE9LdHAzTm1Z0gG6AUFVX3lxTE9Ma0llU0hTa3lpenVqcWlKcDZjblBMRzhBaVRDUVMwSjZGdEc4YW8wQ0IwV01XNk9jcElNSDAzRWk2R0poR1lTWVFZck81ZEFoaHExcjZxazZLNDZTaEpMdlM3UG5FVGZXRVBUbDJsU0cyY19aXzNYUHhxLWo3N1JsTU9sRlpYdUY5alBjVHI5UkJ6VTJ3SWpTTG9qaHZhSy1pSDVFQXE4Vmk5S01BVG9oWk1KT2lMT0g2UQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T09:26:16+00:00",
+   "extra": {
+    "publisher": "Femina"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 74,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTnlsSWVSakRqM3dfV2VESkhfcHdNVmg4Y3ZVZGxfcW9RQ2Exb0s1ajlZVm8tZGhYWlhmZnBJWnVneXB6VHhKRG9xZkpQcGJVbHNhbXhISlhLQWlvbDlybVU0S1dWaXdOYzQ3TnZrSC12Vk5ZSXluTnAwSl9SS3dyZmlFZmVscUp1ak5TRy1NT1pmSHhkSF9vY05nNmd6bW90QUdHcTJ0bkVZckEzYkNXQklqWDFQNXNFMnpsNlllaGtGTHM?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "Shreveport Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 75,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDA4TWJkb0l2MmVZekZ3REVtWjJ4LXRqdmVGNmZnZ0lRUnJ0cDhfRDAxZUNTbFVSV3VBdjVXV2R6OW5qRl8xdzFBNTVGbExUNy14S2ROb2NPREZPN0lHRkliVEQ3Z2pVZjBUZmtFMFM3NmR2ZTlGaWxwb1pKYW1KUE5MaGlnaEZuQjJOQlhvYVllY3ZpRHNDeTNlZ29vbFpPQ0lHcFZrNXhHaXhXd3JUQlpRMzVkLWd3N0tTX2tvQ3M?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "Press & Sun-Bulletin"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 76,
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1RjUHBnWWtNUXUzRU5zc3ZVYU9GNHNhMWxiQ2F6Wl9IYUZkbExLLWwzMUx2dnVtUlFmMWpiX2FQbzhCeGNBTFdVZS12Si1OS096bWpmTGhacE8tWXpMRjBVVGRhQmZTakltUFplNXhrdVJBWjBFVW1pcmJsOXF5cWM1Q09wT01YalhsbWF1UDh3QU5XbF9RR3lPbDhJZmxQU1luU1Qtd1ZmTkRtVGE3eDVvZVJmc3ljdFJ6RF9YUWZQZTdyOGNBNnNR?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "Green Bay Press-Gazette"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 77,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlhwZktPYnlhQ1RlSFNuMWFQbFlHTlhIeEdLNGpwTkRtV2dNNkxfYkE1WlJUaFg2RTVBWlBySUpRN0tPZlZOdkZWTmxmLThpVldPSy1rbjctOVlQcERvRE9ILXZnbUtBV2U2eTJMVGZsVWJ6OVgzaWk5UzhEZzdja0lBLVNCSEYtbnNuOHF2RHJGbDFjNGRBVXVmUDZueFJ6WXp1T1g4OE5MdFc1TExSSlVvRTJxYUFmT3h4cHhoQQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "Cape Cod Times"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Love the Skin You’re In!",
+   "rank": 78,
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3RHg2aG5IZ1hjcXBIVEppbmJLQXJ2SjRVb1NDbnBuTlVfdXB2TFlnajEtUU5rV19XUlQxYWU4TFJHMzlBakZNSzduS2JNdzZDT09aYmR0TXk?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T00:02:21+00:00",
+   "extra": {
+    "publisher": "Rye Record"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Procter & Gamble to acquire Drmtlgy expanding dermocosmetics presence",
+   "rank": 79,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZkw4N1Roc05PeWNtUFRqUGFYOFdMUi1HY25rdGJsSDE4Y2NwU19PLTJmYndwOS1yZ1duZ1NLczJleXhrNjhpdkJaOGhDZE13bUVqeUl0ODZkSmpfOHQ2c0drZGIyNDhHOHI3dEkxelhPV2wzY2dqckxVV1ZRZUt5SjFvVmdzSlItcXUyUWp5eHhjUQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T11:10:33+00:00",
+   "extra": {
+    "publisher": "Cosmetics Business"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "With the Rise of ‘Cycle Syncing,’ Personalized Skin Care App Dermasync Is Born",
+   "rank": 80,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaG04UkJIWEFhcjY1dm5JY1ZyRG95UzZFdFVwMTVrYlBYd2hDN0c3QnJwQXBzTEUxNkRsQVUyQmtwc3B5cUlBUWFuVkZudlM4RldMYmZtTmpYUlJWRVcyMHNYSDM3Si1KcVVhM0g1cUV6eU9STlBndHRlLWpxbzJZRnphT3l1bFFORjBqU0lyNy1sdUY3WlFUSWtNQkNCT1ZJQ3FjcmtLLUJWQV82S0E?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T05:02:36+00:00",
+   "extra": {
+    "publisher": "WWD"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "ACTIVON: advancing sustainable ingredient solutions and expanding global ambitions",
+   "rank": 81,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDhmLWNxN2JFSFJxc3RlU2lNamg2VGdzM3VHWWw3SmMyMzFvRW5hVE9WZS05amE3TGZSMG9ZTEczWFVPOW5fcGQ2YldXYmtoNTZLU3haVGloTU1WREFCcnhqdFFmWmQtN0pMaWxlTTlQc1pQc01tSms1VnZGUkQxRk5tS1VnX3RWa3U2Rm1LS1NVYXRTOGZSQlhJY3BHeU5ybmlN?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T10:15:30+00:00",
+   "extra": {
+    "publisher": "Cosmetics Business"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "A Global Guide to Trending Skincare Ingredients",
+   "rank": 82,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTTJGZVJ2TFVpM2hkNDgxa1owenh3VlVtSXR2TkZLa1RYTDVLanhidVdUcnFiTDlmWHpSWDh6VmNjaGdzSWJhSHRDRktWczhZRmZfVmVfZ0h5SVNyRnFNcUh2akdXMHo1d3VRQkY2V0dOcDA?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T20:11:25+00:00",
+   "extra": {
+    "publisher": "BeautyMatter"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Our Most-Read Beauty Stories Of 2026",
+   "rank": 83,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MZnJFN3BISnlsbGRqdGo0OE0wdktvN05OTXBjQU1raGhHNWlvMV9Zdy1nTVhDOEJFczV0dGtRT28ya1JfNDNJNjJzUXUyOGRrSWszU0U4N2lhMExKUV84OUMxMEZ6VHZoMHl0dmhic2I0YnlDOEhZOQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T03:01:26+00:00",
+   "extra": {
+    "publisher": "Chatelaine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "A 70-Year-Old Ditched $500 Eye Creams for This De-Puffing L’Oréal Pick—Now Their Daughters Use It, Too",
+   "rank": 84,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTdRbGt0ZGR6RllNd2c2cEVtTDNpaGtyZVJQaS1HRVNEUE5neGFtR1NuWWxkQ1JHU2xlNXdBX1c1ZGxVVUVxRHk5ZTA2aTd3YU10QnNIb1VLTlJOV2dZcDVvb2RHMGJEUWRueUZLcFpKck51TVQyQzhaTll6V09UMXBUUHdSTGVVTnFhaFdydU9IVWtnNDU5ODZjTzRBa19RWk9RQVFfcGx4QUJnc1kzQVV5WGhOTUtUWTBKVA?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T06:30:00+00:00",
+   "extra": {
+    "publisher": "Real Simple"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The skincare brands taking mature skin seriously",
+   "rank": 85,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHZYY3BVS1poUmM1eFc1d090N09mMHBDVHZ0aVhHcDZaUDIyV2hhVWhyNHBVTWlwM255NmlfdUpuZktKdWxOczlYdmlXVThMc2dFMHg5ZXFWUENCTW1vV3Rna1VZcUlQMzNQcmNrUEZGNE02UzdncENMRXhNMnZKY3NvU2pSbVB5dnhmV3RoNDk?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "extra": {
+    "publisher": "Harper's BAZAAR"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 86,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1JoeHFXbUNzZjN0N2tTbzFoMExxYlF1QmwxYnZsOFczVVRZOHpkVVhMZEF3amp2S2x3QmdDX2xLcTF6bVNULXpNZUN1OEZkVndndEdXT0ZVOHFpU2l6enNMaTE3UWZRODR3M25qUm5WaVU2ejd3YzNyVzV5MmJScm5YSDdCRDUyRlc5OXhMWjVYbHBlREJhLVdSdXFzR25sb0NjMnNMYzJUYTh3MDVvQllGOG9NcjdHX2Jr?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Oklahoman"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Beauty shoppers save £890 on full-size skincare now £8.18 each",
+   "rank": 87,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzRqbnVzbkxwc0NFTm1MVEk1X0dtV21PLVE0bEZKUlplUTE4UV9OT3VSWFhobTBYRENNaEhFSjBUMjFqM0x0SXFIV3dBaFYwWkxnX1RwNGFEWDVYcFA4VnA2ZnAwSHRQMkNEdUZMVWM5QU9pbnJ1N0RxS1NDZlh1MnZrVllvemFwdnpPR2tobERNeXhod1E?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:35:45+00:00",
+   "extra": {
+    "publisher": "Coventry Telegraph"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 88,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkNrWWRTYUZBVFdVbkpucHB5T0VXLTl4TGltN19QZEZrdWtDeVJoTFNJZFp3QXRJb1VhLWd2dEd4YXlrTzJzTWp1bjJVMHB1Ri01SE9JUU9vekNhM2hSYWRNVllGTy1GaGZCdl9yNTJPOUQ0bUV2UGVrVDVDM01FYXNzQWdINVJtS3ROOEltR0pkQm5Da2pMd2lNRVlrSUtMYnVjbXg4M0Q0UVFDVlNBc3lMbmUyaTBFcmZSZHgtN3l3M3M1?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Commercial Appeal"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "75,000 units in 60 days: Vijay Deverakonda's skincare brand Unhype sells out six months' stock",
+   "rank": 89,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcjlxYThPeGhHcXlnT1FaWklubEt6MUNfUmdzMEYzRjRoM0tMZnlWQWNXUW5NU19LQWhHT3VRS1phQ1NFOVROODdKSy1MNkR6WGxUQkdxRkJaaU1RWW5tZzNDNEdFSUNUbWhHa3ktZ2hXaTNNNXdqMFlNVmRxLWUxdHJKdHR3ZGtRNTc5V1BaRFEzWllYRGIwUkdsTW5sOWhQWGxKMjVWWF94U2p0bWptVXZGWlRrMzR0b29DUHNJN3NYaFFTOEtRM2tHa0gzZFNENXdJLVlUbDllYmc4elBDc1ZvNNIB6AFBVV95cUxOekRLUlJmOER2TFhaSjQ1b1dhUkMyT3BkTy02WjZQVS1sMGwxODVsNm92WklMMEZ6VnFFZDZwaVg4ekM4WjVfNE5OY2xiZVZab0NsX3NZLXpBTndUYlVqeTM4V2hWNjR6dmNFUUc1b0VmcmowakQxTUw4c2h1TzFIeWRGczVSQ3E0ZFdvUzI5aVVvUTZIRnJhallQZ0hvTGlTZzZHZnptZENINFdNeWdMVEo1WGl2X3dpNGNMS0Jkazhib3lZT1JENWtIaWdNR2FoRmNabkJhUVdySk9MaHJQMmpCUFNzdzlo?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T12:13:32+00:00",
+   "extra": {
+    "publisher": "Business Today"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "11 beauty stocking stuffers that are actually worth gifting, starting at $10",
+   "rank": 90,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEk4SWVvQTEwUjhQTldFVG5WVnZ6bnhfTkxRLXBtZVBGNFNFNXVkbFhJZkVreHI3dDFkZjgxaFVWWkcwZXB0b2pEcExYajRVUkltQzlPWXdCMkJoUmlFbVpzaGpyZWllR1VxVURSYnpheU1JOFRHdlo0ejBIUEJGbzZPOXFDdHFnUXB5TWxLZHNQNDc5aXFNRzB0cGVDTldhdm16bG1IQ2lXS2FIT2RxMXl2WTRyb3o3VUl5aQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T21:15:00+00:00",
+   "extra": {
+    "publisher": "The Coloradoan"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "We Asked College Students to Name the Skincare Products They Absolutely Swear By (All Under $25!)",
+   "rank": 91,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ3FPa2pFLWxzVW1XVFFTWWQ4OUNxQjRKQzBtMHpXdVNXRG0zYnVaU1FjMHM2a1Rsb0NfcXpSYnF2eU5xcEw1ajhwdDdOWTBTRk9PYkNzcHh0R2pBZDJlWElrYy1YZWxuYU1MV2FSUjZETDlaeWRHNloybXhQYnhDTTZNWGI0cmc?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T03:00:00+00:00",
+   "extra": {
+    "publisher": "AOL.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Tatcha skincare set slashed to just £13 per product – contains hero moisturiser",
+   "rank": 92,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMW1yODRfQzZyX0hEWjBkWFlKNVh6cjJtdHFROXpHOFYxOTlfMTRXbUs3b3RLSmxUd3M1LXc0YVphTzZVd2txVTFieUdjR25uSGxWVzFhVThYWVc5cHM3MGZKbkd5VVRWcENTRHRuWGlmSGRkekk3amdJVmFJb0c5UDFaYjRFZjRqOS12ZF9KZHFoRld3?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T07:58:00+00:00",
+   "extra": {
+    "publisher": "The Sun"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Beauty shoppers save £890 on full-size skincare now £8.18 each",
+   "rank": 93,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY25KaFN5cjRrWnRzbTJHMFR0SHgxTlByMmg2V2N0X1JhbUp1aXBXTUNHMGFHd2lRUGNRSzAyUERKVEJkczBVN3hPYkxBNFJaZzZRTkg5cHJfSjZ2XzVHSHJkUHdEeDhpWmJVR19fVEU1em1MNm5BSURxRzZyWHFpODJzVXpwSWVsNlNGalpYbTE5TFBBcnZ3?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T15:33:00+00:00",
+   "extra": {
+    "publisher": "Leicester Mercury"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "UK: Weleda introduces three NATRUE-certified sheet masks with plant-based exosomes",
+   "rank": 94,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdERvSUdGZXlFNDNPVW5senBndHhsQlNJSzZJaldmcXFGVDdGMjJuNzU4NTcteEJBM2ZGeVhqODN3ekttMUNjcjN6Z19rUkkzWWhNRVVlQ2Y0RTBiZm1oMDM3WGRKRTRYN2NraDNKaUJBbEJDOXg0S3dKQ1pSM3h4cg?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T07:12:33+00:00",
+   "extra": {
+    "publisher": "Bio Eco Actual"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Pamela Anderson Updates Her Skincare Routine For Winter With This One Simple Tweak",
+   "rank": 95,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMThlM1dPczBrZVdwdUpsZlp1bW1TekJtN29XU0hFOVdJN2tnVHI1MzNDd2RTN3F6OVN2Z09VZmVpM096TEQyamswNUdXNloxQ1NPbGRIem5ZckNvQ1Y2V3hBb1Njb3hSRF9QM0xWRmtVV2p2a1ExN3Q3WDhqZm9XTDhORkZ1QUFnRDhnUkRGZ28zR2JqU29VUEhHbVBFWGlnNkFScTBMQQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "extra": {
+    "publisher": "Women.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Janhvi Kapoor’s Jahn. Beauty: Where childhood nostalgia meets skincare-led makeup",
+   "rank": 96,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWnZmWWpITWRBYTU3SzQwNWxUR3g1TGFHZ0tneS1OMXZ0bkNPXzlnOFc2NDRIRndjMXlfTzNfU0NmQW5Td1ZwOXJacmYwcXdtbDVRWDg1SlFGRFM0NFRKR0l2dk9DR015OWt2UlYyU2k5YnZXVDVWbmFaQTlFSkVWdjNLaEZTTjNJcEIzMEgyR2ZTNmh1cUhoX09sSHJNc3psOXc3Zjc1QVZ3bF9qcFdiZ3JhMnU2LVdlT0RRMW0xOTcxT1EycE5uZDlRNnVLUQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T05:40:00+00:00",
+   "extra": {
+    "publisher": "t2ONLINE"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "d’Alba Brings Skin Barrier Care To Daily SPF With Its New Panthenol Sunscreen",
+   "rank": 97,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHJVcHY5M3dsTElzM3JPZTdINXBVUjdMTEVvTU1SME1zaEFzUWhuTG5PcTZKVV9FT0FES3VGUXJFRWdiZzZEX3dJbko1U1ROQVAzQkhkbGlsZHVVQlFOOXhESmxyaFpydy0yMkRVTnlOTDc3SDFJVllCQi1aWVpoakpLb2x6Y1lscDFlM1FjWEc4LVYzVk02WmxrdmtkSlQxRExBVzNQMDB4QWtxNzAxcUhyQQ?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T14:39:41+00:00",
+   "extra": {
+    "publisher": "ELLE India"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Sony Music secures injunction via Indian courts against skincare company that used unlicensed music in social media posts",
+   "rank": 98,
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS0I2U3ZPNWhKNHlsV0VmNHpuUXVoYnVDMGJCSExTOGZMQ0xaVngxbUk5VmZSQm5TbTNtVmxvUklDaG42Y1o4Ynl6bHJMeWl6RkZnVldqamg2dzYycm9ZUXgzSFFNN3lXYTFkNlAxbWVySW56cEtGRDdKMUtDN3VLTlQxWTJjbC1UVkxGQ0pCM0R5NmZZY1hfSjRieFhIaHRwekMwa0JuNVpQajVQYnlRUFZSYjlPLXJ1aFk0NHctcEJwS2tzV1JDLWl5NW5HVUpFMjhkeERBQmc0T2VaR0NZb2xUcWVhLTZLVUE?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-15T19:05:13+00:00",
+   "extra": {
+    "publisher": "completemusicupdate.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Need stocking stuffers? These Salt & Stone gifts start at $20",
+   "rank": 99,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1RJWmNWV0ZKak1nUlZqbTBHUjFWVzZaZzVpSTBDM0pjS0RkRGNnVjNaYkJKSVBRYk1iVGZCdl9HVEd6WGhWWmFZaUtQeUZmMTU4SGVJQldDN0V1eDdYZGpnTWR1V0NQRkFaRUhVa24wZjFUR2VJNzI5TXVDVkxwM0d6VHVieHV1ZF9sSm44bWhoSlhIRTgyZ211TDZzMkRzZWhFQTJjeXo4aDlpLWI0WXlXbGFXejc0VjU2MGl3?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-16T12:31:00+00:00",
+   "extra": {
+    "publisher": "USA Today"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Estée Lauder partners with Stanford School of Medicine on study to advance skin longevity research",
+   "rank": 100,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkNKVVNETk84dDQtMkVNcktJU0FicFdQQm9FMEV0WGYtVFFSNEk4THF1RWlpMWRIeWw0Nms1Y1c3ZkJsTGdhVlZhUG0wdlQ1V1JpVGN1by1lWnJYS3QyZ1hYdlR6VUFuR0UzRnVGS2RNS1U1dmhzQmx3Wnc5dDFTSGU4M0s2TU5nMldJdFprQ1VLbUU?oc=5",
+   "metrics": {},
+   "keyword": "Skincare",
+   "published_at": "2026-12-17T11:10:33+00:00",
+   "extra": {
+    "publisher": "Cosmetics Business"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+   "rank": 1,
+   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+   "metrics": {
+    "points": 97.0,
+    "comments": 142.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T01:02:34Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50913292"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Former VirtualBox Developers Looking at Creating a Fork So It Won't \"Perish\"",
+   "rank": 2,
+   "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+   "metrics": {
+    "points": 23.0,
+    "comments": 1.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T13:20:29Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50935374"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Show HN: I built a desktop app for creating and exporting color systems",
+   "rank": 3,
+   "url": "https://colorschemer.com/app",
+   "metrics": {
+    "points": 11.0,
+    "comments": 3.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-10T23:30:11Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50846278"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "rank": 4,
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "metrics": {
+    "points": 947.0,
+    "comments": 456.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T00:41:50Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50899404"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "rank": 5,
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "metrics": {
+    "points": 164.0,
+    "comments": 18.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T14:45:10Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50936494"
+   }
+  },
+  {
+   "source": "hackernews_keyword",
+   "platform": "hackernews",
+   "title": "PQC readiness for most of us is pretty boring",
+   "rank": 6,
+   "url": "https://www.subimage.io/blog/pqc-code-red-inventory",
+   "metrics": {
+    "points": 5.0,
+    "comments": 0.0
+   },
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T17:14:12Z",
+   "extra": {
+    "discussion": "https://news.ycombinator.com/item?id=50922536"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "RNWY Vegan Protein Powder with Creatine, 25g Yeast Protein, Chocolate | Complete Protein, Fermented Yeast Protein Powder + 5g Creatine Monohydrate, Dairy-Free, Informed Sport Certified, 21 Servings",
+   "rank": 1,
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Tdkdtd2ZHbDBTM2xkWloyNmRzMUU1VDZYaklxUWJLWnVBRkFOcjJ5UTRST25EUTNYWUIyRDVaRXdUdnYtdHZmbnl4cVlDMnkxZjJzSVVaX2ZwdkJ6RTlOc2t5czNlc1p2TkhoaF9qNFZxR0UwZ01Veg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T15:16:10+00:00",
+   "extra": {
+    "publisher": "Whole Foods Market"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine Is Legal, Effective, and Maybe Not for You",
+   "rank": 2,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUml2WVRRM1J1d19QM2dmMm9RbjJ2UVhVNVVEcTBFeHR6bnoxNWNWTDh1Q21YbTRaTGdEV3d3UkZibG9jcHBHWVIyREFqVTllY2o2R2Y3OUFQZkhzTy1SRnFKeGZyYkxSeWUzRTdtRVBLaWRtczZKbkVlY1Bma1Z2LTB2VGF4V3AwT2JORGdtT1VoTUZxNm8w?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T21:33:38+00:00",
+   "extra": {
+    "publisher": "Medscape"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Natural Elements selects Qura Creatine for premium creatine range",
+   "rank": 3,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlmZHR3Z1UwRDhPYlJFa1FpTFl2dHNuU3RGNWNOTjhKYkpibVpvb2MyY2J3d19YSFVyOFBWYVNHTlp2VjlnTEI0UjBzUEFxcVN0US02THFLRnRQLTd2Tkt6NVhLLXNkVkdQXzhnUUZDY1hsQ1M5Qk9pd04weTJhYTFRS2xSWVFCM1c0ZnFfUTRIekg4MjFmNw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T12:49:32+00:00",
+   "extra": {
+    "publisher": "Nutraceutical Business Review"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Is creatine worth the hype and a scoop? Connecticut health experts weigh in",
+   "rank": 4,
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMWJmT3RXMlpwNDk2c0F2UGZZWTlPQnlQU29PTHdjQnQyYVNPTUVyMzhNS1BwVmhkQ1NwcFp4cy1va1huTWJranJrOFhzc1dLTS1SaVNPenJ2dVBrdGh0YkhFZUV4aVpBZjdfeURISnhXa0hMaGhsWllMNXphTlBlc0FIV3dnVW81VE55WEh6YXZYT1ltVTBfYVJneXBOa3k5eE0tS2JIbGQzUXdKaU8wVFpWUm5yME5tbHZIMTZtTV9LWUFCbC1pY09SRdIB0wFBVV95cUxPRDJ2MTctYVJjbV9DeW9PQmYwVkY0WVpEaEdWX05BVzhrN3ItSEJCZlZSZ0FVOEZ4QTRCSHExdUJ2a3dkY0tiRnNFN2FneUdJMUZMM0xYYVRwOUlSSlhVLUpfNldHT0RJdkRxX2daaHQ1ZGJQVnI2a2J3Sk9qQzhXZmxqQjFGWWM2RHJmRmNHdnhEZUFRZGpfQ1J1MGVxaFZwVmR2c2J6ZFZiS0ZIUEFFRkFpcC05T012QmN3VE9WbmE2a1QxTUxZTVVLeTA2YzdHMXMw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T09:24:12+00:00",
+   "extra": {
+    "publisher": "NBC Connecticut"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "QNT Liife Protein Snack packs 14 to 16g of protein and creatine",
+   "rank": 5,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ydno0cUs1TmpWVFNESHlDdkwwZkt1ZmtHa1ZmdzNiWFpZbWhsSW5xaDFGb0RFeUVNQXVFbE5yLUJyRVJSbDZPdmdMdHJUTEV5QkpkeUZTblpFR0Y3WmZTc0xmZFhjZkJCMnJPMGpEWXNZTTg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T14:19:01+00:00",
+   "extra": {
+    "publisher": "Stack3d"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine Helped Adults 45 to 65 Gain Lean Tissue and Strength in 12 Weeks Without a Workout Program",
+   "rank": 6,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZndDQzhzaWNJaTJ3ZUsxVC0wZ0I4WEdOWkNfU25BWkFfQzNCOGoycTZ2WWdhNzJUODJ5aEJrOEdabzJUS1hJMk1rbXNDdFRpLWZQbUxEYzYwM29JSk9XMWlJYnZHUlg3eEtrRmMxQ3lEZGo4R3d6S2JIcFRPZ3UyLTVBa2hLX21YVFE0?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T15:48:52+00:00",
+   "extra": {
+    "publisher": "Medical Daily"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine May Increase Lower-Body Strength in Postmenopausal Women, Clinical Analysis Finds",
+   "rank": 7,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1BBQUdPbFlCQmhiQUtEODhJa1Qyb0xlZ0lnanFsY2xONE5oQmZ5WDZReEFlRHQ3TFJSUEFGdlZEclRtdkI4VkczYWV5bTkyc3lvbEx2N1lFd0xFTUhCT2NCdXNPRGlNV0t0Ym5mSjMyT2I2aXhFaEk4RHpNdVkyR3diangxMjY0QVE?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T05:11:22+00:00",
+   "extra": {
+    "publisher": "헬스조선"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine, a Workout Supplement Ingredient, Emerges as Inhibitor That Prevents Freezing in Carbon Dioxide Transport Pipelines",
+   "rank": 8,
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc2x2X2paS09XYm9GcWw3cG0tUjd5WmlMLWkwajduMG5OV3BHQWczMHpraGoweTBNay15YkMtVU9kSG15Q0hkbGFOQ2ZFWEExVTVKaVh1MGd4NFMtYktOcTU5SEtjUkhod2ZkeXNpX0JjMEd2aWc?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T09:25:00+00:00",
+   "extra": {
+    "publisher": "BigGo Finance"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Popular supplement may help middle-aged people grow muscle — without exercising",
+   "rank": 9,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenlnUW9ETnlDdWxiUVhINGZVYlB0cWUxTjljRks0eEN3emphblpRN3NxeFBlcUVCVHRxTWgtanVwREdTTjh2Q0VyeC1ST3F6UkgxOFJNVHE5dkZGV0I1YjlvU3RkYnJlRWFVOUhPR1cxYTljUFd1NmIyYjQ3Tk1KWlVEN1pra0VoRHd0T2xOaWpCa19pSlo5WHJDTzZwdW5yUTFXMnBhcnpoRUk?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T18:42:00+00:00",
+   "extra": {
+    "publisher": "New York Post"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The Dry Winter Weather Is No Match For This Deeply Hydrating Cream",
+   "rank": 10,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tX2dYaTFVZXM5YTF1MjJwbnpDYXVRVm56N0hueHN1Slpaa2otNzNQTDFNYkN3STRHUjBrTzN1MDI5eW0xVDVrdEUyQzNaTmN2MmdZNHUxRW1zOENybnhhMGN0a3U2WVFjei04XzFuNnhHTWlQSGVFRVUwZTVvSjg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T14:00:24+00:00",
+   "extra": {
+    "publisher": "The Zoe Report"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "JiMMYBAR! Protein + Creatine Bars Land in 250+ Harris Teeter Stores",
+   "rank": 11,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHV5VXBQR1E3Z0g2dVhKZXNFODE5a2lYcVVNMWg5ZVhoRUY3cjVFS293RHd2dTVETkZGLURtUFkwTnRyMDc5SVZhWXREaFpnRDlpUWk5YTl6dW1qMEJQbTFrNmt2RjU4VWZEZk56RmNEb25reTFubjRqX1gteW9WSjZJX1FXbmExLTNN?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T13:03:12+00:00",
+   "extra": {
+    "publisher": "Food & Beverage Magazine"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine for Runners: Does It Actually Help?",
+   "rank": 12,
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNekp5RmNWcmUzLXQ4ZzhjcFpscEdHYk9JNjRHU21wc1JMekYxSUQ5NHlzc19rNUtLUkpmWDRoa0dfSUkyOVVvaGdrdkgyeUZQLU1oTlNGdUxXRmNHTGN4YXNrak1kUQ?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "extra": {
+    "publisher": "https://balancejournal.co/"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "GymBeam adds berry-flavored Pink Creatine Gummies to BeastPink",
+   "rank": 13,
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVVnlKdkRGbDJHamE0QWxPaTBsRHZndm1Rekg0YTduRTFEeWdEbFFobnpSTDZHa1c1LV83ZEx1cFBabktCWkVNTWNBbmx6NjhFVEE5X253bjl6dGZSamI4VHhtcnpVb1dVUDVqZ1pDSFVxVlNtbzJTdDRUTTk?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T11:01:00+00:00",
+   "extra": {
+    "publisher": "Stack3d"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine: Benefits, dosage and whether it's right for you",
+   "rank": 14,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVpXbTR6Nk9ZdHdDVUpMQ3NVTjFCRVUtX3lfdmcwOFRtUTh1QUlNLUkxck9lX2JTMXkwTklBZHpLVDR1RHdXc2lHOGxwWXlzVk5raWF5UE9WdllwcllwZXM0MFVZTHREREtYM0ktMGZJeWc1SWdJYnJmVi1GUGltV3k0Wm1vRFB5SUtXVHdKdnFFWF9VMlZ6UkZvb2o4OFRqM0hsSVhn?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T09:23:00+00:00",
+   "extra": {
+    "publisher": "Kent Online"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Gummies v powder: why this sweeter way of taking creatine could be a costly mistake",
+   "rank": 15,
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDSnRKUHNKTlJMeVMwTDRFd1o2LVpxN2FGWmNaR0VlcXVCQnBGNzdFUFdyM2tRMTV0a3hBS0ZvZFp4eDdaY29Zb0NHcjVrb1JFejBUWnZDTnpQaVljQndabWsxYTJ2b3VyMXlmOHhGNA?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T07:45:00+00:00",
+   "extra": {
+    "publisher": "Men's Fitness"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The 8 Best Pre-Workouts, According To Our Wellness Team",
+   "rank": 16,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY01OMmRYWlBSS000dkZJcFZ2SVRDZUVmRnJ0aTRkb2lqS3BHVTBYMlhBNnd6S0VKbHVSQ1hyNDZyR1ZKX253WXZTWjZHTFFhZDhhR1d2Q1BNRFZGRkpIYVVwNVh1UlkteWZkbml4S1AxTVVLdEZXQS1QRmdOQXFEZ3Q0NGM?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T19:20:00+00:00",
+   "extra": {
+    "publisher": "Forbes"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Can creatine make you sharper when you're tired? The surprising new science of sleep deprivation",
+   "rank": 17,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LNXdoSXdnMUozdndFQW14ZXE4eDZ5SEllMGoyczZUbmNDVXNHbDJsUmhlRFAyN2VOZENVallqbldBVTZ0MENwZlJqVFFjUl9rWEoycHVKLTRKVGxEYXpFMUV3bjRZSjl5VGR0ZGVodDhXb1hB?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T07:21:14+00:00",
+   "extra": {
+    "publisher": "Men's Fitness"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Efectiv Nutrition launches standalone Beta-Alanine and Glycine",
+   "rank": 18,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1N3JjSDF6LXl3Z0V0TTFtcmd3N1pNdVFYUDBoSHNCakhBRVJXR29ydnl3QURJOXk5UC1yTEVxUDVVX0FfQjEtMnFhWVV5SUJYbUdzQkRUU1YtaW5SZlRuTTNQMGE2WXk1R3AzYlVrQlJ4dlpkdW5VZDJBbw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T15:20:00+00:00",
+   "extra": {
+    "publisher": "Stack3d"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Myprotein brings Protein Iced Coffee and Clear Whey to Tesco",
+   "rank": 19,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbjJRSUMwU3J5cndpcE4xbllaVEdfekRVeGpGZHgzdzhVSC1id2Iya2RvYndTSWdJMTlwbk5UQUJ4M2IzSlI5TEhvUkxMTUVMQVlkY2c3RHRMRERrTnRaZV9qa0dpMTBqR1M3NDBqWEIzVmE0Zlk0R1NMamlYdFcxa3gzT2tZSll3UXRTcTB1TE9sTzItZDR0R29IS0Vndw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T17:21:00+00:00",
+   "extra": {
+    "publisher": "Stack3d"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine Linked to Lean Tissue Gains in Middle-Aged Adults, Study Finds",
+   "rank": 20,
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4SVFDZHFSSGowd3A5Q2Q3dkFqTmJ4Z1lXeTgyTXJVMDdvbmZ5aU54Q1h4NDJDUFkwWnpuZHJjU3NJRDlQTXZSUk01U0tCY3JnaFBIbll5WF92em1GN3hTcEZ3?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T01:11:07+00:00",
+   "extra": {
+    "publisher": "재경일보"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Joint Gives Christmas Dinner a Wellness Boost with 'Merrywell' — LBB",
+   "rank": 21,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWxNT3BNQWx2aHpkTUhOQ3AxQlNtY0RWMVktSmtXUy1KN3ltZEFJczAyZWVRNWdYZEE5NTJzb204Y1h0ZGZpR2NxampkcG1zal81bUlpeWkzNENLaEJDTm0yblFSZ3VSdXZWc09zZmd4Vi13aWhjb292V2l0bGxiLVFqMXRVMnRpWnlpZXN6MHU?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T10:02:47+00:00",
+   "extra": {
+    "publisher": "LBB - Little Black Book"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Could elevated blood creatine play a role in the manic symptoms of bipolar disorder?",
+   "rank": 22,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzdhc3FKWGVWY2Q3aHlsZnpIYmxuaFo0N29vVFE4VUJTR1RrOFp2b0ZSa05FZng5T3FPcWROd2M2bEo2UmxaYXRPTVdtSm80cFAzZFZoRmpIdElqdEJwNnBOYVBIdXFxdWtqSjU3QnZMR3l1bmpUR1RnS2dMckFJaGJFMW9IZDJBZEhBUTkwd0JValNPbm0zQldlWHU5QlprTS1pRGxTRnJZMThM?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T21:26:54+00:00",
+   "extra": {
+    "publisher": "PsyPost"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Syndecan-1 Differences Followed Creatinine in a Kidney Transplant Study",
+   "rank": 23,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWF9TSHlDaEIxWEVQdmV2RWdlSUZ2eWlZTTVkMmQ4eVJfVFRyUFZnX1o3Qklzd1dGTmdwTmtfM0NQbXFTTmROQ0ZiWEJnM1l6RXFVVm1pMkVQY0gtZEd5Rm02YzVSdHN3blprNURNQnhSSV9nRGVUanBESlRPNUZGYVNmbmo2RHN3cUxIb0JlcXl4bXpPSG12OGhzcHQ?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T06:51:22+00:00",
+   "extra": {
+    "publisher": "Bioengineer.org"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Elevated creatinine levels found in 109 tribal people in ASR district",
+   "rank": 24,
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa05BOThCTDB1SUhOTlRadmhwN0g2V1E4YlN2SlJSWnVoUHJ1SFBiSjRYQ3R3MU4yNktaT0xTMnMxbHJDMHdqeEpYUkNsOXhGbGZnMG9KcUxCWDdnc0w3dkk4OFlDR3hDRldOaG1jMFRUNFI5WENtMEhVNDF0cHRBY1hVU3ZIUmJ0eXJDQk9XdVlHd0VwNklQSWlKQWlEUVJQc3dLRmRVUlZGdktyVE5xY0l4R2xDMnI0QkdfRFk2YnVPejhnNGRUNDlzaWpPUU9OVlhiekVqejZCNEXSAeIBQVVfeXFMTTBTQnZXY0lMbkpEMWlGbERsV2VLZzhQSklEMFk1SXpVLWJmUzQ1UlZJbUlUUDVqQno1S0RjcFUyYlo4YnYzbHBaYS1TVEVCWkdvUUFNWlpZWWNYZEdCR1Jxd3FSV3JjRkZXM0JkYmpHempYcHM0U0ZYeU51UTdLWlBKSHR2dEFSa0s5R1BZOHlBdHpKUDJmOFhEQ1RaRUhzZXV3YmNZc0NTWkYwcnA0SXc4dnVYQzZvS2stWnVmRUdUM3V0R2hKLTRDdkY0eWdyWnJtOUFJaHpkbmZrWVNveHJVUQ?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T16:18:56+00:00",
+   "extra": {
+    "publisher": "The Hindu"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "How Did Shea McGee Lose Weight: Lessons from Her Routine and Supporting Supplements",
+   "rank": 25,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVA2WEp5U21Wb3RwbHNoYU5NZ1FLNUtabmJsNnhJRFpXZVhNcThQdmVmemhNUEtxNFZRRWstRTJWUGZBcXo2QzVteGxXREh0THVaRHRaZmdENU9lS0RGYmJOb0lFcl9PRDFpMXpqdmMtdW50SHpsQkprMXFoYVFQSDk2cDg4WmtmOEctbExydTQyVV9JZ3pV?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T22:06:07+00:00",
+   "extra": {
+    "publisher": "NTNU"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "High-Protein Diets and Kidney Stone Risk",
+   "rank": 26,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T11:47:49+00:00",
+   "extra": {
+    "publisher": "Medscape"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "West Virginia now screens every newborn for GAMT deficiency",
+   "rank": 27,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON3pjUjBTYmZRazJVZWFzd3R4WExlajdnQjYweUpLTU94NE9qeDhWZUNLMG9LcWlOdGVuUWVIMFpjYkdDUnRIdHdvQkl0Y2o0QkROQUhNWmtkTUhUTXdlT1QtOGI5blgzOFU2TWpFTk5LUzVQY1c3cXFHbWttSG5KRnRuVjdaREt4QjhPY0FSdWxpQTg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T02:14:00+00:00",
+   "extra": {
+    "publisher": "My Buckhannon"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Injured while staying fit? What to know from Baptist Health sports medicine doc",
+   "rank": 28,
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nblFKRE04clkyM2dPWDJidzBLc25CSGxfSFotWGtDSkd4U1Q0azJxQ1pYSDFzNEdxdVVONWNUb2ZGWWJlMzhETHFaakl6czBwYzZ4UmVBVnpiTDlIRDBrcUdBVDd3S3ZSR2tYREdhakhSVDROSkphYzJwRdIBe0FVX3lxTE9RTXFyY2xJTEY4dV9FRXhhVHRmVXBKbjh5OEpzaW5GaW1zdHRiZmQ4YUNhMUQ4MFlhdkRnWVBWcDViRFZiaTAwQnFKUDRrOXZPdXdfNVk4bUoyWUJaTC02RkpzajFVUlFOVTZpV2ZveUpQM1dHZlAxY0FqVQ?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T10:32:10+00:00",
+   "extra": {
+    "publisher": "Miami Herald"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "This Cardio Workout Is Great For Your Brain & Costs Nearly Nothing",
+   "rank": 29,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWU5GbWZyYkJfS0pydHhBaFpIZkh2N3Y0eWZKZWg4SDE2NTlqQ2tUd0ltOWR0UjFld2l6S3piYlRFN01qdnlwNHRjQ0VlbUlPM3ZtSDBURHVIc1VSdXBhbUxNNHdxRVFBUjJWRnZMaDExYjJSYXRVdkRvalp1by11UERrVjdiLUVnRzloeHNLMklQbC10RFBIT3Nwb3RGVlRIT2sxN21sZ1NvUHdZUTZXeA?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T11:09:29+00:00",
+   "extra": {
+    "publisher": "MindBodyGreen"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "ROELMI HPC strengthens innovation strategy with Isuschem investment and EMotion developments",
+   "rank": 30,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmdqX2Z0U0RBNDRLLXc0cV9TWlUzelVNVUppVmU3MnJqc0FRUFRJd09uNWNXTWRZdVoyY3NadWU1Q0hiN3A4Y0xVNnh4UnNMWW9LVDgzbllzY2pIOFJjT001Q0ZhR3hacmJHbUZ3UGhnZ1BheWcta0lsUW1hY2JRZnk2eG1hdw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T16:09:41+00:00",
+   "extra": {
+    "publisher": "Nutraceutical Business Review"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "The wellness economy is creating a new market for coffee",
+   "rank": 31,
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53OVBGWHdRVHowZDRHVlBaa0V6ZEYxSk5oSVpBeGVIQWo5YW95bWxCblk4TXJYWHlLczRzZkFCVWNHbVVhX0pPNzFjMDRULXFQQ3BxWW9YV2VpODdDMDFJX2gyUjYyZFRvYTJz?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T11:03:02+00:00",
+   "extra": {
+    "publisher": "Coffee Intelligence"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Professional Bodybuilder Gorila Albino Dead At 28",
+   "rank": 32,
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sTlZ0SWNjZWdpaDQ2Mk4zb1N5Q3JCUmRCRXdmbWZrN0tfM0x2eW8wZDA2WnpJSTdIMFpWczl5ZW5vTllIUEtvZndtc0ZsWVpFNXZUMXB6N1lJM3gxcUNBSEo2eVAwVzBCTjNITzZDZ0t2VUdV?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T14:38:10+00:00",
+   "extra": {
+    "publisher": "TMZ"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Bare Performance Nutrition adds Peppermint Bark Whey Protein",
+   "rank": 33,
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QYnI4aDdGbHBOYXNRUU4zWHA2bUswZ3RFcUlQZXNxanplMTZtaVlQT3ZjdkNYZllxSFd1MU00Yy11YVF0Tl8yRl9zbEJhWEkwZnVDZjBEd1k1YUhwYTMzT25mZkZNcldXaTdsYS1hZlg1UWs?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T00:02:00+00:00",
+   "extra": {
+    "publisher": "Stack3d"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "‘I tried the heaviest Pilates weights on the market – this is how they changed my workouts’",
+   "rank": 34,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTFqLUlFc1BuQVNXcXdrSldLVXZDMjU5Wml6SGViRGdGY214aEx4NXo2c3JUQ0pJLWNkY0hBbXJFVTg3dmhydU0xajJaOVoxMzJkczE2OVJQM1IwMUdYNHkzS2Z4cklKaWpyMHc2b1FLblNoQVRjckhPd21BVWdOY1dYWVd6SGVwdXZpODFkelFndHk1UEs0RUFXVS0?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T13:25:46+00:00",
+   "extra": {
+    "publisher": "Women's Health"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "‘Screaming in pain every single day’: Christina Applegate, 54, opens up about ongoing health battle",
+   "rank": 35,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXp6TTBkSzVYdzE0NW5hREpPVUV0NmZRWlNLSU9zUVBFZ1BQUHlzSWYySWh6UFBWNm9QZ0xTOHFWTUlxc19rV01LYVZVbUYwU3hGaURZZGtjeTBwek9xNWYyRExNUjE0eFBpMnlXeXpkYnY2Z05vLUNmVnlJV2V0TDg0X1JQYXQ1MVBVMWVIbjFQaDRD?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T11:36:06+00:00",
+   "extra": {
+    "publisher": "Women's Health"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Kourtney Kardashian Barker's Lemme grew from 3 gummies to a sale",
+   "rank": 36,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUVjQXYxbGtvT2VaNHBrMXNGNk9kVTJydmhUbTRtcHhVSTNNSmtEMFpPc0dmdlhtQ0tLZmRSczJfbWFnSzlsc3NiN3dRQ09mbU4yTUVlelFJS2J1QW1kN1dZQVN3Ni10N1ZUdDFiamNKZFRlNkU0ckVhZEhCeUJheGxCMkFJMGkzcTg0?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T15:44:33+00:00",
+   "extra": {
+    "publisher": "qz.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Report: Jazz lose No. 2 pick Peterson for 1-2 weeks due to groin injury",
+   "rank": 37,
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yT0RWTVl2OHc4TWlxVk9YbFNITXRwSTZLdVY3Mm5xc3NJbWItQTdpX0RJc2szZ1ZyeUVOMm80SFViSUFFWEp6MnRBd195UQ?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T19:46:56+00:00",
+   "extra": {
+    "publisher": "theScore"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Applied Nutrition Plc (APN.L) stock price, news, quote and history",
+   "rank": 38,
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82UDBlQ3BFRUZ3SjBhZGo0c3FRM1JRMGVyX1hXUHNubjJHaWZHSm9oMzhnOThzOWZuYnVYZUtGUERfSV9oX0JJc2pSdmVmcS1yUVdj?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T01:36:55+00:00",
+   "extra": {
+    "publisher": "Yahoo Finance UK"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "‘I liked feeling strong’: How Vanessa Kirby built superhero strength for Avengers: Doomsday",
+   "rank": 39,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGN4ZW5uQldNTUZYNFVsd0RRa0g2Q2NkWkFWYWJrcndfSXN3X1RBN1ZGYXB6dFpQbXFWbFRoNE9jVXZ2dnBoVkEwRExSSVNGdTM5MUZvcVpXMHhiUzZWLTFtY0hrQ2l3TWhLNGIzV1hYS3htNzgwSzlGVUhOT3Y5WnAyMjQ3R3pUZ1FUWTFUZmVqSlVXNHBzUWZ3?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T06:05:37+00:00",
+   "extra": {
+    "publisher": "Women's Health"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "People's Pharmacy: Reader recommends barnyard beauty aids",
+   "rank": 40,
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T14:00:00+00:00",
+   "extra": {
+    "publisher": "The Crescent-News"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "How Letitia Wright built a strong lower body for Avengers: Doomsday – 6 moves behind her 230kg leg press",
+   "rank": 41,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDlfZXJyMllsTTNvTFNxS0EyS3RKbGMzQU5NVjdGVy1LSzVBS1Y3RTQ4clMxU3dsejJMUmw5cFQ4S1FOQUZWa3YtNGRrNXZEbFRlYWdkZXQ3TFBETFl3Tm1abGpnZFFaUUJ0a0E3YUtOXzNOQVpMUDhFbXRZeldjSFRucjR1aktPNnZUdENfS3VtdFBiNmFDUFpqcGlIdw?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T06:09:50+00:00",
+   "extra": {
+    "publisher": "Women's Health"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Urinary Angiotensinogen Showed a Modest CKD Signal After AKI",
+   "rank": 42,
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOejRVN0I2WHNtdnQ1dVZxUFgyd3laUTRfMGc3eklWVDdMbFp5anQwQ1FVM0RYQVhQdk42dVljX2hTZkZiWGJVMld2OUx5c3FKSHNSRWw2d0YwdHUzbkZGOTdkWk5QWThQTzN1MXpkMTZINkhSSC1DU1VKd1RIUjlWeHZlbzNmaWdicE5Sb3ZB?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T09:01:22+00:00",
+   "extra": {
+    "publisher": "Bioengineer.org"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "How busy mum Helen Skelton, 43, fits exercise around family life – the simple habits that keep her moving",
+   "rank": 43,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0cxVC1BNi05VzdvU0EwYnVjbFFTN0NaWXpaakE3bjRpVjhJOWJtVjBmRmlPOFpsRWRGcXc2dEYzSk1VMWNEMEhFalRkY1BYblpNWjhqOGktUUpVbW1yUjF1V3JrVk5iaEx5bk9GNmdwUW9ZeFMxZzhXVGtnWTBvenpMUk5ranhkX1o4ZA?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T08:04:42+00:00",
+   "extra": {
+    "publisher": "Women's Health"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "A 26-year-old male office worker was hospitalized due to rhabdomyolysis after trying to regain his physique at the gym.",
+   "rank": 44,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOExNUVN4djd1VHAzMFc5QVhweHl0QXN3S0NfVWV5UzVNUk9zcHRXTnB1SVNXVEhGeWJJUU50b3FUU0tLX0t3Vjg3N3Z6YVJsajhLcl9TRnBFUDZSQ05tY3dnbFJkTm1yV3JWQXlxV2RwYWw1d2JJZm9XOFcyNVI0THo4bzBTd2lYTkVWX05oV1YzUUNOdGczb3pPbXVsWFJ1TkkwcUNiR1hLVjg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T01:55:53+00:00",
+   "extra": {
+    "publisher": "Vietnam.vn"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Ein einfaches Frühstück mit Haferflocken kann überraschend gut in einen Abnehm-Alltag passen",
+   "rank": 45,
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdTBJMDhTUXpFRjktZlZCd3ZxRmtFdHVEb25XcmxOTnF0dVBQcnZGVEYyQXJHU0lmamRLRnQtRTV1ZFFrQm56RC1mMmZOOHN2YnNOOWY0dGNBNHc3RERmWno2SGlLR3JrUGhIX2pZNWQtRTl2cnJobGtPUmRzeTlfSms2UzlmR0t2THZsRjhnVEJaNFBNbUhybVBjd3BjbTdNVUlJd0lLcmVDSTJsTjBRRTFmX3NlQkpoaFJQcndwS1h5aXByYm1Qb3l5UWYwNEd1NUlpc3N0Y3AteDZiZnZmM01JZldTNU9nZXNIaA?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T16:54:11+00:00",
+   "extra": {
+    "publisher": "RafaBasa.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Absorption Ingredients: UseTheMAX Launches MAX Catalyst Black Pepper Extract for Paired…",
+   "rank": 46,
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwNE04R2czenh0QUd5SC1fLURWUGtpeXNsQXZSVDY5SXNUOHNnMU5lLV9FMGNxZUNua3pRQjJWTmhBeTdBYkctMW5RbUZQWUhMN0J2anliajlSTXNYVEhIY1d0eWVmVzU4?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T21:18:24+00:00",
+   "extra": {
+    "publisher": "Trend Hunter"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Elixinol Wellness (ASX:EXL) Posts Its Best Online Sales Month on Record",
+   "rank": 47,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdnJzVXhWNW1CNUdERGE5Y3lZSnlNdW9oYnltOWstdWQ1a3VLdlZJQm5iRTJqb0FaQWpybWNWOWR2N1FldFdTcTg2QU9kTTdoSEtjOERxR3VCaVJmZTVSQS1aYXdjaVo4VXZsQ0xjU0RQTHlEVzRUNFNxcmRpVXBtblFMTnkyZFdwaHRnN25JeUdfLWd4S2p1Q0lyZ0p3VnpzaGJEQlk0REk0VG9YX1pTRV9FMnBJOFdpVmdrMmQxV3Byb3c?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T07:03:00+00:00",
+   "extra": {
+    "publisher": "Kalkine Media"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine May Help Adults Gain Strength Even Without Exercise, Study Finds",
+   "rank": 48,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fYWdzLWtLSmJVQ2RBR0tCbWxuWlNQQ2E2ZU1hY0phZEhkSldsS3dzckVta3IwX09FaFJhMWxMX2t0dWpYZndVelBiM0JIdHBwRWJJc3BxWG5LUjRiMDc2R3Y1WE12LV9ZZnp3cg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T20:12:42+00:00",
+   "extra": {
+    "publisher": "EURweb"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Japan Creatine Beverages Market to Reach US$297.3 Million",
+   "rank": 49,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT25vSjJmRnhsbDdMN25UejRXeTZvSDh4LUdyZTRTVUFFZVp3U0NfVi14b3FtOHNPbU9mVm1VQ1JOdWQ0bnhzLWZzTGFUX2ZkUnUwMzNOSm9QczY0Z3o1cmZZR1RYVFA5RHJKSXpiTHI0M2ptbGtScVlGOEl1bkVabGJ6c05KQU8tckdSbDdpOFpwOEw3UXZyVg?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T17:02:53+00:00",
+   "extra": {
+    "publisher": "openPR.com"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine May Help Middle-Aged Adults Build Muscle Without a Gym Routine",
+   "rank": 50,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcVMwR2xFR3lCTDhOX1NMY0VmQjZTVXpUOVZlOTg2ZDBkQWN6U3ZVWjBzMGw2WjJwWkl4aW1aX002UzM4MUhtVTdpOWNNZ1JPOWxFQ2RCTnh6UFI1UFZINGd4Rk5NeC1JSzZuSG9feGgwRFNCSEJ0UExaaVA3YmYtWUxSdlZxWVBBZE9IRzljWTFDQi1yRmJsYzdnT1E3WGdUaFc0S3RjUW50aC1UZWxXYlhYaTVxdVp2cWpNOVVOM2JqMDc2bE1CbURpNkZ5cU0?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-15T19:21:03+00:00",
+   "extra": {
+    "publisher": "NewsBreak: Local News & Alerts"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Creatine May Help Middle-Aged Adults Gain Muscle Without Exercise, Study Finds",
+   "rank": 51,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSm1zRl9WY0JhX3RDVzlRX05FSzVkNUxiTE94X1BENmFObWEyaGlRZUxWXzgwTlRkYndVaXRIaW1pYkxjeXBmOWtnNWkxSkFoU2E2UkowaWVkZUdNVjl4ajZpdUdia1A3TjVLY3B3YkF1NlBUMUxwbGh2RGVDVWFTTGxRVTBfdTI1UklVRjczZ0R1NmZRTXlfNFZCOE9wZ2VPU3ZzWVRKNA?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-16T12:05:13+00:00",
+   "extra": {
+    "publisher": "SSBCrack"
+   }
+  },
+  {
+   "source": "news_keyword",
+   "platform": "news",
+   "title": "Power Lifters codes (December 2026)",
+   "rank": 52,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydTAybnJmSEQwNUhJUTkzOVIydklIb1ZJSC1KZDR0RUh5M2ptU1ZJcVl5OTQ0dHVRWGd2UGJ3U0lZVWdfX2xRWlByZVk5dU5kZ1BYb3AyMTF3SDRE?oc=5",
+   "metrics": {},
+   "keyword": "Creatine",
+   "published_at": "2026-12-17T10:25:00+00:00",
+   "extra": {
+    "publisher": "Destructoid"
+   }
+  }
+ ]
+}

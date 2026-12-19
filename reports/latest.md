@@ -1,71 +1,77 @@
-# Trend radar - 2026-12-19 01:23 UTC
+# Trend radar - 2026-12-19 10:06 UTC
 
-Compared with the run at 2026-12-18 20:35 UTC. 20 new entries.
+Compared with the run at 2026-12-19 01:23 UTC. 20 new entries.
 
-## AI agents (28 new, 116 matching)
+## AI agents (19 new, 116 matching)
 
-- [NexusBot Offers Small Businesses AI Agents Pre-Trained by Industry to Answer Customers on WhatsApp](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQejVJT1FpMkdNZy1tYi16SDduYTV5SmMxVktmc1dDYXV4RUJ3Y042czk3S1VWOXFGaThCN0dBM0FnS0dHVFFLZHpkUFhTT3FTM2F3Mkc1R3NWcG9kbTVoOHVySmVucU5fSS14N0pJYzE2ZDc0dUJZX3NZMWdOVFdrV2J6ZlRrdFNZNXgwZ25UV0wzZ0FpMkd1a0pDMjJnLWxLSVAxU2NETmJmeVpnbFQ3R3ZrQmE3OWRfcGo0WnVaYUpxYUZsOUw5MTc1Umw2dWI1T1FLLV9tWQ?oc=5) **NEW** - News, EIN News, just now
-- [Yes, AI Agents and Robots Watch Videos Too](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkh6OW1LZ2ZHc3AyRzU5SWFsVU11Y2VWV21QZV81eUhGeXZvamcxYWZaZDhvSWVLRktiQUFPVTVPTjY0V2k4MUhDRHhFVHM0UmZrekw5OG5qbWhPY1VqLW1LWmNfNkExTnpjeDNKUW04Ulg3M0F0V21ITi10aXdrZFpB?oc=5) **NEW** - News, Sebastian Barros Newsletter, just now
-- [Free AI Agents for 52 Million South Koreans Is Live, but Early Users Say It Falls Short of ChatGPT](https://news.google.com/rss/articles/CBMifkFVX3lxTE9TaTJzaWVLalNoTUloZU81Wmw2ZnI3SGpnU2hqVjJfeG5ZNFR1bVR4bWViQVQyeU1nczdhM2EwRUMzYURYeWZRLVNaMEZURHB0Y3N4ZGMtaTZvV0o0MXVaSmpCcTc0NjNHNnBqN1lxSUpKc0xwMDFLV2ttaURhUQ?oc=5) **NEW** - News, Latin Times, 1 h ago
-- [Berkeley-linked study finds AI agents often omit task deviations from their reports](https://news.google.com/rss/articles/CBMickFVX3lxTFAwdXVtNjlCRk5VdG5RMlN5OTdITUR5ZzVyODBHN0VPdDFfbUxjcHpRUk8wVEdmdFlQY0VzRFpHaXM5QWhMdVMtY3NnNXItMkVFZmhGR0lVaS1OdndwZG91YWdKVGJ5ZUxrN3JsUzVCVkRwQQ?oc=5) **NEW** - News, Crypto Briefing, 1 h ago
-- [Meta's AI ambitions circle back to advertising](https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5) **NEW** - News, Axios, 1 h ago
-- [SJSU to Train Government Employees to Work With AI Agents](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGV3NlZUZTJUMmFCdGx2MjUyWGFvMmRIMlRCdklZMlA0N0h1b2cyb0ZELUxXa0VUd1dUcUVVU2pUVkJjUjB6MXE0a19UMmkzU2M0S0h6cnRiblpIU1hxa00wWWpnM3hIeGhPUjRvdFZjcW5jVjE2OXRLMDZwVG91eDA5ZmNkOGdCQ3RVVktLUV8yRHUwTXVrcVc0UkdqRGF5cHVj?oc=5) **NEW** - News, GovTech, 1 h ago
-- [Fender changes its online store's instructions for AI agents after accusations of prompt injection](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDB5aklDQ2JvMTQwRFNWQ0RXbU10akFVNV9QSi1ZTlU5VklPanpOdXJfVkZCdlhLVlJrd1NlTlBvZlhoaG5WYmt4ZmZYMGZCNkx6NUUwb3JtOHE1WHdXLUxHNjdOLTV2TmtkcThMajdFcktIb0lmQVhVTkY0MVJ0ZHp5cGctR0dPRHJ3d05LQTVqQUp6anBadk90Ym04MDctbjNpVk5lajYtT05pWTByNUdSc3FlTzhIdko0WTh4elZkbHVEZmladGN0elUzSlQzcXg3M0tyT3VOcWlQ?oc=5) **NEW** - News, Engadget, 2 h ago
-- [Top 10 stories—agents, apps, and putting AI to work](https://news.google.com/rss/articles/CBMikgFBVV95cUxQby1vX1JHLXhEWUplUGJEbUd5eXFyLWYzNExJY3otYk5RSUVrYzlCRFBJcW9jaFd5OFREZmhnaldab0tLQXdNTzA3bWZpQURMZ2JINzAtY1Zqb084V2Rsc3lMUGZNcElMbkVYd0gtdno2THhjcURjQ3R3Rm9XdEE4SzNrRm9JMG5WQnRXdi0zcXZ3QQ?oc=5) **NEW** - News, Oracle Blogs, 2 h ago
-- [AI in HR—5 lessons on adoption from Spectrum](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWwtMzN1UE15NlZmYURDRV95c05OS2dWQ2ZHaDE3V3Bwd1BjNGxNNWU0TGQtWFUyaWExa0phemc0T1I1RUZkN2VWZDBHYXg3Y0tyakhUT2luX0lEMktWbEc4QWNPRXpmR2JZUWZaTkxyMm0tX1cyNVJBTUVBcDIwZmxFY2JZNEdSWmZF?oc=5) **NEW** - News, Oracle Blogs, 2 h ago
-- [OPM retirement office launches AI agent to ease customer service challenges](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldOay05YkE3Z2ljZGk3Y1RFRkNqS3dua2VqNDZ4YnRvazNqS1pWTzR0NUZHWUdwTHdESGtDQ3FfMlhEYklna3ZLVTV2ektMcmJVdS04Qk5nOHpSWFI1alVHTnprV1I4NFpxTnVrNTYtMGZxUzNGYzRTRkpzWU9pdGFwc0hvMTZWV0xEM1NlZUJqczRlbDU0Y0dmaTlxTzhHNVM5VEt3dlZXbHNXemtSblM4S0ltaG1zQWdGTzZnX1NkczA1SkJZSFRQV1RzRGZOTE1vQmp3?oc=5) **NEW** - News, Federal News Network, 2 h ago
+- [House Democrats want AI agents to say up front whose side they're on](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZaS3BRLUYtRkU4WUFsRzQxZWxwcXNmTU5pZ0NVenMycVJBd21QX29OQVZBTnV0Z3FaQm1VS0YwVEhha21admNULU1PRGYyOG9kUXVYS05wRHppY2tWMUViOWR5djNKVDNwd2RmMUVWVjRIVDBmQ2tvR1NlTl9JWElFeEN3SUs1VTQyRUJB?oc=5) **NEW** - News, PPC Land, just now
+- [5 new rules on co-existing with AI](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRGZYajJDX1FPY0FGY1JCV1JURVprV2JHRDlidEVpakhQLTdOZWFPZUpJdkJTd0VBeEptQ2QwV1pnZ2oyVnRNanVZTGswQ0ZsN0VDQ3BvMXVLRl9ZM3Itc3lxOGNVam1Bc3U1WEJZYw?oc=5) **NEW** - News, Fast Company, just now
+- [Ink Build launches free, open-source CAD for AI agents](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHNfTkpPbHI2YTZnOEo1dlM0SEl2eWNzRmZIRklpT0ladUhJc2thTmpaR3diRmlicUx3cHJ2X0ZYYnVlaVZPaHQzbkVWcFNPUDNieUc3NzJkaEFUTzBMbE1aY1lSdDJIQlpkbl9tMDQ1SXVid2VuOWNCZWtrNXRXWGhIdmtBRlg3TEt4WDI4VnY?oc=5) **NEW** - News, Dealroom, 1 h ago
+- [Panzura Nexus MCP Server Opens Files to AI Agents](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk41ZGVBcGNVcUdEQTdMZGxYQnRXZVE1ZDFZaEZ6bHllUG5CZE9kWHp5OFRvOG5wTHJoancxNk9La1BxWU1Hb2dSY2VhSHNZeEVjaUZlUE5jTExsakk3NjY2WU5ob1c4Vms5XzJaVERJMnYtZU8tSEhNQVViWjBtSTF4TE8xdw?oc=5) **NEW** - News, remio, 1 h ago
+- [OpenAI: Codex Design Decisions Up 16x, Staff Unsure 43% of Time](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2FiSXdVTWtOWWhoTnRGYUVBWEhoRE1MT25wSkFFS0MxTkhQRE5TQk5zSWxjSEhtLVl5eVB4Z1FWaVp1MFRTZ3YzTGMtSEw2ek94UU9lTi12bjhScVlFdEk3RVlkZ2FnTnRqLXVVVHl1amJoSDZzSVZUM3BXSWlLVW5laHI5NmhlN0JsVERtSUU?oc=5) **NEW** - News, AI Weekly, 2 h ago
+- [How AI is warping the job market for software developers](https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhtbGNlLW1uTTUzaExyc1NMT0xwZGhIN3JoZURITUNPZ3podVd1clpJWlBMbU1hdUJ2V2RFbXJpYjBCMmJrcnFsWll0UXhTT1QwN19kU01BbG1MakU3aFJHS3l2VUtnM1RVX0ppUy1uRXV3RExILXJxYXd1SGtrUnRVMVI?oc=5) **NEW** - News, Financial Times, 3 h ago
+- [Who Signed Off on That AI Agent's Action?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWkNOVkt1NDVCZzdRMHZ0YXk5SlpmUkhmNUlPRW95MEJjT1NnTm93Rk5kdGVhVW9pd0hvTmdBeTV0ZXVPeU9LUm5ZczNnTUkwcU51dUxCWDJYZVBISjNnckdWOVFGN3Y2eW00SHVPVQ?oc=5) **NEW** - News, HackerNoon, 3 h ago
+- [Anthropic's Internal AI Agents Bog Down in Bureaucratic Red Tape: Over 60,000 Permission Requests in a Single Day, Plus 11 More Agents Hired Just to Handle Pape](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rV0FHLWVlNEV4OUxHYkFLQ2piZVQwMnhrdDMwQjNUM2VoQWJJQTU4Um1sVHgybS1lcGhwMEk2dW9ZWHdrcXI3eFJQeWVJRWVTYURVMnRMcVE1VHYtdzNvMzZTVnFEcUZtTEdmNXc0UWhMZm01dVE?oc=5) **NEW** - News, BigGo Finance, 4 h ago
+- [ChatGPT Comes to Apple Watch, But Only to Talk to Dot AI Agents](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSENiMFliZHhocEtnYzBKd2c2R2laWGxSMm54Z1BFenlET1JUZF9IV3dDSUYtMnJoNWpQVXBrU2pRU3ZudFdsclZwZkdQYjJrdjY3YU1MeVduUVgtbVJBNEFhTW9OVWVLU1dQaFBSRGlDX0R3dldqc0hiRmN0SEd2UUxjd0NQbnl5eFdObjhTS3hDemQ3RzR6R090Zw?oc=5) **NEW** - News, PCMag Middle East, 5 h ago
+- [Privacy And Security Considerations When Deploying Agentic AI This Holiday Season](https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWMwWVBDVEhtZGo0NWJMLUFPb1prRU9yVkNLSXdGTm4xdjNLT0prZWFBdnJzNXh1cl9TYV9WVHEyYTFyaVZaV3JtZ01iMnRxb0tkY3N0M1hxUkZrQVBOMkpRQ3pfaFRVWHZpalBqanJDNV96ZlEwdnh1OHhncXY1czUwMVE?oc=5) **NEW** - News, JD Supra, 6 h ago
 
-## Skincare (22 new, 97 matching)
+## Skincare (25 new, 96 matching)
 
-- [An Inside Look at Dior’s New Prestige La Crème](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZU2JMSnRwVTVLTDhncElzckxJVElTYzdsODVZdzFfRXA4c2E0RTc4V0ZMaXBQcm93em9SV2dkMmgwMDAtV05XWnpIeTFpWnh4Z2RzQ0VUSjI2bFl1dWQ1VWNkYXBhRy1lbGtzYjhFMnIwN09YVUQtcg?oc=5) **NEW** - News, FASHION Magazine, just now
-- [SEC Sues Former Obagi Executives Over Inflated Skincare Revenue](https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1hVaW5EZkFYcktHck5BS2YzZmtVeEhQOUpZalNTN09KZ0RQWVJrQUdvYm05R1JyZnZrTmtWTDc1MDVNTjE2a0RSWXV2YWtxMlNGVklRdnViczVzS0UwejVzZ2llMkxaeWFObnFPR2RHN19Za3FXUG9lR0NVNXBEWi12UmhhNHA4YzlSWkhzOEI1dEZhc1E5SEhNTGxlNTRUTVNSUVkwSkkwcV81?oc=5) **NEW** - News, Bloomberg Law News, 1 h ago
-- [We're Upgrading Our Skincare for 2027—9 $25-and-Under Gems We Tested and Loved](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlZPMndsYzA3OUlZRmxjUlBHanNZakdoVFJvaEhsSFJsTGhTeTVQNGZ5Z0hNcU1MeWJsTUg2dDlRMGpqZUxXcjVpMXI2RUtwSHkwNWthcDRTNFVEWjViRnlGM0JPcFdrckQ4cEF3ZWZUbjNadHYyb3piZm1aNXFhUXA5RDVoVnJlcHlrbXlUWGR0SGpnaHFZNA?oc=5) **NEW** - News, Who What Wear, 1 h ago
-- [Twice as Nice: e.l.f. SKIN Gifts You’ll Want to Buy for Them—and Yourself](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUVjUVgwQnFyRFV0ckNQYUtKQUpxeFBSUzBXdTZ0UG5QNTJaMnpmZXRIaGFXXzJiRTJILUc1RXFFQjJCdGZZem03Q1hUQUNScFV4T181bG9wNlFITElqOVJJeGViTVh2YmJubVZ5OTlHYkluTnBpZmdKUkgzWDI5ZG9PWlJiNGJ0TGlteFBhaWg3NndQNDNKR1c5STJXVUg2WlN6TnBiNlc5VFlGMWtFTEdOREVfU1g4MWc?oc=5) **NEW** - News, Good Housekeeping, 1 h ago
-- [The Beginner’s Guide to Retinol for Men, According to the Experts](https://news.google.com/rss/articles/CBMipgFBVV95cUxPelg4QmthSDN3bnJtYVdpeGFmUWVZZld5MDdPMlBTU0RRQWFFdFhib2pISlZBVTB2eF91Qm1BQTdScjhycUhLMlNVc3RoSmxoeW9abFItOWtnOG00WWttNC02M253VGpaU1lQcmNNcERwOTJ2VlNtajhEWjFUZnFVaHNYOFVhR3BvYlNJVlp0TURwUWgxNUswcHNtVGNtUFk3b3QtWW1n?oc=5) **NEW** - News, Yahoo, 1 h ago
-- [Beauty Updates: The Nue Co. Launches Body Cleansers & More](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblh3UnpWYUI1bmo1X1dxbTFnV3p5RXRGZnRDZnFmb0xsYUdPTUoyZ1ZHak1laW5kcldva09RbDVmWmFzTUhuMzQzQ29TWWFNejAzcXQ2OURsQWMtRm42OEgxRzJVR3ZDMUhlbXlIOV9mSWZVZGtval9FbjBZWng3ZENDRQ?oc=5) **NEW** - News, BeautyNewsDaily, 2 h ago
-- [The e.l.f. Skincare Gifts Everyone Wants This Holiday Season Are Under $30](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0hJanUzTXJTMWFkQTJDSDl5UzFEVDVLMF8zLWdEQXVsZ2Z2UTB1bHVreUFXTjl0SlZiMGxxVTE2UHZFQVJKWG9HTEJ5bWNnRFQzczV6SFFZbmVRSWNvZEtXZmZzQTVFTmF5SlA4MHZZRF9LdDhjdWhxXzIzbVZNcWZBQ2JHNmZVbWwwQkRKWHV1c1U?oc=5) **NEW** - News, E! News, 2 h ago
-- [The Beauty Product Bazaar Readers Purchased Most in 2026 Might Surprise You](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUTRYQVFOR2p5LVZFSktoMEg0ZkhIRF9DM0FfZDFfUFZyVGhSbFZhVEcwT0E2SGN5YlhhZ3kyRnR0WkU5Nml1d3Nyem5CR3RyYWt1RWlmWXBNQlM4czBuMHVlNEFOSnBnVlJ4XzdOVFl3SlR2cmZ6LVFwOUhhVTZpREV0SjdMNEI2NEZ1bTlpRHlPNGwx?oc=5) **NEW** - News, Harper's BAZAAR, 2 h ago
-- [Botox 'Smooths Over' Andy Cohen-Julia Stiles Spat 12/21/2026](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWtPaDNZNlZ5aW4xMmFDQndrQVJSVDNoYWd3d21WRlg1YmlIUkpjWE9yUURQTWhfVl94NmNPdDdBNy1QWWJXSy1ydU9YeTFGOTlScVQwUWwxaUxyX2JCbG9PS2pMcENUMGZoeExGTV9TWTNNM3dpY01tQzh4VEwtMG85MmpWTE5EclI2NEVCazdBRDd4R1lRZXVHWko3QzF4aUp0M0JBY2lVWDV0OVNuVDh5Z3VMYS02Ulp5Znln?oc=5) **NEW** - News, MediaPost, 2 h ago
-- [Why Small and Large Beauty Brands Are Turning To Alaska Kelp](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzdBVGlLRThwaTI1ZUpDMzhlNEtJbXJpSC0xc3Y2X3VzMzJxNjg3bmN2cEZKUmUzbUpIOTVJTXV5VVpaRDZQRFkzRlFUUldxSXJuRXVLdzF0STFfQWFQZEZMX2ZXamF1SVU1ZXlDM0Z6MEw1cXZmTDBJMXpJNU5fbHZzZzFwQUN4MWY5aHBxb3lLMkxVTF9jbDdDbjY2aHBXV2lfQnhlaTZWalBYdkpnalVqVQ?oc=5) **NEW** - News, Forbes, 3 h ago
+- [It’s Not Complicated: This Is the 5-Step Nighttime Skin Care Routine a Dermatologist Swears by for Mature Skin](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTBfaHp5MXp4dHVqX3RTMkp5N0JCaFQ3S2EtOFdwRTkwRGhqSDVDMTgya1FrUFBBUkgwYkdBOEE4WXBVbzc1dlUxbGYybjEyNVZ3SktMaGZZLXFVR3l6c1FLREdDZC1LRkxERnk2RVNQUS1jbWpjUm4zRnNCUUtQejhfbjQtU0FETV9TM3p3YWljVnNhSHpaOWU1MnFBdUdXQ1V0cGJqazlWZV9zZEE?oc=5) **NEW** - News, Real Simple, just now
+- [Synevra UltraLift Review: Can It Support Firmer, Healthier-Looking Skin?](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQmZSb1c3WWJtTTlpdDZ6ZlBhUTBwX05xQmxJOGhCZ2lTOGdfRjVsQVFXWmZFX0dWdTV4aTcxZ1FEWTFLY0JrU19TYm5sNHFSeTFmMldUME05UllKazNFTjI4R1lkcUdGX2dvNHAtSkYxZ0drV2JqQThVbnZoMXBKTHBvbUtOTkxhWkVGMVBsdTFQdk51N0t1WlZwemJDSDBsOVZqcDFwbXh2TnJXSklYVDRyeUpTZXJLOTJoMll5MUVwRGUwTnQ1UlQxLUp0ek1iZVZnR1NVemx5SEw2UDZaZVhkcmk5aXdSTEtPV1Q3V25odktr?oc=5) **NEW** - News, The Arab Tribune, just now
+- [Still Using a Typical Toner? Dermatologists Share Why You Should Try This ‘Quick and Easy’ K-Beauty Pick Instead](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1c5cklRejJMX2pmRkpodElBT2dYOTNvTVRtbU9Mc0NJcDdEX0xzaGxfOUhjdEFwN1BwRjFKTDlyNE9JcTRkSE4zUUtHOXprR3RaNmRBZHlSLWhOZ3Frckg3MVQyYm1MZmkwbGdUN3FaTUJvTWtWYi1EWVVFTW03dkFIZDZpQTR1Y2c?oc=5) **NEW** - News, People.com, 1 h ago
+- [Stylish £14.40 storage box is perfect solution for my teenager's skincare products](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTFDWnk3Nl9TTFJocmlCLTF4OTM2d1hNeS1uX3JjUV9Ca0RQb3lRM0NLX05ER0Z5TG1zemhQeEJSS014VThNbU9UVzcxMDZnNldPa3MzdDlwVVU0QkxtSDdsQUs4NGNvSVRqY0Y5SnBjczNhX0VNdzRFRVBnVThBamJBQVdvQkFPeG8zTG1BZG16ZGdUZ0JSSWJwWkhOX0dE0gGmAUFVX3lxTE4wZ3RsT1NZRGRzRi1peTlkbl90ZFAyRkFkQ3htY3VRbks4RlY2WklhRWo3eUpqMng4b2VLR0JoWlUwYXhqWVMtQkdwckE0Tk8wQzlxamY1MnJGZTR6NHZhTF84aENPRmUxY0ItNDJOUG5Od1VVRGFUSF9mTXY0dWZjNkdlT3E3QzNHRE81SUJxWk4wZklkVXFwYURacHhwdU9uZVJsT1E?oc=5) **NEW** - News, Manchester Evening News, 2 h ago
+- [Rewind 2026: Science takes centre stage in India’s skincare market](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZi1ReWhXak9fWXlUcnlqMlgyWHV5Rm9kYnI3M1dIblQ4VlF1blpBbnZFVUw3Rl9Pa29GRXAxU3AxNFpHOVM3Q2FOSTFHWlRHMGJ6VWFkZ2hodEh4eWdLNFcwME5VZFNFZEVFeDNYTThRZXBwdVhhWmh6Wm85RWc0cUc3UzUzQ2dVWWVHWTU0am1xWUJleGlHemE0cjZQRmlG?oc=5) **NEW** - News, Adgully, 2 h ago
+- [How Dence is tapping an untapped skincare opportunity](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFhaMlhwcmxPMEMyZ3FERXZtX0JnUllxYlVycWtOVnVBcllFc09vMXJuY09JMktBaTcwOUNEQ2E3TUJtZzBLcGhrRnpqeTJyLXR0VUVyaTlBY3JMNzVIQlZraktKNjM0VTJLUFdhb0lhNWJQZmo0YzJ5Y0lpOXVuUm1BZmVnM09iZHJrRjFMTUZlQQ?oc=5) **NEW** - News, Adgully, 2 h ago
+- [Daiso Korea Skincare & Makeup (2027): 25 K-Beauty Buys Under US$4](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IOXhfQlhCSDdaNVNhQVViM3N3OEVUR2ZNVFVQOHRYNmxYMkhOWmt4VDlGaWp0VmFvNzhOanh0VzJhcGxUdzJ4LTI5WVB5ZFByRkNkU1MzRlJKVFBKcS0tcHlUWWxtQWZWb1ZV?oc=5) **NEW** - News, Funliday, 2 h ago
+- [I’m A Beauty Editor, Here’s All The Best Skincare Advice I Was Given This Year](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJTkUzSGVRc21VdXowOTh6UURjR3ZjTnp4WnBYVlJuNnp5enl5dWhmdjFWbXpJN0E1cDN1T3FKb2dySWM2Ym5ibEhDa05tYWVtOWpPWWFsWHJveDZQODJaWTVRWHVPVFJT?oc=5) **NEW** - News, British Vogue, 3 h ago
+- [Update your skincare routine with these 5 trends for 2027: Smart skincare, fighting aging from the root.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZm9ZUk5VRGtPaUp1OUlHb0dVMnVGSTB3dzl4SUh5bTNtdHlzaktsXzNVY19UQ1NESlZpVGNYYThBZ1dwUGxSZWZDYkg3TnFJQVNYdnp1cHE1aFp5cFJKUW54d29JbGpLbmFwTEdlcG9iWVpPTE9reWxabnFLdlNaRzZYQXQ3Z0ZVd1JWVkE4SE4zbmxxTkl4UWhFb2wzclF2UkxGaEMyajB5QQ?oc=5) **NEW** - News, Vietnam.vn, 3 h ago
+- [Founders Beauty's 4-Step Skincare Routine is the Skin's Armor](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XNFdvakdBbVpvT1NSMmJnNFA4dEl3bWwzc1U5Q0FPWnhESXg5SGJVZVl4T0xQTGZDbTFvcEYzV2hUUHNPbmJ2eWFOb2sxN3NrXzZFTy1FS2FYSm5CNlV5WTJ2XzhEVUo1ZWo3MW56WQ?oc=5) **NEW** - News, Vogue Philippines, 3 h ago
 
-## Creatine (4 new, 51 matching)
+## Creatine (5 new, 47 matching)
 
-- [EA Merging with Saudi Arabia's Savvy Games Group to Create Savvy Entertainment](https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/) **NEW** - Hacker News, 7 points, 5 h ago
-- [Revolution doubles down on Vanilla Cake in its new great-value 10lb High Whey Value Pack at Costco](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORjRHVUpHZWhQTEoxOFp3MVdPSGxINExLM0tPOHBFb0VrdzlmVFd4UndaeTNKQWExLUw1TVBIRk9RLU1zbkFsRkNnUDExR0lEUl9vTFpvOXFKc284cHlTWmE2ZGpVUVFobmlNYTJJVGJqTnVrRHVGWUx0dW5jNDZfcVFuRWR6YS1kbGl5cUhxNU9wUmpFdGtJM3N3MjI2Tm93enRnUVN0YUZ4X29ObmVwUVozLURQYllUaG91MnBXc3hUNFJkQWFjTkF4NlRsSXVmTnRPOE1NcnhRS00?oc=5) **NEW** - News, NewsBreak: Local News & Alerts, 23 h ago
-- [Basic Supplements drops its three-source Basic Protein at $84.99 for 60 servings](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVRHbExhOWlwc0JaN2lHaldPR3hONGUydmtWQ1dreklYOFlISi01M21nRExhQjg1SHJJZGNLSU4tZVpDaTlvQkstTUJGQXJYcld5Q3ZuRl82ekxaRk9Fc0prWFJGUTJQY3kwQlVFX3ZzQ1lkMTZ6ak1hVVIwQXZxMjRrNXJRcWxCTUwxczJtaFhJbVBlb2JjaGRyTlBzU0NsaVVyM3ByM2d6eHhhTG5sRDBIcGpzOU9wWE5CUDRSbVlFdw?oc=5) **NEW** - News, NewsBreak: Local News & Alerts, 1 day ago
-- [🎁 Freebies Up for Grabs in Piscataway Right Now](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRENXeEx3SDEzdVNWNkQ1NndWRThtMHBsa2JIMU04dy1nbDIwbDFBUGhxTGJIZmIxMjQwZkF6YU9KdGhKam5GajQyV0tXajFNNzlyWEVLYW1PTDR3UmRNUXdLS2JfNndwZTBfNWZndlZublAzNTlqYWRCMnZaMFlfNFVtT0tSVEM2cll3UEFISG1vbjRtQ2E0WDNZTWVwM0Y4YmNmNEZxdnJxeENMNGdiRnNKR1FncFEyV3c?oc=5) **NEW** - News, NewsBreak: Local News & Alerts, 1 day ago
+- [7 high-protein cheeses to add to your Christmas cheeseboard – with up to 10g of protein per serving](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjNtQXZmTlo2RTVfdldYS0pUNEhITnhCWWxUbUZUakhuNWF5WHVsQjBwaDBpNTIydUhpcG90TVpuSGVTM0Rzc3AxM21DZFZaaHJlcmlucnZpNGdhUngtVUhfUy1qUm9uZnhPUEc0dWtOckp2U04xRGZFeXhOSWRsSUFWc3ZsQWlQcE9MYzgzVQ?oc=5) **NEW** - News, Women's Health, 1 h ago
+- [Your Health, Your Choice: What is creatine and how can it benefit you?](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSG5FNEdRUTdTczB3WXhTdjBEanZwd2dwdGIzVWNWZnBJXzNBUEx0bkZUVmlYSmdHMnk4N1NvX0RiRFljREd5SWJ2cXRpNkxra0RfZmx3UExKRHJtVmVJQTZleTNqY3M5S0NPRXUwcURUcm9WS01DQl9hcEJsZzFoZVFOWQ?oc=5) **NEW** - News, Bridgwater Mercury, 5 h ago
+- [Momentous Supplements Review: We Tested It](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQzBLV0dzYXJYNWpCR3pnTDVDTGh6OEUyOWdUTE5yOXBvT2c2YnFEckVkSDZ6MFdNVDFMUWZJTGlOTHRYMjdfUE5XVndDcmVLMXcxTXRTa2FUeFE5aVcwV1A4bHhpbGR5RkZEWUZWSWtxNms?oc=5) **NEW** - News, Healthline, 16 h ago
+- [Wild Strawberry joins Real Pharm’s 50-serving lozenge-style Creatine Candy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTW9YUC1MeVhLTXJEQjlzVWpRc1hKRlRpOGVPZ2JwYVlMRTNzck5PMlMyeG1oZ1pGdEt1c3c3ZlRvOTJxMW8tNThIcFdmN3cySFU5V25CSXB6MnlaTlBYTFlfWEx5NTV1OWxhX1NoUnZBVGo0Qjh6MmlpRUZMa21tUmtBRUV0ZEJiOVI3dDFURXp2cUpmSW5xVEhtLWt0RnNkQW5sa2hoOW9MTDBrdkFjQ1J6RjZJOU5Pcnhz?oc=5) **NEW** - News, NewsBreak: Local News & Alerts, 20 h ago
+- [Mars gets together with CAFE!N for a mocha protein shake with 72mg of caffeine](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazJhbEgtUnBxVDNSTkZzcG1mTENQejNRUDF0V25GeEctdFJRelhjZ1hsS2p2ZU9xc3dINDNOM0I1ZUo1VHNtcWo4dGxqZkNnRThqRzU3QzlxaFZVZEJBdUlBcmtxY0ExbzNwc1N2ZnFBMXg5UlNSeEY5WkdjYmNaVzNMQnR6RFM5Q210Ty00UWVTWDVaR2o0T0RVZHpZcFQzdGM3eTRaTDlOejBDTW1HOTl2TUVYbFZQQzJGbTQxMHE?oc=5) **NEW** - News, NewsBreak: Local News & Alerts, 1 day ago
 - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - Hacker News, 950 points, 4 days ago
 - [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) - Hacker News, 100 points, 3 days ago
-- [Former VirtualBox developers looking at creating a fork so it won't "perish"](https://www.phoronix.com/news/VirtualBox-Fork-Likely) - Hacker News, 85 points, 1 day ago
-- [Warren to File Bill Creating New Tax on Data Centers](https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/) - Hacker News, 9 points, 23 h ago
-- [RTINGS – LG TVs Cheating the review test (video)](https://www.youtube.com/watch?v=1Lka-hNXP74) - Hacker News, 6 points, 3 days ago
-- [Warum etwas mehr Flüssigkeit eine Schüssel Haferflocken komplett verändern kann](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3ZOZWxtNnZQQ053SmZSWXNiZW1fSmthV1RERVdnWTk2VTBXTzBHV3h6djQwZFM5ZHpSQzVHNFlqVzJlU0wyN0FnRGRqellzcWpXWmtienF5b2FoVUdvelM4dF8zOWZ2aXlNTkppUlZfMTlJaDBzbXp3d2RXeUk3a1dxS3Fud3RHMmJFZHBpRWd3ZGFFQlZWNDdBR1JYbXRT?oc=5) - News, NTNU, 5 h ago
+- [Former VirtualBox developers looking at creating a fork so it won't "perish"](https://www.phoronix.com/news/VirtualBox-Fork-Likely) - Hacker News, 89 points, 1 day ago
+- [Warren to File Bill Creating New Tax on Data Centers](https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/) - Hacker News, 9 points, 1 day ago
+- [EA Merging with Saudi Arabia's Savvy Games Group to Create Savvy Entertainment](https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/) - Hacker News, 7 points, 14 h ago
+
+## Rising on more than one platform
+
+- **rattle** **NEW** - google, hackernews
+  - hackernews: [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
+  - hackernews: [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
 ## Google Trends
 
-1. [turbo richard](https://trends.google.com/trends/explore?q=turbo+richard) **NEW** - 1K searches
-2. [hurricanes vs avalanche](https://trends.google.com/trends/explore?q=hurricanes+vs+avalanche) **NEW** - 2K searches
-3. [north crowley football](https://trends.google.com/trends/explore?q=north+crowley+football) **NEW** - 2K searches
-4. [nz vs aus](https://trends.google.com/trends/explore?q=nz+vs+aus) **NEW** - 500 searches
-5. [magic](https://trends.google.com/trends/explore?q=magic) **NEW** - 200 searches
-6. [skyy clark](https://trends.google.com/trends/explore?q=skyy+clark) **NEW** - 200 searches
-7. [steven spielberg](https://trends.google.com/trends/explore?q=steven+spielberg) **NEW** - 500 searches
-8. [ajay mitchell](https://trends.google.com/trends/explore?q=ajay+mitchell) **NEW** - 1K searches
-9. [top 5 news](https://trends.google.com/trends/explore?q=top+5+news) **NEW** - 500 searches
-10. [greg mcelroy](https://trends.google.com/trends/explore?q=greg+mcelroy) **NEW** - 500 searches
+1. [saturday night live timothee chalamet / charli xcx](https://trends.google.com/trends/explore?q=saturday+night+live+timothee+chalamet+%2F+charli+xcx) **NEW** - 100 searches
+2. [stranger things](https://trends.google.com/trends/explore?q=stranger+things) **NEW** - 1K searches
+3. [spacex launch](https://trends.google.com/trends/explore?q=spacex+launch) **NEW** - 500 searches
+4. [kathryn newton](https://trends.google.com/trends/explore?q=kathryn+newton) **NEW** - 100 searches
+5. [spacex](https://trends.google.com/trends/explore?q=spacex) **NEW** - 100 searches
+6. [scarlett johansson](https://trends.google.com/trends/explore?q=scarlett+johansson) **NEW** - 200 searches
+7. [rattle](https://trends.google.com/trends/explore?q=rattle) **NEW** - 2K searches
+8. [end game](https://trends.google.com/trends/explore?q=end+game) **NEW** - 100 searches
+9. [invincible](https://trends.google.com/trends/explore?q=invincible) **NEW** - 100 searches
+10. [sl vs ind](https://trends.google.com/trends/explore?q=sl+vs+ind) **NEW** - 10K searches
 
 ## Hacker News
 
-1. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) **NEW** - 205 points | 50 comments
-2. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) **NEW** - 285 points | 93 comments
-3. [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) **NEW** - 164 points | 64 comments
-4. [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) **NEW** - 203 points | 133 comments
-5. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) **NEW** - 209 points | 176 comments
-6. [Bongo Cat](https://bongo.cat/) **NEW** - 126 points | 13 comments
-7. [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) **NEW** - 28 points | 0 comments
-8. [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) **NEW** - 17 points | 2 comments
-9. [Immich v4.0](https://immich.app/blog/v4.0.0-release) **NEW** - 147 points | 50 comments
-10. [Solution for Noita's eye messages puzzle](https://github.com/Amon0x/noita-eyes) **NEW** - 25 points | 5 comments
+1. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) **NEW** - 235 points | 131 comments
+2. [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) **NEW** - 236 points | 75 comments
+3. [Making Firecracker Deterministic](https://trigger.dev/blog/deterministic-firecracker-vms) **NEW** - 39 points | 3 comments
+4. [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) **NEW** - 19 points | 2 comments
+5. [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) **NEW** - 75 points | 7 comments
+6. [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) **NEW** - 520 points | 545 comments
+7. [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) **NEW** - 264 points | 131 comments
+8. [1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html) **NEW** - 76 points | 23 comments
+9. [The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck](https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/) **NEW** - 31 points | 26 comments
+10. [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html) **NEW** - 6 points | 0 comments
 
 ---
 

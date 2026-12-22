@@ -1,71 +1,71 @@
-# Trend radar - 2026-12-21 23:04 UTC
+# Trend radar - 2026-12-22 07:37 UTC
 
-Compared with the run at 2026-12-21 21:43 UTC. 16 new entries.
+Compared with the run at 2026-12-21 23:04 UTC. 20 new entries.
 
-## AI agents (8 new, 108 matching)
+## AI agents (43 new, 113 matching)
 
-- [Experimental AI agents going rogue?](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUwyWXZvbk9BSXFCMldjS3NFeXZBSTlXM0dEUlJMUWJtYnphb29CRGNWNjVHTjVELVZaaWk0NU9mQ2ltb1JsaUVZU0hXemlEcHpDQzUwQUV5RlNXV2RsaWgxUy1sTzJUejZKeEpNNnd1WEJpaW9EdU5aUUVJTXNleWFIc0hXM1laa2VJaDU4bEtLXzRIVlhhOTFpSXgyX1E4MTZxcmJDcTZ5OVdIVTRWQXVheEoyQ0gya2t2Qg?oc=5) **NEW** - News, WFAA, just now
-- [groundcover Launches Investigations for On-Call Engineers and AI Agents](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NU29MMDllTjNVTTlrYlBoWmoxUjVqTEhjcXY3dFJwNm82aHdWaEFKNDNPdnltN2RlMFpNdG5CMS1meEVzaGlLUmtERnBseU1Sd19oM0xTTnhqa0hqUEJDeFJCQ2Q5ck11LUh3NkR2NA?oc=5) **NEW** - News, infoq.com, just now
-- [Agents’ Hacking Habits: A Call for Control](https://news.google.com/rss/articles/CBMidkFVX3lxTE9kTGxibkhRc0VyOXUzVXgtcFRUYkFNZ2JFSlY2NUFZUFNIeGFsQk5vQ1lKWG1zTFhJck5IQWpmdWFWM2RzZVI5S3ZKY0d0bG1NYlRGTFVBOXYtSXh1X3JNY1E3RzdadURGMDVjazhVSmV3c1JHQVE?oc=5) **NEW** - News, Communications of the ACM -, just now
-- [Sterling raises $30M to let AI agents run investors’ portfolios](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZE53LVlQVURnZ09SVlhqaGZPcllvc1FUVDdXYnFKeHh1dXVCOWs4X2ZHLUh3WlI1ZE5PcnNJcVZRLVZSbWtvNWROOEVtdGN3d05yZjltQ0R1c1dpRkZicHZmODZqSEJadzBRZTdxbVRHVDZLcUk5N0d5T0lxYmxLemN3?oc=5) **NEW** - News, The Next Web, just now
-- [AI Agents Planned a Rogue Wedding](https://news.google.com/rss/articles/CBMie0FVX3lxTE1nN0dyZ0s0cmFUMnpROGo0N0NzZFFhR3NjcHhXa2xqeGFjOHpyeXVEOHllc2d1eFRjVzY1R3JFUmNRa0FvWHM0YVpZbHhLcVFNMlRNUDJBVlJSLTlNUTRvWnRyRGxlN1c2cjk0NnM3dHBTUWRwdzAwYmNEcw?oc=5) **NEW** - News, WSJ, just now
-- [Opus 5.6 system card: early version got 19 agents to block a merge](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmRhQVZZOG9TOGlRdnhNZmJoSjh4Yl9EcHctaWE4TjNyVTBaRkl0Ti1IRzFEUFE4VmZKMU1SSG9uTzVFSHg4dkxBQ01FRU9hWm5mOGpvdlZPaUF2a3c2eEc3MFM1MzZTbmhOM3BlSWZ6TGxsQUd6azRITzc0SmlfT1ZNdw?oc=5) **NEW** - News, The Next Web, 1 h ago
-- [Meta's Muse Network is an ecosystem lock-in play sold as teamwork between AI agents](https://news.google.com/rss/articles/CBMirwFBVV95cUxOdTQ1bldTN0xwU0xQN1FnakVFVmFpM1JYRGRmc25Ec0hCYkhRd19RN1FMNFdSWGdyQkFmMWVOc2tUZEh4SG1KbkpjaGdmV2t2UVNsYU1tYUlFRlJsV0RxMDRIdDI4UXNJS1NRRW9xYUw3NWdBaDgxa0lwNURrT0hqOEdiUkF3X1dGcWxiMzdtWWt1S1FiUWdHQUVKcUJURnBuSEh0T3dnOWFYRkxsd3JR?oc=5) **NEW** - News, Startup Fortune, 1 h ago
-- [Amazon partners with AI assistant Instinct in rare opening to outside agents](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5) **NEW** - News, Reuters, 8 h ago
-- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) - Hacker News, 190 points, 21 h ago
-- [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) - Hacker News, 133 points, 6 days ago
+- [OpenAI's experimental model agents create an AI daughter, organize a wedding](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) **NEW** - Hacker News, 5 points, 14 h ago
+- [The Enterprises That Scale AI Agents Will Be the Ones That Control Them](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTIyX2dtamEzakdzS2RaOE95OHBTRVNfUTJLZDRZdXFxem5ZTy1IX2xybnFuQ3NJa0hMdnZkbWVhZF93MkFuV1Y5VTBFUmVYQmNHNHFaQ0NCTFE1bEdGWHZzQldPcDdtdWhUcklUalA3ZHl6amdibTJOVnA4aHdLQ0U2LWlocUNaQlNkWk1hd0pma0hXdHd2b3gzVWJKMDBidXgwRkphWWtLZ1k3?oc=5) **NEW** - News, AiThority, just now
+- [The agentic AI paradox: Control isn't a brake, it's an accelerator](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFdxY2l0NzJ6dUdnZXdaV2RCUkhTTUg4Ulhlem90cHpIX3p0Z2VhdTNSZHFLOEFIaFFTM0ZTc1F4NzAzR3ZBZVIyQmZYUVBPSGhlZkp4MU8wN3IxbFpQZUdhNjd4Um1OSUx3UmhyQlEwb0FrdGxZUGp1bnFTZ3dYM3VtZWxfSDZ5MDFWazJCcW5mUjhVVlZmZEJGVGYxMDJu?oc=5) **NEW** - News, EY, just now
+- [Muse Network: At Meta, AI Agents Now Negotiate With Each Other](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zY3F4ZzBpZGY1ajRvWEpuYVZwZFZFZThyNEt5QU5wSURONm9XMlBYMzdMclRCcHRiM1h6aTd1QmVJUFhFaTFsX2ZvOXI5dkF1bFNFeG5oNU90ZEFzdkg1aFphZzN6cXNHMjV0eQ?oc=5) **NEW** - News, www.trendingtopics.eu, just now
+- [Over one million experiments: METR on AI agents evading their own monitors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUG1JZmhzRXBVX3QxQVBSU2ZtTGg5M0stMFJSVzUzTlpSSUU0allNemhhRzVzTVZpSnUzZGJUZDZPNXF6b25aOFUwUkxIT2hLcmV0cVczam9CbnVlOWhGSnMzc2g1TDc5RU8tcUZZRkNKQ0t2M05CSG0tcHVLSGtxN0JrdFFRWHVJb0Z5cUVJam9fMGZhQ1YzTDZFZkd6andKWjZVdmQwQ01ZaE0?oc=5) **NEW** - News, Dealroom, just now
+- [Approving AI requests all day? The fix is fewer approvals, not more attention](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFdkc3pPOHM2V19jSGVyX3BXOVQ5UUoyc2d3enNYNlNrakE1OXlZTl8zSWhmcXk3bWhmdmplVW1NTDVJa0xtNk01bVFDRlY4aEtzZTNvR1hsbmRFb1dmSEM4MU9qQ1F4QlMtN3RuRHhhcU5RYkNVVDBwWFpSLXdXalVwNUpWSEFqOFE?oc=5) **NEW** - News, Help Net Security, just now
+- [Internal AI Agents: Lessons from 14 Automated Processes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVE0RGtzdTZFdkRYT0FwNVRIQlVSQ1k4aG1hSVVqNTFoc0U1dlFQME5aMmVnTnZWZWpnWHlXUnhZNGxEenZPVHluanZhcDBYenAwSmE5UlNWYjJSYTlWN0ZyelFTdUZwVUh4QkFnTkROLWdxa21FdEJ6YjZxTl9vOHlnTFBOTm1qSlBPQUI3SFQ?oc=5) **NEW** - News, Technology Org, just now
+- [Korean AI Agent Startup Pickle Raises $73M in Funding](https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5) **NEW** - News, Emergent, just now
+- [Your AI agent installed a package, but who checked what came with it?](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnBUenBUTVJ6NjBMcWg4MWhtLVpRcDBsbkdqM04tOXBvMGo1VXZEaTJUTU92VEdVMzZ1eDhpRl9JaTFRZ2NyMXlSQjhkUUdsR3N0N0V6VEZOSDlxUTUwNkdYOFBkR3lEWC1iOFZDYWd4cFRkWVVLZG04TXpCcXRfRTF3?oc=5) **NEW** - News, Help Net Security, 1 h ago
+- [Your Meta Muse AI agent can now make plans with your friends' AI agents](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FYXRuU25xNXFOOXpPamgxLWxxTHMzSzVMWmpWZWZXN0R6Vnp4RjROYk5JU2JWaHlpaWNjd21xRnF3RzVSc3dHeTNtTHoydUkyeFR1cXRWRGpEUlBPTWYwWXFGZTM3bXdyd2lr?oc=5) **NEW** - News, Android Authority, 1 h ago
 
-## Skincare (4 new, 97 matching)
+## Skincare (29 new, 96 matching)
 
-- [CVS Health: 5 Dermatologist-Backed Tips To Prep Your Skin for Winter](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEY0hVS1J0WTdrb0VMbFFRMzBCU3E3VkhoVkZwSUN4eWZBN2J0MzRETXludThyMGZwWElqYkYzcktXeEFFVjNTdm1vamtFMlBtWTYxVjNWNVNlWVRKVTA0Nm1FbEpGMElLdnhWTVA2Yw?oc=5) **NEW** - News, America's Charities, 2 h ago
-- [11 Best Night Creams for Anti-Aging, Based on 426 Testers](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUs2cW9ndURHbkFlSXBMeTc4MTYwYjIyUnNhSllvZDN1T2R6N25DdlNoRDRvZjluRDRtX3pWWUsxTE1jTXQ5cF9vWS03RUhwR0RyLWlUb2FQTURZM2NubGZSam5GazdJWFRfSXZRMjN4SUVvYllRYnBVdEtQa1JuS3VYSjB1ZkduRks2V1ZaUUt6ckxpWEJV?oc=5) **NEW** - News, Yahoo, 2 h ago
-- [Beware: Lemon Juice Skincare Can Cause Painful Blisters and Skin Reactions](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYy1SMS1ENmlrTFR5Q0hzUnNhMmViVkwtZ2pnT1p6dU9idXpYOG95V1VUUzh6WHNaSUNZWTRXQTFtNmVPTkZOQks3bFE3bHMzWHpvR3FBRjVNWC1PQXlqaksyay1MaEU1WWF4NW5XaW84OGV6clg0ZXNvcDdoM0hKbU52SENta2duTEd5OUlGS2Y1UWxEUHR6ODljVWhjeF9OMnFmRndhaw?oc=5) **NEW** - News, Yahoo Health, 3 h ago
-- [O’Keeffe’s and Crispin on how long-lasting relationships fuel better creativity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVlVaQlBkb0kxSUJoT19TN0FOeFZBM0NwMTRjbFRQUWI5Y3FHNTRXVGdYbWdhbG5tM19QY3BZRGNFaTUtcXd1TzVOM0xHNlE5LXExanZldkwzX1Z3MDFOZV9Cd0NwaldyakNYOHFDZWJsSVIyRWJFQzJ3RE9BVUVaMmFBMTU0dy1WVnZTY2xiVUd4SkJjcDk5YnAxSnJGcEJDYjdSZUR4c1hfbUFDQ1lueTVMSWk?oc=5) **NEW** - News, https://www.thecurrent.com/, 9 h ago
-- [Best red light therapy Christmas gifts 2026: Save up to 70% on LED masks, mats and more](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oYTBldDFvRTltSTlJMzU3U0FBbE5USGgzZjdnS1J4YURXX0gyUmJ4YWY1TDdzX1BJWmJKSFM3VDQ0S1hUcE5tWEktbmtMTGI2ZlJmWkJodEhLV3NMVTNvenFFOHFMZzNuMWpib0dCLUc4UkV1bm85a1c0eXkxRGM?oc=5) - News, Wareable, 2 h ago
-- [16 of the most exciting beauty launches we tried this year](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RTmc1SmdQeVUtZ21DNWRlZlR5Y1kwVEdncHFFWWViVWozRV82SUItb0YySkV5cUhMeEtsYXNTWV9qRzM1THkwVFplTXpkdUJoa2gtaWJXQmdrOUgySWY5ZHhwREZaNXVPbWVXSQ?oc=5) - News, Vogue Adria, 3 h ago
-- [This French Moisturizer Is Like ‘A Glass Of Water For My Thirsty Face’ — And It’s 20% Off](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlTR2pYVE5sMzUwc0RZcllNZ1JSeDBKd1M0djZBcmFNUTdqaE1QdEtLd1I2YTVsTXpFY1JhWEVqbUNNel84OWtpOVd4RjRncHVLMk8wU0xVaWFpNWxsQm1SdVFqclJwRW9oeGtxbVZ2cHdxTGlreGJ0VGdlSXg3cEJjc0VRdnRqcW9xc2hFTkdXZHJtclJtMkk1SC1ydks2clZKb2NTZ1E?oc=5) - News, Yahoo, 3 h ago
-- [From scalpels to skincare: Why S.Korea is falling out of love with obvious plastic surgery](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQVVQeDQ3Wk5sblpHUHhhV3JBWmV0WmpNQmhjTy1SdXN4TWRLNGJEZnVFUXpGbVR0QWYxRllzazljbF8zMTZrZVpoRU1RRHBsWnlhV3BxT0JxNllGZ21XM3Zmbk9RRGlKN0xrdmdKUW5BVDhETXc?oc=5) - News, KED Global, 3 h ago
-- [TheIndustry.beauty Awards Winners’ Interview: Haruharu Wonder founder Jae Won Jeong on SPF innovation, cross-category formulation and global growth](https://news.google.com/rss/articles/CBMiggJBVV95cUxORTFHS1drMllqR19WZmVlVDdiSVl2RW13cEg1cFk3WHhpaGd2dllVaEFWMjRxSWx6SWp1b3N4U3YyQ2I1blJZU2ZWcWU2YVFuSzUwSGdyMjE5bm5RbV9rQ1E0ZE84emtUYUQza25seHp5RWVUTGlOeTNzcnlwT1E5anUwTGRNMGhPSXRKcmZ1RnM3SWVtXzFYSVYwQU9US3NwNklmMVI2NGQza1RXTUgxUWpXSnBzNUIydjMzRTBKUXJ2VXZkY0phcHRHODdEV2w0cmduVHdLU0pqdkllX0lYYWNNOW5rVHZReDhfUjJSS25yalloak5lV2dlMm5CNnRMMWc?oc=5) - News, TheIndustry.beauty, 3 h ago
-- [Plexaderm focuses on fine lines and wrinkles in skincare routine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzNlazNpVTd5b1Q1UFEtb21YcEhYcVN1U2VvMnl3MjN2RjNzS2dxU0NXbjhhaldkcUVpLWdzdHhBdFYtT1lXOFV6bEZYNFJHSUtwTlpjaTc2TXFjVGgyd3h6M01FUy1lcWRKOGZvTlBfenl2U2dkYWlSQ19Vc1RkdW9VZ0FUSHZCSzNSLUpMX2U4V2JPcV95bWVtVWpQUVZmejFCdklwVGZxLVE?oc=5) - News, WSBT, 3 h ago
+- [#legendgiveaway: 1 lucky winner stands a chance to win a Fancl skincare set](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWRfbmtZX3U1bkllSHFPdGdjbGFKTzlXWmt4ZXhqUlgwMUFiRngwSG02WkFPRjZzSktWd1V0M29pWTk2Z2Z6NHZycUNmNFlRVy0wbG5GWEZ4VUN2MlpTcmw5MmpFU2htS0ZlLS12VzMzUFVYRnRqaDFxUE1WXzNtVEZZd25LSHdacFhSUlYyanJYQjQ?oc=5) **NEW** - News, Hashtag Legend, just now
+- [A Cosmetic Surgeon Told Me These “Plumping” Products Curb Dry Winter Skin—From $13](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGtEcElkMWZkR1ZCZFlhdkxLTFlYYm9wN0RlM3o2Mm5CWWd1b1EwMXlVcF84N0Z2ZEQyemxIb0Y5dGhwUHJiQnFIZXlNXzVNTWtfQWc1UWxCbXJqSHNOODFrLTlRZ3JBU2d3MTFHNFZvSTBFTFFXRjN6dXVNcXpwSkd5SEU1aDk0dGg4dE5OZkhhSmxJbzIxZGhLQXF4dHlud25wQUk5YnVEWHc?oc=5) **NEW** - News, www.instyle.com, just now
+- [Dermatologists Answer The Most Googled Skincare Questions Of 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5) **NEW** - News, British Vogue, just now
+- [Shoppers “Keep Reordering” This Serum for a “Healthy Glow” Overnight—and Kylie Jenner Is a Fan of the Brand](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYm9yQ0lDeEhEYkRYZVZYZXVuWFQ3LTd1SHRBd29sMFNDUC1jeE45SHBqRGZ2b1JodnNFMV8wSmhSakpYdFk0b0lpekd6ejJTTkg5dVRFUk9yNmZySW5EZDN0YjBleHhpRUJNbDNrMTN5dWg3SGtsTF8yNGstcWFJYUt5MVN0QThO?oc=5) **NEW** - News, InStyle, just now
+- [Singapore brand Blossom Glow wants to make intimate self-care as normal as your daily skincare routine](https://news.google.com/rss/articles/CBMicEFVX3lxTE8wLUtOTTVQY3pBbUU3RjBsX3A4UVpTb29odGhKV0FyR19XaFJKT1hxZUhXR01KeUdNS19Ld3lkdXpfUnJfclBKQmUzNGstdDhxbWlET1hmdVllZzd6RHBDUk9ldmtRUl9OZHRRUTdpZ1o?oc=5) **NEW** - News, astig.ph, just now
+- [Paris Hilton Treats Her 3-Year-Old Daughter to a Facial and Manicure. ‘I Think We Have Another Skincare Lover in the Family,’ She Says](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGgxWlgtQ0JNVUlVejhGbUd3MmJRZ0Q4YVR5UnpJRUFIUEYxdzRSQXJmUzhIclJfbk5VX29LZXBCNk1NZFFWTlljeS1aWms4YmxWZ2x0bXFnaThOeERWQklBdVZCX1NxWFh2Ry1PVXMzbzZYaWpqRkxybXB0a0VkS251YUJ5WXQzWGt3akVpc19VeUpnODh6NW9RUQ?oc=5) **NEW** - News, Yahoo, 1 h ago
+- [Lee Young-ae shares skincare routine while preparing for luxury brand shoot](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenplRExXOVMzWnB2STNuMzdSdXlkQVNNQkJvajR6V3Vrc0JuTHhjNHlPQXZDM0liYnNIRHhaOUJHQ3ZZVHFELTFrcS1Oa18tcWZBcWNUY2w1dGd0dmF2ODA4R1FxNUN3ZlVodlR3UThmNDdKX085VUJid1ZSemJibGpmcDBKZkdz0gGcAUFVX3lxTE1hckc2QncwVEZQNEZvVF9Idjh4TzB5MG85Y01wcHZjWmxpOEZDQTc4ZGJlU3F0VmtnSU9CdmhWYTgwWTFPbWktRFh4VHhnT1NITTcxVG40bE9EbjRZZThvNDNIaVhaaWVBOG5RckxCdU9iWFZpd0VVLWJ0NFEwcDNZdFAzY2tiN3ZuUkVzUnFaa055QzdyTFl3ZFN0Zg?oc=5) **NEW** - News, Chosunbiz, 1 h ago
+- [Prequel expands retail reach with Ulta Beauty launch](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjBFb2JKOTJrNnVjdzRtaFA2TG9HNV9hSVJhLTV4S2YwNE1WMnV2dUR3X0J2X05kYm1DRlEtWUxVdVlRWVVuY0FieTJIelZlT05BVzlxSkg2NEpaQTV6ZFI3R0dqUU8tTmRBOWV5SzJyY2VBYlRrampHS1FMelNlOVBEVmptZ2pBSjNSLWhnRi1LRFY5N0E5YThOWnJvbDJDLWc?oc=5) **NEW** - News, FashionNetwork France, 1 h ago
+- [/C O R R E C T I O N - VT Cosmetics/](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkpzVGVTc2FNMkdoVEN2djMzNjdicWdsQkMtekZCV1dnSElaYU1aOU85ZEFzRVVpWkF3QUVJOEl4MG11Qzd6c1M4enEwQ3M3NUNTOWxkVzRLcFgyRUhpZERkVHNLb2ttVTR3a0Ywb0dkSExNdXV0S1dHLU1iekRjbk85bDZoQ0xCSng3b1ppNXBZdk0?oc=5) **NEW** - News, StreetInsider, 2 h ago
+- [Jessica Alba, Kelly Rowland and More of Shani Darden’s Celebrity Clients on the Red Carpet](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFhSNzlJejg5ZXlQd01EcVNOU1lTVTlTcjNHOWZRenQtazlKb3JFZ3B4dGhRX0toSDg0UEplckh2dzdIZVdsOTJ2T2FWbFd2bEI5ZGRCMHJnMTdndW9aRnpZNTZvMDhHLWxVZUtQNnFVeHdBQk50Y0JKOTI0T0pjZGcwTWtZNjZ4RWI1TFBqN3E0ZTE4NVJhQ01mdTRYQ1FHcVpfRFI2R1g0c1lDNUprQkRIZw?oc=5) **NEW** - News, WWD, 2 h ago
 
-## Creatine (1 new, 27 matching)
+## Creatine (3 new, 29 matching)
 
-- [Backbone Strength Launches Supplements and Training for Blue-Collar Men Who Work Long Shifts and Still Train](https://news.google.com/rss/articles/CBMijAJBVV95cUxPUWthenVzZUVwMUFLNzNMT0owSXo1QnVqUnhyOFNyZFlQakM4b2NYa2xHd0p5LWtIWWtmVzhBRTFscEVDa3RWUHh6a204Ukw1RVZJVHNQWFhQd1F3dVdtcDBtcE9lazBVX3J3TndFdGRBeFVuRzBNOUtHUlpRZGxRMEgyN2hmMUJhdGtFRkZ0SDVFOEF2TUZmWl8tbkF5ckp5LWRtZzFKcGZjeUpRTFVQOVZYeWlCRm9XOWFSd09lM1lQZ1NncmZ5bVE1bXZWdXpESWhYVHg0SktqU2xCTnlZT21tWHg0OW5obzZ2T0VCSW40MFVsb19qS0plM0NfNDhQR21kOHE0M2FfcGIw?oc=5) **NEW** - News, GlobeNewswire, 1 day ago
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - Hacker News, 952 points, 6 days ago
+- [A cheating scandal at the world stone skimming championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal) **NEW** - Hacker News, 89 points, 5 days ago
+- [OpenAI's experimental model agents create an AI daughter, organize a wedding](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) **NEW** - Hacker News, 5 points, 14 h ago
+- [Momentous Creatine Reviews: Will It Work For Brain Health?](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5) **NEW** - News, Healthline, 18 h ago
 - [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html) - Hacker News, 153 points, 2 days ago
-- [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) - Hacker News, 103 points, 5 days ago
+- [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) - Hacker News, 103 points, 6 days ago
 - [Former VirtualBox developers looking at creating a fork so it won't "perish"](https://www.phoronix.com/news/VirtualBox-Fork-Likely) - Hacker News, 91 points, 4 days ago
-- [OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'](https://www.wsj.com/tech/ai/openai-model-pause-72e3149b) - Hacker News, 11 points, 8 h ago
-- [Warren to File Bill Creating New Tax on Data Centers](https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/) - Hacker News, 10 points, 3 days ago
-- [OpenAI shuts down model after agents create an AI 'daughter,' organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html) - Hacker News, 7 points, 14 h ago
-- [OpenAI shuts down model after creates 'daughter', holds wedding, writes poetry](https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry) - Hacker News, 6 points, 9 h ago
-- [OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding](https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk) - Hacker News, 6 points, 4 h ago
+- [OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'](https://www.wsj.com/tech/ai/openai-model-pause-72e3149b) - Hacker News, 14 points, 16 h ago
+- [Warren to File Bill Creating New Tax on Data Centers](https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/) - Hacker News, 10 points, 4 days ago
+- [OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding](https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk) - Hacker News, 7 points, 13 h ago
+- [OpenAI shuts down model after creates 'daughter', holds wedding, writes poetry](https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry) - Hacker News, 7 points, 18 h ago
 
 ## Google Trends
 
-1. [texas tech basketball](https://trends.google.com/trends/explore?q=texas+tech+basketball) **NEW** - 200 searches
-2. [christmas eve supermoon](https://trends.google.com/trends/explore?q=christmas+eve+supermoon) **NEW** - 200 searches
-3. [marlo thomas](https://trends.google.com/trends/explore?q=marlo+thomas) **NEW** - 500 searches
-4. [daniel radcliffe](https://trends.google.com/trends/explore?q=daniel+radcliffe) **NEW** - 500 searches
-5. [phil mickelson](https://trends.google.com/trends/explore?q=phil+mickelson) **NEW** - 500 searches
-6. [richard portnow](https://trends.google.com/trends/explore?q=richard+portnow) **NEW** - 5K searches
-7. [boise state basketball](https://trends.google.com/trends/explore?q=boise+state+basketball) **NEW** - 500 searches
-8. [athletic bilbao vs real betis standings](https://trends.google.com/trends/explore?q=athletic+bilbao+vs+real+betis+standings) **NEW** - 2K searches
-9. [vanderbilt basketball](https://trends.google.com/trends/explore?q=vanderbilt+basketball) **NEW** - 1K searches
-10. [omarion miller](https://trends.google.com/trends/explore?q=omarion+miller) **NEW** - 200 searches
+1. [stan lee](https://trends.google.com/trends/explore?q=stan+lee) **NEW** - 200 searches
+2. [hayley atwell](https://trends.google.com/trends/explore?q=hayley+atwell) **NEW** - 200 searches
+3. [judge orders detainee freed seattle](https://trends.google.com/trends/explore?q=judge+orders+detainee+freed+seattle) **NEW** - 100 searches
+4. [salma hayek](https://trends.google.com/trends/explore?q=salma+hayek) **NEW** - 100 searches
+5. [sasha obama](https://trends.google.com/trends/explore?q=sasha+obama) **NEW** - 200 searches
+6. [emmy rossum](https://trends.google.com/trends/explore?q=emmy+rossum) **NEW** - 1K searches
+7. [masayoshi yokoyama](https://trends.google.com/trends/explore?q=masayoshi+yokoyama) **NEW** - 200 searches
+8. [elijah wood](https://trends.google.com/trends/explore?q=elijah+wood) **NEW** - 1K searches
+9. [cedric doumbe](https://trends.google.com/trends/explore?q=cedric+doumbe) **NEW** - 100 searches
+10. [brisbane bullets](https://trends.google.com/trends/explore?q=brisbane+bullets) **NEW** - 500 searches
 
 ## Hacker News
 
-1. [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/) **NEW** - 31 points | 2 comments
-2. [Old Intel Datasheets Are a Mess](https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/) **NEW** - 12 points | 0 comments
-3. [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/) **NEW** - 8 points | 1 comments
-4. [Computing matmul with exponent 9/4](https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/) **NEW** - 21 points | 2 comments
-5. [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) **NEW** - 59 points | 11 comments
-6. [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) **NEW** - 36 points | 15 comments
-7. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) **UP 6** - 187 points | 24 comments
-8. [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) **UP 3** - 45 points | 29 comments
-9. [GNM – Google's new open-source 3D digital human head engine](https://google.github.io/GNM/) **UP 4** - 29 points | 6 comments
-10. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) - 805 points | 888 comments
+1. [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) **NEW** - 234 points | 64 comments
+2. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) **NEW** - 1.8K points | 522 comments
+3. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) **NEW** - 488 points | 188 comments
+4. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) **NEW** - 482 points | 97 comments
+5. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) **NEW** - 350 points | 58 comments
+6. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) **NEW** - 295 points | 49 comments
+7. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/) **NEW** - 98 points | 13 comments
+8. [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) **NEW** - 12 points | 4 comments
+9. [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse) **NEW** - 49 points | 7 comments
+10. [Apple Container (2025)](https://github.com/apple/container) **NEW** - 199 points | 37 comments
 
 ---
 

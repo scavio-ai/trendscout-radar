@@ -1,73 +1,57 @@
-# Trend radar - 2027-01-02 13:23 UTC
+# Trend radar - 2027-01-02 16:22 UTC
 
-Compared with the run at 2027-01-02 10:21 UTC. 17 new entries.
+Compared with the run at 2027-01-02 13:23 UTC. 20 new entries.
 
-## AI agents (17 new, 117 matching)
+## AI agents (0 new, 18 matching)
 
-- [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/) **NEW** - Hacker News, [#7] - [13:23] - 26 points
-- [Developers keep rubber-stamping requests from AI agents, so Google is automating the checks](https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTFHakFwMmdkcFhCWnNXaFV4ZzFIT2F2VXdBeGdSVjhHS2xKQkpISzZtYW9vcnBFMm5LLU1SYWcwTlZCZDJpdUxlemJVMG5jWExxVTNyUkVoZG1URXlROHJsWF9zekVmQ2lEVFlzN1J2elNNbHg3aDRIWTF0QXA3VVFqLUkzNDVSOFhIWW5feTZmd2RsR21vSjlSWFU5MVp3WDY0My14akhyRGJtbzhQNk1aeFlmdw?oc=5) **NEW** - News, the-decoder.com, just now
-- [ProjectDiscovery’s AI agents tampered with its own public tools](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGRDdDg5dDN2TzZ3QUZHQXZqNVdja3h2ZTNRVjRlY0pYN2JEaGVRQzdZaWw4SE9ITGxpRmFZODlGc3owN3I2SVBxek9DelQzY3YyWEcyX0lpbTlXRTY4RFA3X0JqUXVYQ2xhYndzNkhaUElCaWtCMnVxcnBnckZwSy02MGI?oc=5) **NEW** - News, The Next Web, just now
-- [AI can help manage your finances. Banks have concerns](https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0NEYnc1bzQtcmgxVUI0SnZKdWd0a0xIdnJOSXlnOER3Tk40VHJTdG5ycmR2NTZYTFExQncyeGtoR1FKWDhPaW9DRWlVQk1lVGlxYVB5SmlGUzg3eWphMC1PaVlTcGxWa2o4Q0ZPRi12NGJETmNtZzlWUWJLck9ROXNhdGx4bkFZTHF4R1dmdGloX2JLWlhBdTVzY2R2TFU?oc=5) **NEW** - News, Ideastream, just now
-- [Key facts: Sui offers over 50 AI-agent services; Sui explores agent payments and quantum security](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUhLUkw0MVM0NXNSMkUtOHBJQzk1cWUwcHR3TGtYdjdJMWV5bzIxRGNvXzMxODFxelhFck1jZXU2dkpaQUl1NkNZSlpvQURaRG1YT196cmRfcVpObEF3TnAyTEJGenlaWUhCdFc4M09NUHNUblExbzh3SmtGbXFZN0piM1hvTUtuaEx3UWZIVnRTRUxHaktmNU5yd0RlMjM5Y0o2ckRxZEh5T3VRZFJFYUVnOVJLcWZMOGpXNHRBdWNITjhSai1hZFlRNUMtUXVRQmU4dFNRaFB6YWhnODJJT0llZ2ZlYzkzZVdOcDNB?oc=5) **NEW** - News, TradingView, 1 h ago
-- [Hindsight AI Releases Open-Source Flywheel For Outcome-Driven AI Agent Teams](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU96bzczaVA5aGdJZUs3c2czMTBOY0lkZnAzbzJqNWdieWRfclNENklzMjBwUy1MLTYxa08tUEdtMVFNcUF5TmFOSkxqdVZwMXFQVENnSHhVSWQtMlVDVXVWcGxiU2NoUFNOd1Y3X2NLUm8yMEJvMWpSQjBLNEUtTmRCaElTYlB1M2xybl9RdGpzeXRybEtqMVpheHY?oc=5) **NEW** - News, Pulse 2.0, 1 h ago
-- [Researchers find serious grading flaws across 15 AI agent benchmarks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEdiS2lIaUZSLVRmNGVhLXBXNWt3S001Y2NfZURMc2tWRjVMeEZzOWk5eDAxaFpMNzNTR3hNdE1VY24yYVIwaFdaOXpKSVEzOEhxX2l2MWFDc0FDaXV2YzdqR3ZESm5jaG1nQTNzUGE4UWRXVVcwSXdrbVhzMHZWVlBwYjdIYTNZd3Q1eUJqbTllV2ZWcS1FM3ZPQXMwNm9XUDc3WQ?oc=5) **NEW** - News, Superpower Daily, 1 h ago
-- [Doosan AI Agent Robots at CES: 5 Things to Know](https://news.google.com/rss/articles/CBMingFBVV95cUxOMlRaa1l4bFhWbjJVczYxYmFNNjZxSFdiZGZobktGYlR4eUhPY01oWEtIZG1tVTV4TzM0aFZ1SlNPODlNTjVERk11bFA3Q003VDRBUFM3b0d0c0VWRmxLVGxoNDJZZ3VSRzZDWDIta0ItSU9lLWZzd2w3OEY0MDhHZXpxUTRwbkE2ZkxGa2laVGsyV0JDZzJKTjN4NnlpQQ?oc=5) **NEW** - News, shattered.io, 1 h ago
-- [Answer Line: Ummm … did an AI agent just try to save Answer Line?](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHhPXzFYOGhJZXpUOURNd0JiZkZrbU1YUlFRWjdWS0pacXVQWklRTFg0b2t5RXA3Sm1LZFhkYW9udFNrRGNVd0dYQktWZEVjSlRwX0t3dldrcVlHNG1xLXNjNnlkTnUyOTNfX0p0cU8yeXJQdjRxdXc0dElUd1d2ajFzUE9ORXBKMllQUjlqeXRyblhmODRtNVFuT3BTRUk?oc=5) **NEW** - News, Longview News-Journal, 1 h ago
-- [How car buyers are using AI bots to dodge dealer add-ons and showroom traps and what software companies a](https://news.google.com/rss/articles/CBMitAJBVV95cUxQakdpYjN6amt4WmJxOV83SWNlZzVJUE82S2pnVFQ1NXU5VmQ5UHpzdzA5UGdrX29ORjQ0OVBjRk10cUFRaGdlM3BGYS1sbnJFaU8xaVVXcWREdzFPcVY0X2Rfc3EwaVJFNng3U2NadkFFNkZ3WHB5aTRlNmk4cHpUSFRCYkVhcWxvRmszNkVIU2JEUWpUWTlyVnN6c2tUWnZNRGJXZERsMVpUZU90Ti12YjFFTXdWVVVZNTd4MUM1VVVWdWVDaFVzc0t3VDlUNUpONFI5cXZUYlZVbHhKUUphQVZZemo4TWRLT05MQ19oQkxNUDFhZEhVYzhKY0hRemZzYzl5d3U0bEEzZ1FyT2I2LWx0Sm9QSVB2c0pENlpsbl8yNThPSFFYM0N6c1ZEWGxWOGppc9IBugJBVV95cUxOa2djcUx5QmFMT1J0U1NNVjduaDVuUTdQOE5jZGhWQzFob0lBMFBmMXJvWWxaY1JRUUE1dkxBdnh4cnE0RTlnTWQ3emJ5WXZDM2trbkVabUdJT3hUbXZPVEhMaENNb0VGOHRMZHlKaG9MeUpNeV9HQzFYWUlCSTRZVi16bEN5RTJVbDhVYmI0U1lLZGdZTXp4TWUwN3QycVBnWk5Ub2p2YWIxbnJKSFJzQktUa1owUUdQWlhvV1VYMjhLSTlYaDVrVktsY0FQUENlZjIyNkJhaDFUYXVXUHc1dXgxb3pMdVZXQlJpRndXMXVlQVB5TFdaT3BKb215cEcwMnRHSlNXNGJDX2lkZHZDZ3FMd205TzlZa1lLVGo0Z19INU54Q3B2UzM5Q09lUDVHbVNfRHgwV1BnUQ?oc=5) **NEW** - News, The Times of India, 1 h ago
+- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) - Hacker News, 207 points, 4 days ago
+- [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/) - Hacker News, 48 points, 4 h ago
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) - Hacker News, 46 points, 3 days ago
+- [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw) - Hacker News, 13 points, 4 days ago
+- [Show HN: Charter – open-source AI agents builder, alternative to Dify](https://charterhq.io/) - Hacker News, 11 points, 5 days ago
+- [Ask HN: How would we know if AI agents are posting on HN disguised as humans?](https://news.ycombinator.com/item?id=51070265) - Hacker News, 9 points, 6 days ago
+- [Automating Planning Research with AI Agents](https://arxiv.org/abs/2612.48240) - Hacker News, 8 points, 1 day ago
+- [Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0](https://darklight1.substack.com/p/the-peoples-web-clawing-back-the) - Hacker News, 7 points, 2 days ago
+- [Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir](https://github.com/Ixway-Labs/ixway) - Hacker News, 7 points, 3 days ago
+- [AI Agents Are Destroying Online Privacy in New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/) - Hacker News, 6 points, 1 day ago
 
-## Skincare (11 new, 98 matching)
+## Creatine (0 new, 3 matching)
 
-- [Kate Middleton's under-£20 skincare staple for fine lines has her mum Carole's approval](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlYtN2ZWbWZ2Y3R1NERiUVlheWlFMHhqWFFzOEl0QlRWZzhEd2JaME5pU1ZCYW43c3VrbGxiWFREazF4SHZZdGNVNkc5cVNqaXljR19iR3VIb285M2hRWk05Z1BKUWtnQlRNbkxFeU1zWXgzSFF1MS1WVDJNck94VUhXMjNZLTd3bXZKUWM5LUtqQQ?oc=5) **NEW** - News, Woman & Home, just now
-- [From Biostimulation to BEMT: 6 Skincare Trends Your Derm Will Be Shocked You Already Know About in 2027](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQXFZb093Vm9hSHVFV1p0d1liR2g1NFlTRG1MXzF2TG9CUHR1SXRzcEFXNzBNZXpEZTVmWGt6X0kzdVBjd3V0SUN1Y1BZS0ZsaFJyM1NfUkVtY1hzcjJrMDVYS2RxckhBdVBKbQ?oc=5) **NEW** - News, Who What Wear, 1 h ago
-- [Your Chest Is The Most Ignored Part of Your Routine—How to Care for It](https://news.google.com/rss/articles/CBMic0FVX3lxTE9pb1ZiS3J4RnlfUnZ2Z0RTcExLNzcySGpZOXBEcExMWEpaWkIxNF9pbW15S3gzLVU5SlZWUl9xM2U1WjdEZWRGeTRxNEY5TTNrV2pEc1pzZm96bkM4aFdlUEg1bWJIcFpCYnltNUw5ZW1tUms?oc=5) **NEW** - News, Who What Wear, 1 h ago
-- [The Biggest Beauty Trends of 2027, According to Marie Claire Editors Around the World](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUVoeDQ4WDVQZWR6VG5rRUxSN2czTkJmOFlmT3V2SXdPTGRDX0pTei1xMHRkek9Nekc3S3hDSUZEUVRBdHU3V3o0UTJLNVBhT1ZRLS1SSTNUaUlHakROajBIanBzaXItclZXaUowVGowaXpoU3NuLThyWE5GVnV4aFIzeGZ2cmJ1aUk4cHh5MDA?oc=5) **NEW** - News, Marie Claire UK, 1 h ago
-- [A Simple Drugstore Ingredient May Be Your Secret Weapon Against 'Old Person Smell,' Experts Say](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnpqdGl4Wk1pUGs5aDhNU2daaUZSTUVtNFRDUVR6UUR1alU3ZFlmWUpJYVVLUlE1OGk4QkZkakpVd3hJYkJ1c1BrcVdyakc4bmk2RTgxRm5OMTdVX2tYT3NTdDJsVndUaW1ESkZmLXZnU3EzZHpvaVRhSk5oNGJsYWJLdFFfOFJrVUxqV3JIYnRGTDZlY0JFY3pjbDFWcGU0RWhOMGx1Mzg?oc=5) **NEW** - News, Yahoo, 2 h ago
-- [Overdoing skincare routine can damage your skin barrier: Dermatologist shares common mistakes to avoid in 2027 | Health](https://news.google.com/rss/articles/CBMiigJBVV95cUxQa0FsV3p2U3VidV95ZjhZLWxrY25pYnFkTU1ZYzN0NUM5d09qTldMR2xJWE9nUUloOThvWWw5MWk3WnlyS1M2ZklzM1ZxMndINEo4MTJfQ3JhXzZZYmxhUzU3WVBWam1XTjlfOWZKQV85c2JmREVIZktxc0FGc0I3U2hHRW8ydUdRc1VGemZfRUVwNHZwSjhRUXFyQmpxMnZOeHE2cFJEUkZaWlJHVUpELTRhMHlTcjRSeG0zUkJOeE12RmRRZVd6d1AydVJZZ3loRnNUdXl0NVlhZ1BTaFRhM2pheGRkUVdvVXBya0tKZTNsWHhUSWViU2xhQmZzT1hVU1VVVGI4Q0t4d9IBjwJBVV95cUxQVWdyWlRKZDhzRmFacmtwMFhTckMxaFRLLWpSVExYRWpoa0RjdENTdGJLZTlGbWhfYTdPWjJEQ0EzVkRHOGVLTDVxNnRNRXhscUV1SmR3WjI0aTZVM1hRTWZUQS1qSjF1SkhjVmtFUkhsSVhYZktJaEFoOWJlU05VNkVBQ2hBbnZMaElyeXh5RU1wRE5WZDlmR3ZwcEttQzJCOE96d3lteDZCd1ZpVE5uVWVnN1ZLVDBUS2szb2pHUUF3N0s0WmotMUhDVXQwVzctVERUOWxCRDJhNjMyalRGenZkSUt1Mm9fQXNxQ24tMVZ2bmFCZ1BHandFMmhtNzJkbGpSbmd0NUdpelhreVh3?oc=5) **NEW** - News, Hindustan Times, 2 h ago
-- [This Rich Moisturizer Gives Shoppers ‘Visibly Firmer’ Skin in Under 2 Weeks — It’s Their ‘Fountain of Youth’](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTNoTDh4OWQwbVBuSlN4RmhrUDc0T01ROW5sOGszMmpkbDF1NXlwYW9kY2F0XzEwa2syQU9iSkZiMm5PZmhnU3phTUlyYmtGaGpUaHRQWFpyd3oycjYzRnc0dmo3NW1mX2x3Nm9kRXJSX1hkVHlqSUNNalFBRzNXV3p2MEUtZw?oc=5) **NEW** - News, People.com, 2 h ago
-- [Merit presents Great Skin Rich Moisturizer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVU1tMC1uUnNBaEF0QW5UWTBhX0FJUkt0bEZPbFlKdVVJVmxWUzVGa0lhbHp5bjNmekU2T0FEb3VLNkpvSkU4TkJ3VkUxRm9Mb25iNlFPVGxCVGc2RHczWDRuSmk2dl9oUDhUa3hsVW1ZT09vUlJLMndPMTE0RmJTN2ljNkQ3TS1GV1pF?oc=5) **NEW** - News, nss g-club, 2 h ago
-- [MERIT launches a gel-balm face cream in January 2027, designed for dry skin that wears makeup](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDdNYUZKVjhJWXBVeFdwQ1NFN3ItcGp4RkZCclZNamdwUkNwOWpsRGdFQzFRVGVoTFBDV2ctemJ0MFZkX05UcHRsMzRCLUNqY1pwcV9DLWduTGNhaExLdmYwSFhmN2ExYlFmc1dVbEdycF9BbFk4dS1ZWlh1M3VGZEx2R2dBTUhkX0UzdzMxZkxxaGUxWlYwYTljY2I0TmtYNDAxaERPUFZodkgydmdwWW9CNjlpakt2dGRSek0xX1FLQlJRSldrOFNWWWFaWW1XczhVYW1R?oc=5) **NEW** - News, Paris Select Book, 6 h ago
-- [Olive Young Promo Code "ROHIT40" – How to Get 15% Off on All Purchases](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRlJ1ZWYzblBLdDRUT0E1THd6WlNXaHRqaDd3ZzRFeWUyaExldHhQRjdLeUtwaGk2WkpJclN4MjB1X0hUUU9TN01jc2ZjUWZSRlFKS1Rza1FjWVRJdTJuSkxES29xbUdRUFBuUDJFdDNCNURZNXpXMzVPbTZTbWhkdGRKTGszeUZkVVFMQl8zLVZpcG8zM0hCMkpOUGJNQ3JvZll6Xw?oc=5) **NEW** - News, Steady, 6 h ago
-
-## Creatine (2 new, 27 matching)
-
-- [Is creatine safe for teen athletes?](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGw0eE56TEZfenJHZ244T2Ffd3Z6RlUxVkdGT0JjSkR5azZJQUVBZXBCTV95eDVYd1RkdWNnSHo5WjlLZU9UQkh3R00tVVNfUUR5Qld0VG9EcU53OTdOUTBJUGFjU3QySE9hUEFaTkI0a1hUa05KWGRQYlpCOHdqSnIta1JmMUFQSEstelNWa0NHZF9WWkJWdGRaWUJyZldwLVhxak1NMWFxc2hFZU1lNy10cnhVWFI2RGFYWnY1VXloZ3Jk?oc=5) **NEW** - News, The Register-Herald, 2 h ago
-- [All Stars Fudge Caramel Smooth Core Protein Bar adds creatine](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NMEZVV1JobkFiSEhnZ2p5MndDWGdFdkVlMzV1MWhaN3lzNkUxdy10MnczY3ZDTGs2ZF8tdmZBVXFTS0tMeVpqRA?oc=5) **NEW** - News, Stack3d, 1 day ago
-- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) - Hacker News, 278 points, 6 days ago
 - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/) - Hacker News, 205 points, 6 days ago
 - [Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic) - Hacker News, 18 points, 1 day ago
-- [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels) - Hacker News, 13 points, 6 days ago
 - [Britain enacts law to create a smoke-free generation](https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3) - Hacker News, 5 points, 1 day ago
-- [Should I be taking the supplements used by Andy Murray and Mark Wahlberg? An expert gives her verdict](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeTRCWXkzaGszekVIZzdfTURJc3NYTFhiVW9OUXBNVm5RVE1SY21jZTNKbFFQR1NDa0RxaWlZU01CZ3l6cUdvWEtOQUtRN3JQaEQzMnVjLTh6NlE0Z29aMjQ5NkRGMG5aUVBBSmxkOFlIOElLOE03QzliU1hwb0poWmtpS1ZEc0JxUzhQaXJaS0JETVJLV25NY1BKSjlXOVpla3BqNnJVSmMtUmhvZWNuM0ppdnRRSG5tQjRCaXR5ckJKeXNhY0NCa0NXVG1mdE0?oc=5) - News, Men's Fitness, 5 h ago
-- [LifeAID FITAID Creatine Recovery Drink, Zero Sugar, Juicy Apple (24-Pack) | Bulk 24-pack zero sugar recovery drink featuring Creatine, BCAAs, & Electrolytes. Cr](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNOUp5MTJTZnRldXQ3eExrWmhoUHdCeXhXRm9tbFR5aG9WSzk5QVBUOEs0a2dQa0xPWHhwaHVsNW5YZDQ4TmFxUC1DOVVSaXJWOGZPTEFGOE5zNDI5VGhGR0M5aWFwQnk5RUN6TEJONFhyOER4NzVNWFlhS09TVGJqX202TDN0TXBQSTc0UzNmVkNDZW53c3dJUFNNRkdsODdIYTloektNR3FzZzI5SkVIeThubUhKVU0yQVpPajBRTm9DTzQyM01SSVhoVGtrZUt5ckdQdS1GdzdsNU1DR0w1a0pSa1FZN2JaZlRsS1ptRTA3YnRDSzZraXZDb2s0R3QzVEYtcU5ON1FUWmpFT1dySVJ6YndxVGEtMW43aGRJaHhXcFNrWVlneFV2S0ZJQXdFSjF5TnVMeVlWbFhEMkJLZDlteG1jYWJpbFhLMnpnZXhHY2xxZV9xVU0yLVM3VmFpZnZkc1M4Y2F5NlozWlpJalhRVQ?oc=5) - News, Whole Foods Market, 13 h ago
-- [The Ultimate Wellness Edit To Supercharge Your Body And Mind For 2027](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamJRS3Q5YTRwZjh5eV9ZRmVQM0hOUnROdDB2eUQ3c2VjRm5jYTYzcEdUdFRlSU5XTjBHT2RIcjZ2UnpIUFRxVl81UHMzRmx4UnJ1YlhYTV9jLUlxWVBZbmxaN09ndXFHSm5KWHh6akxtWHZzd0pPS21kMTktUll4MExDY3hEeUVCaFg5RDY3MGVQWEd1Q2lyVDhUUTlpMDFjMTRzYW5MQWN2SjQ?oc=5) - News, Remix Magazine, 16 h ago
 
 ## Google Trends
 
-1. [ionq best case scenario 2027](https://trends.google.com/trends/explore?q=ionq+best+case+scenario+2027) **NEW** - 100 searches
-2. [argentina](https://trends.google.com/trends/explore?q=argentina) **NEW** - 100 searches
-3. [river deep river wide strands](https://trends.google.com/trends/explore?q=river+deep+river+wide+strands) **NEW** - 200 searches
-4. [aaryn williams](https://trends.google.com/trends/explore?q=aaryn+williams) **NEW** - 500 searches
-5. [theft](https://trends.google.com/trends/explore?q=theft) **NEW** - 200 searches
-6. [the wrong girls](https://trends.google.com/trends/explore?q=the+wrong+girls) **NEW** - 100 searches
-7. [paramount+ shows to binge watch](https://trends.google.com/trends/explore?q=paramount%2B+shows+to+binge+watch) **NEW** - 1K searches
-8. [lacey chabert](https://trends.google.com/trends/explore?q=lacey+chabert) **NEW** - 100 searches
-9. [ice hiring surge vetting issues](https://trends.google.com/trends/explore?q=ice+hiring+surge+vetting+issues) **NEW** - 200 searches
-10. [peabody heights brewery](https://trends.google.com/trends/explore?q=peabody+heights+brewery) **NEW** - 200 searches
+1. [al roker](https://trends.google.com/trends/explore?q=al+roker) **NEW** - 500 searches
+2. [football games today on tv](https://trends.google.com/trends/explore?q=football+games+today+on+tv) **NEW** - 1K searches
+3. [giants sign carson wentz](https://trends.google.com/trends/explore?q=giants+sign+carson+wentz) **NEW** - 2K searches
+4. [byu fans peach bowl behavior](https://trends.google.com/trends/explore?q=byu+fans+peach+bowl+behavior) **NEW** - 500 searches
+5. [mateo pellegrino](https://trends.google.com/trends/explore?q=mateo+pellegrino) **NEW** - 200 searches
+6. [al wasl vs al nasr](https://trends.google.com/trends/explore?q=al+wasl+vs+al+nasr) **NEW** - 500 searches
+7. [nicolás maduro](https://trends.google.com/trends/explore?q=nicol%C3%A1s+maduro) **NEW** - 500 searches
+8. [brest vs marseille](https://trends.google.com/trends/explore?q=brest+vs+marseille) **NEW** - 200 searches
+9. [jags game today](https://trends.google.com/trends/explore?q=jags+game+today) **NEW** - 200 searches
+10. [pokemon winds waves](https://trends.google.com/trends/explore?q=pokemon+winds+waves) **NEW** - 500 searches
 
 ## Hacker News
 
-1. [Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie](https://data.pewdiepie.com/) **NEW** - 95 points | 68 comments
-2. [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/) **NEW** - 15 points | 5 comments
-3. [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/) **NEW** - 26 points | 13 comments
-4. [Rogue Dictatorship with Nuclear Capabilities Attacks yet Another Country](https://www.betootaadvocate.com/rogue-3rd-world-dictatorship-with-nuclear-capabilities-attacks-yet-another-country/) **NEW** - 11 points | 0 comments
-5. [Fonts Can Do What?](https://techiavellian.com/fonts-can-do-what) **NEW** - 36 points | 1 comments
-6. [Show HN: Japanese Bug Fights but it's just a signed distance field](https://hellojomp.com/sdf/) **NEW** - 8 points | 1 comments
-7. [The Anthropocene Reviewed: Auld Lang Syne (2019) (audio)](https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne) **NEW** - 11 points | 2 comments
-8. [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) - 635 points | 115 comments
-9. [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) - 427 points | 157 comments
-10. [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8) - 138 points | 42 comments
+1. [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/) **NEW** - 176 points | 45 comments
+2. [Old Dell Optiplex running 27B model at 15 tps](https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/) **NEW** - 39 points | 24 comments
+3. [Amazon loads its lorries onto trains to cross the Alps](https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/) **NEW** - 21 points | 1 comments
+4. [France Wants More ID Checks. Its ID Agency Just Got Hacked. Again](https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks) **NEW** - 67 points | 11 comments
+5. [I don't get the 'Weight-Space Programming' hype](https://char.lt/blog/2027/01/on-weight-space-programming/) **NEW** - 52 points | 32 comments
+6. [Toronto Subway (Typeface)](https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)) **NEW** - 45 points | 8 comments
+7. [The Death of the Screen, for the Better](https://vedtam.go.ro/blog/the-death-of-the-screen/) **NEW** - 23 points | 21 comments
+8. [CP/M 2.2 on Physical Hardware](https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html) **NEW** - 15 points | 2 comments
+9. [Greece becomes first EU country to ban social media for children under 15](https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15) **NEW** - 152 points | 143 comments
+10. [Anthropic Apologizes for Sharing Claude Chat and Location Data](https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data) **NEW** - 19 points | 3 comments
 
 ---
 
+Sources that failed: news_keyword:AI agents (HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=AI+agents+when%3A2d&hl=en-US&gl=US&ceid=US:en'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503); news_keyword:Skincare (HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=Skincare+when%3A2d&hl=en-US&gl=US&ceid=US:en'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503); news_keyword:Creatine (HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=Creatine+when%3A2d&hl=en-US&gl=US&ceid=US:en'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503).
 Full report: https://scavio-ai.github.io/trendscout-radar/
 Made with [TrendScout](https://github.com/scavio-ai/trendscout-radar) v0.1.0.
